@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HP JBT 2026 — Practice MCQ</title>
+    <meta name="description" content="Practice 1000+ HP JBT 2026 exam questions covering Mathematics, Hindi, English, Pedagogy, Science, and HP GK." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+
+      <!-- Reset Button -->
+      <button class="icon-btn reset-top-btn" id="resetBtn" aria-label="Reset quiz">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 5a7 7 0 0 0-7 7h3l-4 4-4-4h3a9 9 0 1 1 9 9v-2"
+            fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <!-- Header -->
+      <header class="topbar">
+
+        <!-- Row 1: Title + Score -->
+        <div class="topbar-row">
+          <div class="title-group">
+            <span class="badge">HP JBT 2026</span>
+            <h1>Practice Set</h1>
+          </div>
+          <div class="score-counters">
+            <span class="score-item score-correct" aria-label="Correct answers">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor"
+                  stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <strong id="correctCount">0</strong>
+              <span class="sr-only">Correct</span>
+            </span>
+            <span class="score-item score-wrong" aria-label="Incorrect answers">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M18 6L6 18M6 6l12 12" fill="none" stroke="currentColor"
+                  stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <strong id="wrongCount">0</strong>
+              <span class="sr-only">Incorrect</span>
+            </span>
+            <span class="score-item score-percent" aria-label="Score percentage">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <circle cx="9" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/>
+                <circle cx="15" cy="15" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M5 19L19 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <strong id="scorePercent">0%</strong>
+              <span class="sr-only">Score</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Row 2: Progress -->
+        <div class="progress-line">
+          <div class="progress-header">
+            <span class="progress-text" id="progressText">1 / 1000</span>
+            <span class="progress-label">Questions</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill" style="width: 0.1%"></div>
+          </div>
+        </div>
+
+      </header>
+
+      <!-- Question Card -->
+      <main class="question-card" id="questionCard">
+
+        <div class="question-header">
+          <div class="question-meta">
+            <span class="question-number" id="questionNumber">1.</span>
+            <span class="subject-tag" id="subjectTag">Mathematics</span>
+          </div>
+          <p class="question-text" id="questionText">Loading...</p>
+        </div>
+
+        <div class="options-list" id="optionsList">
+          <button class="option" id="opt0"><span class="option-letter">A</span><span class="option-text"></span></button>
+          <button class="option" id="opt1"><span class="option-letter">B</span><span class="option-text"></span></button>
+          <button class="option" id="opt2"><span class="option-letter">C</span><span class="option-text"></span></button>
+          <button class="option" id="opt3"><span class="option-letter">D</span><span class="option-text"></span></button>
+        </div>
+
+        <button class="hint-toggle" id="hintToggle">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><circle cx="12" cy="17" r=".5" fill="currentColor"/>
+          </svg>
+          Show hint
+        </button>
+        <div class="hint-panel" id="hintPanel"></div>
+
+        <div class="result-message" id="resultMessage"></div>
+
+        <div class="navigation-buttons">
+          <button class="nav-btn" id="backBtn" aria-label="Previous question">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button class="nav-btn primary" id="nextBtn" aria-label="Next question">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor"
+                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+      </main>
+
+    </div>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
