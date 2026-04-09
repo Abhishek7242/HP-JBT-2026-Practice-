@@ -21,6 +21,7 @@ const questionTextEl   = document.getElementById('questionText');
 const subjectTagEl     = document.getElementById('subjectTag');
 const progressTextEl   = document.getElementById('progressText');
 const progressFillEl   = document.getElementById('progressFill');
+const subjectFiltersEl = document.getElementById('subjectFilters');
 const correctCountEl   = document.getElementById('correctCount');
 const wrongCountEl     = document.getElementById('wrongCount');
 const scorePercentEl   = document.getElementById('scorePercent');
@@ -30,6 +31,33 @@ let currentIndex = 0;
 const totalQuestions = questions.length;
 const selectedAnswers = new Array(totalQuestions).fill(null);
 let resultTimeout = null;
+
+const subjects = [];
+const subjectStartIndices = {};
+questions.forEach((q, i) => {
+    if (!subjectStartIndices.hasOwnProperty(q.subject)) {
+        subjects.push(q.subject);
+        subjectStartIndices[q.subject] = i;
+    }
+});
+
+function renderSubjectFilters() {
+    if (!subjectFiltersEl) return;
+    subjectFiltersEl.innerHTML = subjects.map(subj => 
+        `<button class="subject-filter-btn" data-subject="${subj}">${subj}</button>`
+    ).join('');
+    
+    subjectFiltersEl.querySelectorAll('.subject-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const subj = btn.getAttribute('data-subject');
+            if (currentIndex !== subjectStartIndices[subj]) {
+                currentIndex = subjectStartIndices[subj];
+                animateCard();
+                renderQuestion();
+            }
+        });
+    });
+}
 
 function getScoreCounts() {
     let correct = 0, wrong = 0;
@@ -87,6 +115,16 @@ function renderQuestion() {
         else showResultMessage('❌ Wrong answer', 'wrong');
     } else {
         hideResultMessage();
+    }
+
+    if (subjectFiltersEl) {
+        subjectFiltersEl.querySelectorAll('.subject-filter-btn').forEach(btn => {
+            btn.classList.toggle('active', btn.getAttribute('data-subject') === qData.subject);
+        });
+        const activeBtn = subjectFiltersEl.querySelector('.subject-filter-btn.active');
+        if (activeBtn) {
+            activeBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
     }
 
     updateProgress();
@@ -169,4 +207,5 @@ document.addEventListener('keydown', (e) => {
 });
 
 // Init
+renderSubjectFilters();
 renderQuestion();

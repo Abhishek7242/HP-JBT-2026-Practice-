@@ -22,10 +22,28 @@ function shuffle(array) {
 // --- 1. MATHEMATICS (150 Questions) ---
 for (let i = 0; i < 30; i++) {
     // Arithmetic
-    let a1 = Math.floor(Math.random() * 500) + 100;
-    let b1 = Math.floor(Math.random() * 500) + 100;
-    let sum = a1 + b1;
-    addQuestion("Mathematics", "Arithmetic", `What is the sum of ${a1} and ${b1}?`, shuffle([`${sum}`, `${sum - 10}`, `${sum + 10}`, `${sum + 5}`]), `${sum}`);
+    let type = i % 4;
+    if (type === 0) {
+        let a1 = Math.floor(Math.random() * 500) + 100;
+        let b1 = Math.floor(Math.random() * 500) + 100;
+        let sum = a1 + b1;
+        addQuestion("Mathematics", "Arithmetic", `What is the sum of ${a1} and ${b1}?`, shuffle([`${sum}`, `${sum - 10}`, `${sum + 10}`, `${sum + 5}`]), `${sum}`);
+    } else if (type === 1) {
+        let a1 = Math.floor(Math.random() * 500) + 200;
+        let b1 = Math.floor(Math.random() * 200) + 10;
+        let diff = a1 - b1;
+        addQuestion("Mathematics", "Arithmetic", `What is the difference between ${a1} and ${b1}?`, shuffle([`${diff}`, `${diff - 10}`, `${diff + 10}`, `${diff + 5}`]), `${diff}`);
+    } else if (type === 2) {
+        let a1 = Math.floor(Math.random() * 50) + 10;
+        let b1 = Math.floor(Math.random() * 20) + 5;
+        let prod = a1 * b1;
+        addQuestion("Mathematics", "Arithmetic", `What is the product of ${a1} and ${b1}?`, shuffle([`${prod}`, `${prod - 10}`, `${prod + 10}`, `${prod + 5}`]), `${prod}`);
+    } else {
+        let b1 = Math.floor(Math.random() * 15) + 5;
+        let ans = Math.floor(Math.random() * 30) + 10;
+        let a1 = b1 * ans;
+        addQuestion("Mathematics", "Arithmetic", `What is ${a1} divided by ${b1}?`, shuffle([`${ans}`, `${ans - 2}`, `${ans + 2}`, `${ans + 1}`]), `${ans}`);
+    }
 
     // Percentages
     let percent = (Math.floor(Math.random() * 8) + 2) * 10; 

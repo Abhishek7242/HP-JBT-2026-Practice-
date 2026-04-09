@@ -3,59 +3,449 @@ export const hpJbtQuestions = [
         "id": 1,
         "subject": "Mathematics",
         "topic": "Arithmetic",
-        "question": "What is the sum of 361 and 486?",
+        "question": "What is the sum of 490 and 100?",
         "options": [
-            "857",
-            "837",
-            "852",
-            "847"
+            "600",
+            "580",
+            "590",
+            "595"
         ],
-        "answer": "847"
+        "answer": "590"
     },
     {
         "id": 2,
         "subject": "Mathematics",
         "topic": "Percentages",
-        "question": "What is 80% of 600?",
+        "question": "What is 40% of 450?",
         "options": [
-            "480",
-            "490",
-            "470",
-            "485"
+            "170",
+            "190",
+            "180",
+            "185"
         ],
-        "answer": "480"
+        "answer": "180"
     },
     {
         "id": 3,
         "subject": "Mathematics",
         "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹13000 at 7% per annum for 2 years.",
+        "question": "Find the simple interest on ₹12000 at 6% per annum for 4 years.",
         "options": [
-            "₹1870",
-            "₹1720",
-            "₹1920",
-            "₹1820"
+            "₹2880",
+            "₹2980",
+            "₹2780",
+            "₹2930"
         ],
-        "answer": "₹1820"
+        "answer": "₹2880"
     },
     {
         "id": 4,
         "subject": "Mathematics",
         "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=10 and y=4.",
+        "question": "Simplify (x+y)² where x=3 and y=7.",
         "options": [
-            "206",
-            "196",
-            "191",
-            "392"
+            "100",
+            "95",
+            "103",
+            "200"
         ],
-        "answer": "196"
+        "answer": "100"
     },
     {
         "id": 5,
         "subject": "Mathematics",
         "topic": "Speed & Distance",
-        "question": "A train travels 320 km at a speed of 80 km/h. How many hours will it take?",
+        "question": "A train travels 200 km at a speed of 50 km/h. How many hours will it take?",
+        "options": [
+            "6",
+            "3",
+            "5",
+            "4"
+        ],
+        "answer": "4"
+    },
+    {
+        "id": 6,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the difference between 267 and 105?",
+        "options": [
+            "167",
+            "172",
+            "152",
+            "162"
+        ],
+        "answer": "162"
+    },
+    {
+        "id": 7,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 20% of 300?",
+        "options": [
+            "70",
+            "65",
+            "60",
+            "50"
+        ],
+        "answer": "60"
+    },
+    {
+        "id": 8,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹14000 at 7% per annum for 2 years.",
+        "options": [
+            "₹1960",
+            "₹2010",
+            "₹2060",
+            "₹1860"
+        ],
+        "answer": "₹1960"
+    },
+    {
+        "id": 9,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=10 and y=2.",
+        "options": [
+            "144",
+            "139",
+            "154",
+            "288"
+        ],
+        "answer": "144"
+    },
+    {
+        "id": 10,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 120 km at a speed of 60 km/h. How many hours will it take?",
+        "options": [
+            "4",
+            "1",
+            "2",
+            "3"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": 11,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the product of 43 and 12?",
+        "options": [
+            "516",
+            "521",
+            "506",
+            "526"
+        ],
+        "answer": "516"
+    },
+    {
+        "id": 12,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 50% of 600?",
+        "options": [
+            "305",
+            "290",
+            "300",
+            "310"
+        ],
+        "answer": "300"
+    },
+    {
+        "id": 13,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹6000 at 9% per annum for 3 years.",
+        "options": [
+            "₹1670",
+            "₹1520",
+            "₹1720",
+            "₹1620"
+        ],
+        "answer": "₹1620"
+    },
+    {
+        "id": 14,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=8 and y=2.",
+        "options": [
+            "200",
+            "100",
+            "108",
+            "95"
+        ],
+        "answer": "100"
+    },
+    {
+        "id": 15,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 90 km at a speed of 30 km/h. How many hours will it take?",
+        "options": [
+            "3",
+            "5",
+            "4",
+            "2"
+        ],
+        "answer": "3"
+    },
+    {
+        "id": 16,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is 312 divided by 13?",
+        "options": [
+            "24",
+            "22",
+            "26",
+            "25"
+        ],
+        "answer": "24"
+    },
+    {
+        "id": 17,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 60% of 650?",
+        "options": [
+            "390",
+            "400",
+            "395",
+            "380"
+        ],
+        "answer": "390"
+    },
+    {
+        "id": 18,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹10000 at 8% per annum for 4 years.",
+        "options": [
+            "₹3200",
+            "₹3300",
+            "₹3100",
+            "₹3250"
+        ],
+        "answer": "₹3200"
+    },
+    {
+        "id": 19,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=6 and y=8.",
+        "options": [
+            "191",
+            "392",
+            "196",
+            "202"
+        ],
+        "answer": "196"
+    },
+    {
+        "id": 20,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 160 km at a speed of 80 km/h. How many hours will it take?",
+        "options": [
+            "1",
+            "4",
+            "3",
+            "2"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": 21,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the sum of 130 and 590?",
+        "options": [
+            "710",
+            "720",
+            "730",
+            "725"
+        ],
+        "answer": "720"
+    },
+    {
+        "id": 22,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 60% of 600?",
+        "options": [
+            "360",
+            "370",
+            "365",
+            "350"
+        ],
+        "answer": "360"
+    },
+    {
+        "id": 23,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹14000 at 5% per annum for 4 years.",
+        "options": [
+            "₹2900",
+            "₹2850",
+            "₹2800",
+            "₹2700"
+        ],
+        "answer": "₹2800"
+    },
+    {
+        "id": 24,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=7 and y=7.",
+        "options": [
+            "203",
+            "191",
+            "392",
+            "196"
+        ],
+        "answer": "196"
+    },
+    {
+        "id": 25,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 150 km at a speed of 50 km/h. How many hours will it take?",
+        "options": [
+            "5",
+            "2",
+            "4",
+            "3"
+        ],
+        "answer": "3"
+    },
+    {
+        "id": 26,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the difference between 579 and 206?",
+        "options": [
+            "363",
+            "378",
+            "373",
+            "383"
+        ],
+        "answer": "373"
+    },
+    {
+        "id": 27,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 70% of 650?",
+        "options": [
+            "454.99999999999994",
+            "444.99999999999994",
+            "459.99999999999994",
+            "464.99999999999994"
+        ],
+        "answer": "454.99999999999994"
+    },
+    {
+        "id": 28,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹13000 at 7% per annum for 4 years.",
+        "options": [
+            "₹3690",
+            "₹3540",
+            "₹3740",
+            "₹3640"
+        ],
+        "answer": "₹3640"
+    },
+    {
+        "id": 29,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=9 and y=11.",
+        "options": [
+            "400",
+            "800",
+            "395",
+            "409"
+        ],
+        "answer": "400"
+    },
+    {
+        "id": 30,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 240 km at a speed of 60 km/h. How many hours will it take?",
+        "options": [
+            "6",
+            "3",
+            "5",
+            "4"
+        ],
+        "answer": "4"
+    },
+    {
+        "id": 31,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the product of 49 and 17?",
+        "options": [
+            "833",
+            "823",
+            "843",
+            "838"
+        ],
+        "answer": "833"
+    },
+    {
+        "id": 32,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 90% of 350?",
+        "options": [
+            "305",
+            "320",
+            "325",
+            "315"
+        ],
+        "answer": "315"
+    },
+    {
+        "id": 33,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹13000 at 9% per annum for 4 years.",
+        "options": [
+            "₹4730",
+            "₹4580",
+            "₹4780",
+            "₹4680"
+        ],
+        "answer": "₹4680"
+    },
+    {
+        "id": 34,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=10 and y=3.",
+        "options": [
+            "338",
+            "169",
+            "164",
+            "179"
+        ],
+        "answer": "169"
+    },
+    {
+        "id": 35,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 120 km at a speed of 30 km/h. How many hours will it take?",
         "options": [
             "4",
             "5",
@@ -65,410 +455,215 @@ export const hpJbtQuestions = [
         "answer": "4"
     },
     {
-        "id": 6,
+        "id": 36,
         "subject": "Mathematics",
         "topic": "Arithmetic",
-        "question": "What is the sum of 445 and 280?",
+        "question": "What is 300 divided by 15?",
         "options": [
-            "735",
-            "725",
-            "730",
-            "715"
+            "18",
+            "22",
+            "20",
+            "21"
         ],
-        "answer": "725"
+        "answer": "20"
     },
     {
-        "id": 7,
+        "id": 37,
         "subject": "Mathematics",
         "topic": "Percentages",
-        "question": "What is 30% of 500?",
+        "question": "What is 90% of 450?",
         "options": [
-            "160",
-            "140",
-            "150",
-            "155"
-        ],
-        "answer": "150"
-    },
-    {
-        "id": 8,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹12000 at 7% per annum for 2 years.",
-        "options": [
-            "₹1680",
-            "₹1730",
-            "₹1780",
-            "₹1580"
-        ],
-        "answer": "₹1680"
-    },
-    {
-        "id": 9,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=9 and y=4.",
-        "options": [
-            "338",
-            "164",
-            "169",
-            "178"
-        ],
-        "answer": "169"
-    },
-    {
-        "id": 10,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 100 km at a speed of 50 km/h. How many hours will it take?",
-        "options": [
-            "4",
-            "1",
-            "3",
-            "2"
-        ],
-        "answer": "2"
-    },
-    {
-        "id": 11,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 560 and 195?",
-        "options": [
-            "760",
-            "755",
-            "745",
-            "765"
-        ],
-        "answer": "755"
-    },
-    {
-        "id": 12,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 20% of 500?",
-        "options": [
-            "100",
-            "110",
-            "90",
-            "105"
-        ],
-        "answer": "100"
-    },
-    {
-        "id": 13,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹13000 at 8% per annum for 2 years.",
-        "options": [
-            "₹2080",
-            "₹2180",
-            "₹1980",
-            "₹2130"
-        ],
-        "answer": "₹2080"
-    },
-    {
-        "id": 14,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=9 and y=11.",
-        "options": [
-            "400",
+            "405",
+            "415",
             "395",
-            "409",
-            "800"
+            "410"
         ],
-        "answer": "400"
+        "answer": "405"
     },
     {
-        "id": 15,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 320 km at a speed of 80 km/h. How many hours will it take?",
-        "options": [
-            "4",
-            "6",
-            "5",
-            "3"
-        ],
-        "answer": "4"
-    },
-    {
-        "id": 16,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 559 and 444?",
-        "options": [
-            "1003",
-            "1008",
-            "1013",
-            "993"
-        ],
-        "answer": "1003"
-    },
-    {
-        "id": 17,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 50% of 250?",
-        "options": [
-            "125",
-            "135",
-            "130",
-            "115"
-        ],
-        "answer": "125"
-    },
-    {
-        "id": 18,
+        "id": 38,
         "subject": "Mathematics",
         "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹13000 at 7% per annum for 4 years.",
+        "question": "Find the simple interest on ₹8000 at 9% per annum for 4 years.",
         "options": [
-            "₹3540",
-            "₹3740",
-            "₹3690",
-            "₹3640"
+            "₹2930",
+            "₹2780",
+            "₹2980",
+            "₹2880"
         ],
-        "answer": "₹3640"
+        "answer": "₹2880"
     },
     {
-        "id": 19,
+        "id": 39,
         "subject": "Mathematics",
         "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=9 and y=4.",
+        "question": "Simplify (x+y)² where x=5 and y=7.",
         "options": [
-            "338",
-            "178",
-            "164",
-            "169"
-        ],
-        "answer": "169"
-    },
-    {
-        "id": 20,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 120 km at a speed of 60 km/h. How many hours will it take?",
-        "options": [
-            "1",
-            "3",
-            "4",
-            "2"
-        ],
-        "answer": "2"
-    },
-    {
-        "id": 21,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 340 and 148?",
-        "options": [
-            "498",
-            "478",
-            "493",
-            "488"
-        ],
-        "answer": "488"
-    },
-    {
-        "id": 22,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 50% of 500?",
-        "options": [
-            "250",
-            "255",
-            "260",
-            "240"
-        ],
-        "answer": "250"
-    },
-    {
-        "id": 23,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹14000 at 6% per annum for 2 years.",
-        "options": [
-            "₹1730",
-            "₹1580",
-            "₹1680",
-            "₹1780"
-        ],
-        "answer": "₹1680"
-    },
-    {
-        "id": 24,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=6 and y=6.",
-        "options": [
-            "144",
             "139",
-            "288",
-            "150"
+            "144",
+            "149",
+            "288"
         ],
         "answer": "144"
     },
     {
-        "id": 25,
+        "id": 40,
         "subject": "Mathematics",
         "topic": "Speed & Distance",
-        "question": "A train travels 140 km at a speed of 70 km/h. How many hours will it take?",
+        "question": "A train travels 60 km at a speed of 30 km/h. How many hours will it take?",
         "options": [
+            "4",
             "1",
             "3",
-            "4",
             "2"
         ],
         "answer": "2"
     },
     {
-        "id": 26,
+        "id": 41,
         "subject": "Mathematics",
         "topic": "Arithmetic",
-        "question": "What is the sum of 599 and 164?",
+        "question": "What is the sum of 585 and 262?",
         "options": [
-            "768",
-            "773",
-            "753",
-            "763"
+            "852",
+            "857",
+            "837",
+            "847"
         ],
-        "answer": "763"
+        "answer": "847"
     },
     {
-        "id": 27,
+        "id": 42,
         "subject": "Mathematics",
         "topic": "Percentages",
-        "question": "What is 50% of 350?",
+        "question": "What is 30% of 400?",
         "options": [
-            "175",
-            "180",
-            "185",
-            "165"
+            "120",
+            "130",
+            "125",
+            "110"
         ],
-        "answer": "175"
+        "answer": "120"
     },
     {
-        "id": 28,
+        "id": 43,
         "subject": "Mathematics",
         "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹6000 at 9% per annum for 4 years.",
+        "question": "Find the simple interest on ₹11000 at 9% per annum for 3 years.",
         "options": [
-            "₹2160",
-            "₹2260",
-            "₹2210",
-            "₹2060"
+            "₹3020",
+            "₹2870",
+            "₹3070",
+            "₹2970"
         ],
-        "answer": "₹2160"
+        "answer": "₹2970"
     },
     {
-        "id": 29,
+        "id": 44,
         "subject": "Mathematics",
         "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=6 and y=9.",
+        "question": "Simplify (x+y)² where x=10 and y=6.",
         "options": [
-            "231",
-            "450",
-            "220",
-            "225"
+            "256",
+            "251",
+            "266",
+            "512"
         ],
-        "answer": "225"
+        "answer": "256"
     },
     {
-        "id": 30,
+        "id": 45,
         "subject": "Mathematics",
         "topic": "Speed & Distance",
-        "question": "A train travels 320 km at a speed of 80 km/h. How many hours will it take?",
-        "options": [
-            "4",
-            "5",
-            "6",
-            "3"
-        ],
-        "answer": "4"
-    },
-    {
-        "id": 31,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 282 and 252?",
-        "options": [
-            "539",
-            "524",
-            "534",
-            "544"
-        ],
-        "answer": "534"
-    },
-    {
-        "id": 32,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 20% of 350?",
-        "options": [
-            "70",
-            "80",
-            "75",
-            "60"
-        ],
-        "answer": "70"
-    },
-    {
-        "id": 33,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹8000 at 6% per annum for 2 years.",
-        "options": [
-            "₹1060",
-            "₹860",
-            "₹1010",
-            "₹960"
-        ],
-        "answer": "₹960"
-    },
-    {
-        "id": 34,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=4 and y=5.",
-        "options": [
-            "162",
-            "81",
-            "85",
-            "76"
-        ],
-        "answer": "81"
-    },
-    {
-        "id": 35,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 120 km at a speed of 60 km/h. How many hours will it take?",
+        "question": "A train travels 60 km at a speed of 30 km/h. How many hours will it take?",
         "options": [
             "2",
+            "4",
             "1",
-            "3",
-            "4"
+            "3"
         ],
         "answer": "2"
     },
     {
-        "id": 36,
+        "id": 46,
         "subject": "Mathematics",
         "topic": "Arithmetic",
-        "question": "What is the sum of 253 and 399?",
+        "question": "What is the difference between 574 and 124?",
         "options": [
-            "657",
-            "662",
-            "642",
-            "652"
+            "460",
+            "450",
+            "455",
+            "440"
         ],
-        "answer": "652"
+        "answer": "450"
     },
     {
-        "id": 37,
+        "id": 47,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 50% of 700?",
+        "options": [
+            "355",
+            "350",
+            "340",
+            "360"
+        ],
+        "answer": "350"
+    },
+    {
+        "id": 48,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹8000 at 5% per annum for 3 years.",
+        "options": [
+            "₹1100",
+            "₹1250",
+            "₹1200",
+            "₹1300"
+        ],
+        "answer": "₹1200"
+    },
+    {
+        "id": 49,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=5 and y=2.",
+        "options": [
+            "54",
+            "49",
+            "98",
+            "44"
+        ],
+        "answer": "49"
+    },
+    {
+        "id": 50,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 320 km at a speed of 80 km/h. How many hours will it take?",
+        "options": [
+            "3",
+            "5",
+            "6",
+            "4"
+        ],
+        "answer": "4"
+    },
+    {
+        "id": 51,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the product of 36 and 12?",
+        "options": [
+            "422",
+            "432",
+            "437",
+            "442"
+        ],
+        "answer": "432"
+    },
+    {
+        "id": 52,
         "subject": "Mathematics",
         "topic": "Percentages",
         "question": "What is 30% of 550?",
@@ -481,225 +676,30 @@ export const hpJbtQuestions = [
         "answer": "165"
     },
     {
-        "id": 38,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹9000 at 9% per annum for 2 years.",
-        "options": [
-            "₹1620",
-            "₹1720",
-            "₹1670",
-            "₹1520"
-        ],
-        "answer": "₹1620"
-    },
-    {
-        "id": 39,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=6 and y=4.",
-        "options": [
-            "106",
-            "95",
-            "100",
-            "200"
-        ],
-        "answer": "100"
-    },
-    {
-        "id": 40,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 120 km at a speed of 30 km/h. How many hours will it take?",
-        "options": [
-            "3",
-            "5",
-            "4",
-            "6"
-        ],
-        "answer": "4"
-    },
-    {
-        "id": 41,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 352 and 349?",
-        "options": [
-            "701",
-            "691",
-            "711",
-            "706"
-        ],
-        "answer": "701"
-    },
-    {
-        "id": 42,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 20% of 650?",
-        "options": [
-            "130",
-            "120",
-            "140",
-            "135"
-        ],
-        "answer": "130"
-    },
-    {
-        "id": 43,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹6000 at 5% per annum for 2 years.",
-        "options": [
-            "₹700",
-            "₹500",
-            "₹600",
-            "₹650"
-        ],
-        "answer": "₹600"
-    },
-    {
-        "id": 44,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=7 and y=10.",
-        "options": [
-            "578",
-            "296",
-            "284",
-            "289"
-        ],
-        "answer": "289"
-    },
-    {
-        "id": 45,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 180 km at a speed of 60 km/h. How many hours will it take?",
-        "options": [
-            "3",
-            "5",
-            "4",
-            "2"
-        ],
-        "answer": "3"
-    },
-    {
-        "id": 46,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 148 and 284?",
-        "options": [
-            "422",
-            "432",
-            "437",
-            "442"
-        ],
-        "answer": "432"
-    },
-    {
-        "id": 47,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 90% of 550?",
-        "options": [
-            "495",
-            "485",
-            "505",
-            "500"
-        ],
-        "answer": "495"
-    },
-    {
-        "id": 48,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹9000 at 8% per annum for 3 years.",
-        "options": [
-            "₹2060",
-            "₹2210",
-            "₹2260",
-            "₹2160"
-        ],
-        "answer": "₹2160"
-    },
-    {
-        "id": 49,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=5 and y=11.",
-        "options": [
-            "261",
-            "512",
-            "251",
-            "256"
-        ],
-        "answer": "256"
-    },
-    {
-        "id": 50,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 150 km at a speed of 50 km/h. How many hours will it take?",
-        "options": [
-            "4",
-            "5",
-            "2",
-            "3"
-        ],
-        "answer": "3"
-    },
-    {
-        "id": 51,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 488 and 461?",
-        "options": [
-            "949",
-            "939",
-            "954",
-            "959"
-        ],
-        "answer": "949"
-    },
-    {
-        "id": 52,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 30% of 650?",
-        "options": [
-            "205",
-            "195",
-            "185",
-            "200"
-        ],
-        "answer": "195"
-    },
-    {
         "id": 53,
         "subject": "Mathematics",
         "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹9000 at 9% per annum for 2 years.",
+        "question": "Find the simple interest on ₹8000 at 9% per annum for 2 years.",
         "options": [
-            "₹1520",
-            "₹1620",
-            "₹1720",
-            "₹1670"
+            "₹1540",
+            "₹1440",
+            "₹1340",
+            "₹1490"
         ],
-        "answer": "₹1620"
+        "answer": "₹1440"
     },
     {
         "id": 54,
         "subject": "Mathematics",
         "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=3 and y=11.",
+        "question": "Simplify (x+y)² where x=4 and y=11.",
         "options": [
-            "196",
-            "392",
-            "191",
-            "199"
+            "450",
+            "225",
+            "229",
+            "220"
         ],
-        "answer": "196"
+        "answer": "225"
     },
     {
         "id": 55,
@@ -707,10 +707,10 @@ export const hpJbtQuestions = [
         "topic": "Speed & Distance",
         "question": "A train travels 150 km at a speed of 50 km/h. How many hours will it take?",
         "options": [
-            "2",
-            "5",
+            "3",
             "4",
-            "3"
+            "2",
+            "5"
         ],
         "answer": "3"
     },
@@ -718,194 +718,194 @@ export const hpJbtQuestions = [
         "id": 56,
         "subject": "Mathematics",
         "topic": "Arithmetic",
-        "question": "What is the sum of 482 and 291?",
+        "question": "What is 319 divided by 11?",
         "options": [
-            "783",
-            "773",
-            "763",
-            "778"
+            "29",
+            "27",
+            "31",
+            "30"
         ],
-        "answer": "773"
+        "answer": "29"
     },
     {
         "id": 57,
         "subject": "Mathematics",
         "topic": "Percentages",
-        "question": "What is 80% of 300?",
+        "question": "What is 60% of 700?",
         "options": [
-            "240",
-            "250",
-            "245",
-            "230"
+            "430",
+            "425",
+            "410",
+            "420"
         ],
-        "answer": "240"
+        "answer": "420"
     },
     {
         "id": 58,
         "subject": "Mathematics",
         "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹7000 at 8% per annum for 3 years.",
+        "question": "Find the simple interest on ₹12000 at 8% per annum for 4 years.",
         "options": [
-            "₹1730",
-            "₹1780",
-            "₹1680",
-            "₹1580"
+            "₹3740",
+            "₹3940",
+            "₹3840",
+            "₹3890"
         ],
-        "answer": "₹1680"
+        "answer": "₹3840"
     },
     {
         "id": 59,
         "subject": "Mathematics",
         "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=7 and y=7.",
+        "question": "Simplify (x+y)² where x=8 and y=7.",
         "options": [
-            "191",
-            "203",
-            "196",
-            "392"
+            "450",
+            "225",
+            "220",
+            "233"
         ],
-        "answer": "196"
+        "answer": "225"
     },
     {
         "id": 60,
         "subject": "Mathematics",
         "topic": "Speed & Distance",
-        "question": "A train travels 210 km at a speed of 70 km/h. How many hours will it take?",
+        "question": "A train travels 80 km at a speed of 40 km/h. How many hours will it take?",
         "options": [
-            "5",
-            "2",
             "4",
-            "3"
+            "2",
+            "3",
+            "1"
         ],
-        "answer": "3"
+        "answer": "2"
     },
     {
         "id": 61,
         "subject": "Mathematics",
         "topic": "Arithmetic",
-        "question": "What is the sum of 297 and 338?",
+        "question": "What is the sum of 103 and 510?",
         "options": [
-            "635",
-            "625",
-            "640",
-            "645"
+            "603",
+            "618",
+            "613",
+            "623"
         ],
-        "answer": "635"
+        "answer": "613"
     },
     {
         "id": 62,
         "subject": "Mathematics",
         "topic": "Percentages",
-        "question": "What is 70% of 550?",
+        "question": "What is 40% of 300?",
         "options": [
-            "385",
-            "395",
-            "390",
-            "375"
+            "125",
+            "110",
+            "130",
+            "120"
         ],
-        "answer": "385"
+        "answer": "120"
     },
     {
         "id": 63,
         "subject": "Mathematics",
         "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹6000 at 7% per annum for 3 years.",
+        "question": "Find the simple interest on ₹9000 at 9% per annum for 4 years.",
         "options": [
-            "₹1310",
-            "₹1160",
-            "₹1360",
-            "₹1260"
+            "₹3140",
+            "₹3290",
+            "₹3340",
+            "₹3240"
         ],
-        "answer": "₹1260"
+        "answer": "₹3240"
     },
     {
         "id": 64,
         "subject": "Mathematics",
         "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=10 and y=11.",
+        "question": "Simplify (x+y)² where x=2 and y=8.",
         "options": [
-            "451",
-            "882",
-            "436",
-            "441"
+            "200",
+            "102",
+            "95",
+            "100"
         ],
-        "answer": "441"
+        "answer": "100"
     },
     {
         "id": 65,
         "subject": "Mathematics",
         "topic": "Speed & Distance",
-        "question": "A train travels 240 km at a speed of 80 km/h. How many hours will it take?",
+        "question": "A train travels 200 km at a speed of 50 km/h. How many hours will it take?",
         "options": [
-            "3",
             "4",
-            "2",
-            "5"
+            "5",
+            "3",
+            "6"
         ],
-        "answer": "3"
+        "answer": "4"
     },
     {
         "id": 66,
         "subject": "Mathematics",
         "topic": "Arithmetic",
-        "question": "What is the sum of 519 and 368?",
+        "question": "What is the difference between 277 and 17?",
         "options": [
-            "897",
-            "877",
-            "887",
-            "892"
+            "265",
+            "270",
+            "250",
+            "260"
         ],
-        "answer": "887"
+        "answer": "260"
     },
     {
         "id": 67,
         "subject": "Mathematics",
         "topic": "Percentages",
-        "question": "What is 60% of 500?",
+        "question": "What is 20% of 550?",
         "options": [
-            "310",
-            "290",
-            "305",
-            "300"
+            "120",
+            "115",
+            "100",
+            "110"
         ],
-        "answer": "300"
+        "answer": "110"
     },
     {
         "id": 68,
         "subject": "Mathematics",
         "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹14000 at 7% per annum for 4 years.",
+        "question": "Find the simple interest on ₹10000 at 8% per annum for 3 years.",
         "options": [
-            "₹3820",
-            "₹4020",
-            "₹3970",
-            "₹3920"
+            "₹2400",
+            "₹2500",
+            "₹2450",
+            "₹2300"
         ],
-        "answer": "₹3920"
+        "answer": "₹2400"
     },
     {
         "id": 69,
         "subject": "Mathematics",
         "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=10 and y=9.",
+        "question": "Simplify (x+y)² where x=10 and y=6.",
         "options": [
-            "361",
-            "356",
-            "371",
-            "722"
+            "256",
+            "512",
+            "251",
+            "266"
         ],
-        "answer": "361"
+        "answer": "256"
     },
     {
         "id": 70,
         "subject": "Mathematics",
         "topic": "Speed & Distance",
-        "question": "A train travels 200 km at a speed of 50 km/h. How many hours will it take?",
+        "question": "A train travels 320 km at a speed of 80 km/h. How many hours will it take?",
         "options": [
+            "3",
             "6",
-            "5",
             "4",
-            "3"
+            "5"
         ],
         "answer": "4"
     },
@@ -913,800 +913,20 @@ export const hpJbtQuestions = [
         "id": 71,
         "subject": "Mathematics",
         "topic": "Arithmetic",
-        "question": "What is the sum of 273 and 182?",
+        "question": "What is the product of 19 and 14?",
         "options": [
-            "445",
-            "455",
-            "465",
-            "460"
+            "276",
+            "256",
+            "271",
+            "266"
         ],
-        "answer": "455"
+        "answer": "266"
     },
     {
         "id": 72,
         "subject": "Mathematics",
         "topic": "Percentages",
-        "question": "What is 70% of 650?",
-        "options": [
-            "459.99999999999994",
-            "444.99999999999994",
-            "464.99999999999994",
-            "454.99999999999994"
-        ],
-        "answer": "454.99999999999994"
-    },
-    {
-        "id": 73,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹5000 at 8% per annum for 4 years.",
-        "options": [
-            "₹1700",
-            "₹1500",
-            "₹1600",
-            "₹1650"
-        ],
-        "answer": "₹1600"
-    },
-    {
-        "id": 74,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=4 and y=6.",
-        "options": [
-            "200",
-            "95",
-            "100",
-            "104"
-        ],
-        "answer": "100"
-    },
-    {
-        "id": 75,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 120 km at a speed of 40 km/h. How many hours will it take?",
-        "options": [
-            "2",
-            "4",
-            "3",
-            "5"
-        ],
-        "answer": "3"
-    },
-    {
-        "id": 76,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 101 and 241?",
-        "options": [
-            "342",
-            "347",
-            "352",
-            "332"
-        ],
-        "answer": "342"
-    },
-    {
-        "id": 77,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 30% of 700?",
-        "options": [
-            "200",
-            "215",
-            "210",
-            "220"
-        ],
-        "answer": "210"
-    },
-    {
-        "id": 78,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹13000 at 6% per annum for 4 years.",
-        "options": [
-            "₹3170",
-            "₹3120",
-            "₹3220",
-            "₹3020"
-        ],
-        "answer": "₹3120"
-    },
-    {
-        "id": 79,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=5 and y=10.",
-        "options": [
-            "220",
-            "230",
-            "225",
-            "450"
-        ],
-        "answer": "225"
-    },
-    {
-        "id": 80,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 120 km at a speed of 40 km/h. How many hours will it take?",
-        "options": [
-            "5",
-            "4",
-            "2",
-            "3"
-        ],
-        "answer": "3"
-    },
-    {
-        "id": 81,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 358 and 559?",
-        "options": [
-            "917",
-            "907",
-            "927",
-            "922"
-        ],
-        "answer": "917"
-    },
-    {
-        "id": 82,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 30% of 700?",
-        "options": [
-            "215",
-            "210",
-            "220",
-            "200"
-        ],
-        "answer": "210"
-    },
-    {
-        "id": 83,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹9000 at 9% per annum for 4 years.",
-        "options": [
-            "₹3140",
-            "₹3340",
-            "₹3290",
-            "₹3240"
-        ],
-        "answer": "₹3240"
-    },
-    {
-        "id": 84,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=4 and y=3.",
-        "options": [
-            "53",
-            "44",
-            "98",
-            "49"
-        ],
-        "answer": "49"
-    },
-    {
-        "id": 85,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 60 km at a speed of 30 km/h. How many hours will it take?",
-        "options": [
-            "2",
-            "3",
-            "4",
-            "1"
-        ],
-        "answer": "2"
-    },
-    {
-        "id": 86,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 455 and 355?",
-        "options": [
-            "810",
-            "800",
-            "815",
-            "820"
-        ],
-        "answer": "810"
-    },
-    {
-        "id": 87,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 20% of 500?",
-        "options": [
-            "105",
-            "90",
-            "110",
-            "100"
-        ],
-        "answer": "100"
-    },
-    {
-        "id": 88,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹7000 at 9% per annum for 3 years.",
-        "options": [
-            "₹1890",
-            "₹1990",
-            "₹1790",
-            "₹1940"
-        ],
-        "answer": "₹1890"
-    },
-    {
-        "id": 89,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=2 and y=8.",
-        "options": [
-            "95",
-            "200",
-            "100",
-            "102"
-        ],
-        "answer": "100"
-    },
-    {
-        "id": 90,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 280 km at a speed of 70 km/h. How many hours will it take?",
-        "options": [
-            "6",
-            "3",
-            "5",
-            "4"
-        ],
-        "answer": "4"
-    },
-    {
-        "id": 91,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 225 and 541?",
-        "options": [
-            "771",
-            "766",
-            "776",
-            "756"
-        ],
-        "answer": "766"
-    },
-    {
-        "id": 92,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 70% of 400?",
-        "options": [
-            "280",
-            "285",
-            "270",
-            "290"
-        ],
-        "answer": "280"
-    },
-    {
-        "id": 93,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹8000 at 5% per annum for 4 years.",
-        "options": [
-            "₹1500",
-            "₹1700",
-            "₹1600",
-            "₹1650"
-        ],
-        "answer": "₹1600"
-    },
-    {
-        "id": 94,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=5 and y=5.",
-        "options": [
-            "200",
-            "105",
-            "95",
-            "100"
-        ],
-        "answer": "100"
-    },
-    {
-        "id": 95,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 160 km at a speed of 80 km/h. How many hours will it take?",
-        "options": [
-            "1",
-            "2",
-            "4",
-            "3"
-        ],
-        "answer": "2"
-    },
-    {
-        "id": 96,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 316 and 253?",
-        "options": [
-            "574",
-            "579",
-            "559",
-            "569"
-        ],
-        "answer": "569"
-    },
-    {
-        "id": 97,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 30% of 300?",
-        "options": [
-            "100",
-            "90",
-            "95",
-            "80"
-        ],
-        "answer": "90"
-    },
-    {
-        "id": 98,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹10000 at 5% per annum for 3 years.",
-        "options": [
-            "₹1550",
-            "₹1400",
-            "₹1600",
-            "₹1500"
-        ],
-        "answer": "₹1500"
-    },
-    {
-        "id": 99,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=6 and y=11.",
-        "options": [
-            "289",
-            "284",
-            "295",
-            "578"
-        ],
-        "answer": "289"
-    },
-    {
-        "id": 100,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 60 km at a speed of 30 km/h. How many hours will it take?",
-        "options": [
-            "2",
-            "3",
-            "1",
-            "4"
-        ],
-        "answer": "2"
-    },
-    {
-        "id": 101,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 372 and 182?",
-        "options": [
-            "564",
-            "544",
-            "554",
-            "559"
-        ],
-        "answer": "554"
-    },
-    {
-        "id": 102,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 50% of 650?",
-        "options": [
-            "325",
-            "335",
-            "330",
-            "315"
-        ],
-        "answer": "325"
-    },
-    {
-        "id": 103,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹7000 at 5% per annum for 2 years.",
-        "options": [
-            "₹750",
-            "₹700",
-            "₹600",
-            "₹800"
-        ],
-        "answer": "₹700"
-    },
-    {
-        "id": 104,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=6 and y=8.",
-        "options": [
-            "196",
-            "191",
-            "202",
-            "392"
-        ],
-        "answer": "196"
-    },
-    {
-        "id": 105,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 60 km at a speed of 30 km/h. How many hours will it take?",
-        "options": [
-            "4",
-            "1",
-            "3",
-            "2"
-        ],
-        "answer": "2"
-    },
-    {
-        "id": 106,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 275 and 340?",
-        "options": [
-            "615",
-            "605",
-            "625",
-            "620"
-        ],
-        "answer": "615"
-    },
-    {
-        "id": 107,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 20% of 450?",
-        "options": [
-            "80",
-            "100",
-            "95",
-            "90"
-        ],
-        "answer": "90"
-    },
-    {
-        "id": 108,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹7000 at 9% per annum for 3 years.",
-        "options": [
-            "₹1990",
-            "₹1940",
-            "₹1790",
-            "₹1890"
-        ],
-        "answer": "₹1890"
-    },
-    {
-        "id": 109,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=10 and y=5.",
-        "options": [
-            "220",
-            "225",
-            "235",
-            "450"
-        ],
-        "answer": "225"
-    },
-    {
-        "id": 110,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 140 km at a speed of 70 km/h. How many hours will it take?",
-        "options": [
-            "2",
-            "3",
-            "1",
-            "4"
-        ],
-        "answer": "2"
-    },
-    {
-        "id": 111,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 502 and 270?",
-        "options": [
-            "782",
-            "777",
-            "772",
-            "762"
-        ],
-        "answer": "772"
-    },
-    {
-        "id": 112,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 50% of 650?",
-        "options": [
-            "325",
-            "330",
-            "335",
-            "315"
-        ],
-        "answer": "325"
-    },
-    {
-        "id": 113,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹8000 at 8% per annum for 3 years.",
-        "options": [
-            "₹1920",
-            "₹1970",
-            "₹2020",
-            "₹1820"
-        ],
-        "answer": "₹1920"
-    },
-    {
-        "id": 114,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=9 and y=2.",
-        "options": [
-            "130",
-            "116",
-            "121",
-            "242"
-        ],
-        "answer": "121"
-    },
-    {
-        "id": 115,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 200 km at a speed of 50 km/h. How many hours will it take?",
-        "options": [
-            "4",
-            "5",
-            "6",
-            "3"
-        ],
-        "answer": "4"
-    },
-    {
-        "id": 116,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 473 and 436?",
-        "options": [
-            "919",
-            "914",
-            "899",
-            "909"
-        ],
-        "answer": "909"
-    },
-    {
-        "id": 117,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 40% of 250?",
-        "options": [
-            "100",
-            "105",
-            "110",
-            "90"
-        ],
-        "answer": "100"
-    },
-    {
-        "id": 118,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹14000 at 6% per annum for 4 years.",
-        "options": [
-            "₹3410",
-            "₹3460",
-            "₹3360",
-            "₹3260"
-        ],
-        "answer": "₹3360"
-    },
-    {
-        "id": 119,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=10 and y=7.",
-        "options": [
-            "284",
-            "299",
-            "289",
-            "578"
-        ],
-        "answer": "289"
-    },
-    {
-        "id": 120,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 240 km at a speed of 60 km/h. How many hours will it take?",
-        "options": [
-            "3",
-            "5",
-            "4",
-            "6"
-        ],
-        "answer": "4"
-    },
-    {
-        "id": 121,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 464 and 306?",
-        "options": [
-            "770",
-            "760",
-            "780",
-            "775"
-        ],
-        "answer": "770"
-    },
-    {
-        "id": 122,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 70% of 500?",
-        "options": [
-            "340",
-            "355",
-            "360",
-            "350"
-        ],
-        "answer": "350"
-    },
-    {
-        "id": 123,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹12000 at 7% per annum for 2 years.",
-        "options": [
-            "₹1580",
-            "₹1780",
-            "₹1680",
-            "₹1730"
-        ],
-        "answer": "₹1680"
-    },
-    {
-        "id": 124,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=9 and y=5.",
-        "options": [
-            "191",
-            "196",
-            "392",
-            "205"
-        ],
-        "answer": "196"
-    },
-    {
-        "id": 125,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 240 km at a speed of 80 km/h. How many hours will it take?",
-        "options": [
-            "3",
-            "4",
-            "2",
-            "5"
-        ],
-        "answer": "3"
-    },
-    {
-        "id": 126,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 350 and 532?",
-        "options": [
-            "882",
-            "872",
-            "892",
-            "887"
-        ],
-        "answer": "882"
-    },
-    {
-        "id": 127,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 90% of 550?",
-        "options": [
-            "485",
-            "500",
-            "505",
-            "495"
-        ],
-        "answer": "495"
-    },
-    {
-        "id": 128,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹12000 at 7% per annum for 4 years.",
-        "options": [
-            "₹3360",
-            "₹3460",
-            "₹3260",
-            "₹3410"
-        ],
-        "answer": "₹3360"
-    },
-    {
-        "id": 129,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=6 and y=5.",
-        "options": [
-            "242",
-            "127",
-            "121",
-            "116"
-        ],
-        "answer": "121"
-    },
-    {
-        "id": 130,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 120 km at a speed of 60 km/h. How many hours will it take?",
-        "options": [
-            "2",
-            "4",
-            "3",
-            "1"
-        ],
-        "answer": "2"
-    },
-    {
-        "id": 131,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 375 and 405?",
-        "options": [
-            "785",
-            "780",
-            "770",
-            "790"
-        ],
-        "answer": "780"
-    },
-    {
-        "id": 132,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 90% of 300?",
+        "question": "What is 60% of 450?",
         "options": [
             "280",
             "270",
@@ -1716,101 +936,36 @@ export const hpJbtQuestions = [
         "answer": "270"
     },
     {
-        "id": 133,
+        "id": 73,
         "subject": "Mathematics",
         "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹9000 at 5% per annum for 2 years.",
+        "question": "Find the simple interest on ₹10000 at 7% per annum for 3 years.",
         "options": [
-            "₹950",
-            "₹1000",
-            "₹800",
-            "₹900"
+            "₹2150",
+            "₹2000",
+            "₹2100",
+            "₹2200"
         ],
-        "answer": "₹900"
+        "answer": "₹2100"
     },
     {
-        "id": 134,
+        "id": 74,
         "subject": "Mathematics",
         "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=7 and y=5.",
+        "question": "Simplify (x+y)² where x=4 and y=6.",
         "options": [
-            "288",
-            "139",
-            "151",
-            "144"
+            "200",
+            "104",
+            "95",
+            "100"
         ],
-        "answer": "144"
+        "answer": "100"
     },
     {
-        "id": 135,
+        "id": 75,
         "subject": "Mathematics",
         "topic": "Speed & Distance",
-        "question": "A train travels 240 km at a speed of 60 km/h. How many hours will it take?",
-        "options": [
-            "4",
-            "3",
-            "6",
-            "5"
-        ],
-        "answer": "4"
-    },
-    {
-        "id": 136,
-        "subject": "Mathematics",
-        "topic": "Arithmetic",
-        "question": "What is the sum of 450 and 526?",
-        "options": [
-            "986",
-            "966",
-            "976",
-            "981"
-        ],
-        "answer": "976"
-    },
-    {
-        "id": 137,
-        "subject": "Mathematics",
-        "topic": "Percentages",
-        "question": "What is 60% of 250?",
-        "options": [
-            "150",
-            "140",
-            "155",
-            "160"
-        ],
-        "answer": "150"
-    },
-    {
-        "id": 138,
-        "subject": "Mathematics",
-        "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹8000 at 7% per annum for 3 years.",
-        "options": [
-            "₹1680",
-            "₹1780",
-            "₹1580",
-            "₹1730"
-        ],
-        "answer": "₹1680"
-    },
-    {
-        "id": 139,
-        "subject": "Mathematics",
-        "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=11 and y=4.",
-        "options": [
-            "236",
-            "220",
-            "450",
-            "225"
-        ],
-        "answer": "225"
-    },
-    {
-        "id": 140,
-        "subject": "Mathematics",
-        "topic": "Speed & Distance",
-        "question": "A train travels 240 km at a speed of 60 km/h. How many hours will it take?",
+        "question": "A train travels 120 km at a speed of 30 km/h. How many hours will it take?",
         "options": [
             "4",
             "5",
@@ -1820,33 +975,98 @@ export const hpJbtQuestions = [
         "answer": "4"
     },
     {
-        "id": 141,
+        "id": 76,
         "subject": "Mathematics",
         "topic": "Arithmetic",
-        "question": "What is the sum of 541 and 251?",
+        "question": "What is 507 divided by 13?",
         "options": [
-            "797",
-            "802",
-            "782",
-            "792"
+            "39",
+            "37",
+            "41",
+            "40"
         ],
-        "answer": "792"
+        "answer": "39"
     },
     {
-        "id": 142,
+        "id": 77,
         "subject": "Mathematics",
         "topic": "Percentages",
-        "question": "What is 50% of 550?",
+        "question": "What is 80% of 250?",
         "options": [
-            "280",
-            "265",
-            "285",
-            "275"
+            "190",
+            "210",
+            "205",
+            "200"
         ],
-        "answer": "275"
+        "answer": "200"
     },
     {
-        "id": 143,
+        "id": 78,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹7000 at 5% per annum for 4 years.",
+        "options": [
+            "₹1500",
+            "₹1400",
+            "₹1450",
+            "₹1300"
+        ],
+        "answer": "₹1400"
+    },
+    {
+        "id": 79,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=3 and y=5.",
+        "options": [
+            "128",
+            "67",
+            "59",
+            "64"
+        ],
+        "answer": "64"
+    },
+    {
+        "id": 80,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 160 km at a speed of 40 km/h. How many hours will it take?",
+        "options": [
+            "4",
+            "5",
+            "3",
+            "6"
+        ],
+        "answer": "4"
+    },
+    {
+        "id": 81,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the sum of 552 and 112?",
+        "options": [
+            "664",
+            "654",
+            "674",
+            "669"
+        ],
+        "answer": "664"
+    },
+    {
+        "id": 82,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 50% of 250?",
+        "options": [
+            "135",
+            "130",
+            "125",
+            "115"
+        ],
+        "answer": "125"
+    },
+    {
+        "id": 83,
         "subject": "Mathematics",
         "topic": "Simple Interest",
         "question": "Find the simple interest on ₹6000 at 6% per annum for 3 years.",
@@ -1859,23 +1079,673 @@ export const hpJbtQuestions = [
         "answer": "₹1080"
     },
     {
-        "id": 144,
+        "id": 84,
         "subject": "Mathematics",
         "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=5 and y=8.",
+        "question": "Simplify (x+y)² where x=2 and y=10.",
         "options": [
-            "164",
+            "288",
+            "146",
+            "144",
+            "139"
+        ],
+        "answer": "144"
+    },
+    {
+        "id": 85,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 120 km at a speed of 30 km/h. How many hours will it take?",
+        "options": [
+            "4",
+            "6",
+            "3",
+            "5"
+        ],
+        "answer": "4"
+    },
+    {
+        "id": 86,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the difference between 299 and 11?",
+        "options": [
+            "278",
+            "293",
+            "298",
+            "288"
+        ],
+        "answer": "288"
+    },
+    {
+        "id": 87,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 50% of 300?",
+        "options": [
+            "155",
+            "140",
+            "160",
+            "150"
+        ],
+        "answer": "150"
+    },
+    {
+        "id": 88,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹11000 at 9% per annum for 2 years.",
+        "options": [
+            "₹1980",
+            "₹2080",
+            "₹2030",
+            "₹1880"
+        ],
+        "answer": "₹1980"
+    },
+    {
+        "id": 89,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=11 and y=8.",
+        "options": [
+            "356",
+            "372",
+            "361",
+            "722"
+        ],
+        "answer": "361"
+    },
+    {
+        "id": 90,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 240 km at a speed of 60 km/h. How many hours will it take?",
+        "options": [
+            "4",
+            "6",
+            "5",
+            "3"
+        ],
+        "answer": "4"
+    },
+    {
+        "id": 91,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the product of 54 and 11?",
+        "options": [
+            "594",
+            "584",
+            "604",
+            "599"
+        ],
+        "answer": "594"
+    },
+    {
+        "id": 92,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 40% of 600?",
+        "options": [
+            "245",
+            "240",
+            "250",
+            "230"
+        ],
+        "answer": "240"
+    },
+    {
+        "id": 93,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹14000 at 8% per annum for 3 years.",
+        "options": [
+            "₹3410",
+            "₹3260",
+            "₹3460",
+            "₹3360"
+        ],
+        "answer": "₹3360"
+    },
+    {
+        "id": 94,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=2 and y=4.",
+        "options": [
+            "36",
+            "31",
+            "38",
+            "72"
+        ],
+        "answer": "36"
+    },
+    {
+        "id": 95,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 100 km at a speed of 50 km/h. How many hours will it take?",
+        "options": [
+            "4",
+            "1",
+            "3",
+            "2"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": 96,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is 532 divided by 19?",
+        "options": [
+            "29",
+            "30",
+            "26",
+            "28"
+        ],
+        "answer": "28"
+    },
+    {
+        "id": 97,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 80% of 600?",
+        "options": [
+            "470",
+            "480",
+            "490",
+            "485"
+        ],
+        "answer": "480"
+    },
+    {
+        "id": 98,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹5000 at 6% per annum for 3 years.",
+        "options": [
+            "₹800",
+            "₹950",
+            "₹1000",
+            "₹900"
+        ],
+        "answer": "₹900"
+    },
+    {
+        "id": 99,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=7 and y=11.",
+        "options": [
+            "648",
+            "331",
+            "319",
+            "324"
+        ],
+        "answer": "324"
+    },
+    {
+        "id": 100,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 60 km at a speed of 30 km/h. How many hours will it take?",
+        "options": [
+            "2",
+            "4",
+            "3",
+            "1"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": 101,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the sum of 276 and 283?",
+        "options": [
+            "564",
+            "559",
+            "549",
+            "569"
+        ],
+        "answer": "559"
+    },
+    {
+        "id": 102,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 90% of 400?",
+        "options": [
+            "370",
+            "360",
+            "350",
+            "365"
+        ],
+        "answer": "360"
+    },
+    {
+        "id": 103,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹14000 at 9% per annum for 3 years.",
+        "options": [
+            "₹3780",
+            "₹3830",
+            "₹3880",
+            "₹3680"
+        ],
+        "answer": "₹3780"
+    },
+    {
+        "id": 104,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=9 and y=6.",
+        "options": [
+            "450",
+            "220",
+            "234",
+            "225"
+        ],
+        "answer": "225"
+    },
+    {
+        "id": 105,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 140 km at a speed of 70 km/h. How many hours will it take?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": 106,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the difference between 281 and 66?",
+        "options": [
+            "220",
+            "205",
+            "215",
+            "225"
+        ],
+        "answer": "215"
+    },
+    {
+        "id": 107,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 50% of 450?",
+        "options": [
+            "225",
+            "235",
+            "215",
+            "230"
+        ],
+        "answer": "225"
+    },
+    {
+        "id": 108,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹11000 at 5% per annum for 3 years.",
+        "options": [
+            "₹1700",
+            "₹1650",
+            "₹1750",
+            "₹1550"
+        ],
+        "answer": "₹1650"
+    },
+    {
+        "id": 109,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=8 and y=5.",
+        "options": [
+            "177",
+            "338",
             "169",
-            "174",
-            "338"
+            "164"
         ],
         "answer": "169"
     },
     {
-        "id": 145,
+        "id": 110,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 210 km at a speed of 70 km/h. How many hours will it take?",
+        "options": [
+            "5",
+            "3",
+            "4",
+            "2"
+        ],
+        "answer": "3"
+    },
+    {
+        "id": 111,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the product of 22 and 18?",
+        "options": [
+            "396",
+            "401",
+            "386",
+            "406"
+        ],
+        "answer": "396"
+    },
+    {
+        "id": 112,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 20% of 400?",
+        "options": [
+            "85",
+            "70",
+            "90",
+            "80"
+        ],
+        "answer": "80"
+    },
+    {
+        "id": 113,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹5000 at 7% per annum for 3 years.",
+        "options": [
+            "₹1100",
+            "₹950",
+            "₹1150",
+            "₹1050"
+        ],
+        "answer": "₹1050"
+    },
+    {
+        "id": 114,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=5 and y=6.",
+        "options": [
+            "242",
+            "126",
+            "116",
+            "121"
+        ],
+        "answer": "121"
+    },
+    {
+        "id": 115,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 140 km at a speed of 70 km/h. How many hours will it take?",
+        "options": [
+            "2",
+            "3",
+            "1",
+            "4"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": 116,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is 646 divided by 17?",
+        "options": [
+            "40",
+            "38",
+            "39",
+            "36"
+        ],
+        "answer": "38"
+    },
+    {
+        "id": 117,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 30% of 350?",
+        "options": [
+            "95",
+            "115",
+            "110",
+            "105"
+        ],
+        "answer": "105"
+    },
+    {
+        "id": 118,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹9000 at 6% per annum for 2 years.",
+        "options": [
+            "₹1080",
+            "₹1180",
+            "₹980",
+            "₹1130"
+        ],
+        "answer": "₹1080"
+    },
+    {
+        "id": 119,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=4 and y=2.",
+        "options": [
+            "36",
+            "40",
+            "31",
+            "72"
+        ],
+        "answer": "36"
+    },
+    {
+        "id": 120,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 160 km at a speed of 80 km/h. How many hours will it take?",
+        "options": [
+            "2",
+            "4",
+            "3",
+            "1"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": 121,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the sum of 141 and 277?",
+        "options": [
+            "418",
+            "408",
+            "423",
+            "428"
+        ],
+        "answer": "418"
+    },
+    {
+        "id": 122,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 90% of 250?",
+        "options": [
+            "230",
+            "225",
+            "235",
+            "215"
+        ],
+        "answer": "225"
+    },
+    {
+        "id": 123,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹13000 at 9% per annum for 4 years.",
+        "options": [
+            "₹4580",
+            "₹4780",
+            "₹4680",
+            "₹4730"
+        ],
+        "answer": "₹4680"
+    },
+    {
+        "id": 124,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=7 and y=6.",
+        "options": [
+            "164",
+            "169",
+            "338",
+            "176"
+        ],
+        "answer": "169"
+    },
+    {
+        "id": 125,
         "subject": "Mathematics",
         "topic": "Speed & Distance",
         "question": "A train travels 120 km at a speed of 40 km/h. How many hours will it take?",
+        "options": [
+            "4",
+            "3",
+            "5",
+            "2"
+        ],
+        "answer": "3"
+    },
+    {
+        "id": 126,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the difference between 648 and 146?",
+        "options": [
+            "512",
+            "492",
+            "502",
+            "507"
+        ],
+        "answer": "502"
+    },
+    {
+        "id": 127,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 70% of 650?",
+        "options": [
+            "459.99999999999994",
+            "444.99999999999994",
+            "464.99999999999994",
+            "454.99999999999994"
+        ],
+        "answer": "454.99999999999994"
+    },
+    {
+        "id": 128,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹9000 at 9% per annum for 2 years.",
+        "options": [
+            "₹1620",
+            "₹1720",
+            "₹1520",
+            "₹1670"
+        ],
+        "answer": "₹1620"
+    },
+    {
+        "id": 129,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=5 and y=9.",
+        "options": [
+            "191",
+            "392",
+            "201",
+            "196"
+        ],
+        "answer": "196"
+    },
+    {
+        "id": 130,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 160 km at a speed of 80 km/h. How many hours will it take?",
+        "options": [
+            "4",
+            "2",
+            "3",
+            "1"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": 131,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the product of 32 and 10?",
+        "options": [
+            "310",
+            "325",
+            "330",
+            "320"
+        ],
+        "answer": "320"
+    },
+    {
+        "id": 132,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 40% of 550?",
+        "options": [
+            "210",
+            "225",
+            "230",
+            "220"
+        ],
+        "answer": "220"
+    },
+    {
+        "id": 133,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹13000 at 6% per annum for 4 years.",
+        "options": [
+            "₹3170",
+            "₹3220",
+            "₹3120",
+            "₹3020"
+        ],
+        "answer": "₹3120"
+    },
+    {
+        "id": 134,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=7 and y=7.",
+        "options": [
+            "392",
+            "203",
+            "191",
+            "196"
+        ],
+        "answer": "196"
+    },
+    {
+        "id": 135,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 210 km at a speed of 70 km/h. How many hours will it take?",
         "options": [
             "5",
             "2",
@@ -1885,62 +1755,62 @@ export const hpJbtQuestions = [
         "answer": "3"
     },
     {
-        "id": 146,
+        "id": 136,
         "subject": "Mathematics",
         "topic": "Arithmetic",
-        "question": "What is the sum of 409 and 545?",
+        "question": "What is 264 divided by 11?",
         "options": [
-            "954",
-            "944",
-            "959",
-            "964"
+            "24",
+            "22",
+            "25",
+            "26"
         ],
-        "answer": "954"
+        "answer": "24"
     },
     {
-        "id": 147,
+        "id": 137,
         "subject": "Mathematics",
         "topic": "Percentages",
-        "question": "What is 90% of 250?",
+        "question": "What is 40% of 500?",
         "options": [
-            "230",
-            "215",
-            "235",
-            "225"
+            "205",
+            "200",
+            "210",
+            "190"
         ],
-        "answer": "225"
+        "answer": "200"
     },
     {
-        "id": 148,
+        "id": 138,
         "subject": "Mathematics",
         "topic": "Simple Interest",
-        "question": "Find the simple interest on ₹11000 at 8% per annum for 3 years.",
+        "question": "Find the simple interest on ₹14000 at 8% per annum for 3 years.",
         "options": [
-            "₹2640",
-            "₹2690",
-            "₹2740",
-            "₹2540"
+            "₹3460",
+            "₹3410",
+            "₹3360",
+            "₹3260"
         ],
-        "answer": "₹2640"
+        "answer": "₹3360"
     },
     {
-        "id": 149,
+        "id": 139,
         "subject": "Mathematics",
         "topic": "Algebra",
-        "question": "Simplify (x+y)² where x=10 and y=3.",
+        "question": "Simplify (x+y)² where x=3 and y=4.",
         "options": [
-            "338",
-            "179",
-            "164",
-            "169"
+            "49",
+            "52",
+            "98",
+            "44"
         ],
-        "answer": "169"
+        "answer": "49"
     },
     {
-        "id": 150,
+        "id": 140,
         "subject": "Mathematics",
         "topic": "Speed & Distance",
-        "question": "A train travels 150 km at a speed of 50 km/h. How many hours will it take?",
+        "question": "A train travels 240 km at a speed of 80 km/h. How many hours will it take?",
         "options": [
             "2",
             "4",
@@ -1950,15 +1820,145 @@ export const hpJbtQuestions = [
         "answer": "3"
     },
     {
+        "id": 141,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the sum of 330 and 326?",
+        "options": [
+            "661",
+            "656",
+            "646",
+            "666"
+        ],
+        "answer": "656"
+    },
+    {
+        "id": 142,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 90% of 550?",
+        "options": [
+            "500",
+            "495",
+            "505",
+            "485"
+        ],
+        "answer": "495"
+    },
+    {
+        "id": 143,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹13000 at 7% per annum for 4 years.",
+        "options": [
+            "₹3640",
+            "₹3740",
+            "₹3540",
+            "₹3690"
+        ],
+        "answer": "₹3640"
+    },
+    {
+        "id": 144,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=9 and y=3.",
+        "options": [
+            "288",
+            "153",
+            "139",
+            "144"
+        ],
+        "answer": "144"
+    },
+    {
+        "id": 145,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 140 km at a speed of 70 km/h. How many hours will it take?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "1"
+        ],
+        "answer": "2"
+    },
+    {
+        "id": 146,
+        "subject": "Mathematics",
+        "topic": "Arithmetic",
+        "question": "What is the difference between 637 and 182?",
+        "options": [
+            "460",
+            "465",
+            "445",
+            "455"
+        ],
+        "answer": "455"
+    },
+    {
+        "id": 147,
+        "subject": "Mathematics",
+        "topic": "Percentages",
+        "question": "What is 40% of 250?",
+        "options": [
+            "100",
+            "110",
+            "90",
+            "105"
+        ],
+        "answer": "100"
+    },
+    {
+        "id": 148,
+        "subject": "Mathematics",
+        "topic": "Simple Interest",
+        "question": "Find the simple interest on ₹9000 at 8% per annum for 4 years.",
+        "options": [
+            "₹2930",
+            "₹2880",
+            "₹2980",
+            "₹2780"
+        ],
+        "answer": "₹2880"
+    },
+    {
+        "id": 149,
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "question": "Simplify (x+y)² where x=4 and y=11.",
+        "options": [
+            "225",
+            "229",
+            "220",
+            "450"
+        ],
+        "answer": "225"
+    },
+    {
+        "id": 150,
+        "subject": "Mathematics",
+        "topic": "Speed & Distance",
+        "question": "A train travels 160 km at a speed of 80 km/h. How many hours will it take?",
+        "options": [
+            "2",
+            "1",
+            "3",
+            "4"
+        ],
+        "answer": "2"
+    },
+    {
         "id": 151,
         "subject": "Hindi Language",
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 1)",
         "options": [
-            "5",
-            "4",
             "3",
-            "2"
+            "2",
+            "4",
+            "5"
         ],
         "answer": "3"
     },
@@ -1981,9 +1981,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 1)",
         "options": [
-            "13",
             "12",
             "11",
+            "13",
             "10"
         ],
         "answer": "11"
@@ -1994,10 +1994,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 1)",
         "options": [
-            "द्विगु समास",
-            "तत्पुरुष समास",
+            "द्वंद्व समास",
             "बहुव्रीहि समास",
-            "द्वंद्व समास"
+            "तत्पुरुष समास",
+            "द्विगु समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -2007,10 +2007,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 1)",
         "options": [
+            "भक्त",
             "आस्तिक",
             "पुजारी",
-            "नास्तिक",
-            "भक्त"
+            "नास्तिक"
         ],
         "answer": "आस्तिक"
     },
@@ -2021,8 +2021,8 @@ export const hpJbtQuestions = [
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 1)",
         "options": [
             "प्रारंभ में",
-            "कहीं नहीं",
             "मध्य में",
+            "कहीं नहीं",
             "अंत में"
         ],
         "answer": "अंत में"
@@ -2033,10 +2033,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 1)",
         "options": [
-            "मध्य में",
-            "अंत में",
             "प्रारंभ में",
-            "अलग से"
+            "अंत में",
+            "अलग से",
+            "मध्य में"
         ],
         "answer": "प्रारंभ में"
     },
@@ -2046,10 +2046,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "कवि का स्त्रीलिंग है- (Version 1)",
         "options": [
-            "कवियत्री",
-            "कवित्री",
             "कविनी",
-            "कवयित्री"
+            "कवयित्री",
+            "कवियत्री",
+            "कवित्री"
         ],
         "answer": "कवयित्री"
     },
@@ -2059,9 +2059,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हवा का पर्यायवाची नहीं है- (Version 1)",
         "options": [
-            "वायु",
-            "सलिल",
             "समीर",
+            "सलिल",
+            "वायु",
             "पवन"
         ],
         "answer": "सलिल"
@@ -2072,9 +2072,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 1)",
         "options": [
-            "वर्णिक छंद",
-            "मुक्तक छंद",
             "मात्रिक छंद",
+            "मुक्तक छंद",
+            "वर्णिक छंद",
             "कोई नहीं"
         ],
         "answer": "मात्रिक छंद"
@@ -2085,10 +2085,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 2)",
         "options": [
-            "3",
+            "4",
             "5",
             "2",
-            "4"
+            "3"
         ],
         "answer": "3"
     },
@@ -2098,10 +2098,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "स्वर संधि के कितने भेद होते हैं? (Version 2)",
         "options": [
-            "3",
+            "6",
             "4",
-            "5",
-            "6"
+            "3",
+            "5"
         ],
         "answer": "5"
     },
@@ -2111,10 +2111,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 2)",
         "options": [
+            "13",
             "10",
-            "11",
             "12",
-            "13"
+            "11"
         ],
         "answer": "11"
     },
@@ -2125,9 +2125,9 @@ export const hpJbtQuestions = [
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 2)",
         "options": [
             "द्वंद्व समास",
-            "बहुव्रीहि समास",
             "तत्पुरुष समास",
-            "द्विगु समास"
+            "द्विगु समास",
+            "बहुव्रीहि समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -2137,10 +2137,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 2)",
         "options": [
-            "भक्त",
-            "पुजारी",
+            "नास्तिक",
             "आस्तिक",
-            "नास्तिक"
+            "भक्त",
+            "पुजारी"
         ],
         "answer": "आस्तिक"
     },
@@ -2150,10 +2150,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 2)",
         "options": [
-            "प्रारंभ में",
             "अंत में",
             "मध्य में",
-            "कहीं नहीं"
+            "कहीं नहीं",
+            "प्रारंभ में"
         ],
         "answer": "अंत में"
     },
@@ -2163,10 +2163,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 2)",
         "options": [
-            "अंत में",
             "अलग से",
-            "प्रारंभ में",
-            "मध्य में"
+            "मध्य में",
+            "अंत में",
+            "प्रारंभ में"
         ],
         "answer": "प्रारंभ में"
     },
@@ -2176,9 +2176,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "कवि का स्त्रीलिंग है- (Version 2)",
         "options": [
-            "कविनी",
-            "कवियत्री",
             "कवयित्री",
+            "कवियत्री",
+            "कविनी",
             "कवित्री"
         ],
         "answer": "कवयित्री"
@@ -2189,9 +2189,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हवा का पर्यायवाची नहीं है- (Version 2)",
         "options": [
-            "पवन",
-            "सलिल",
             "वायु",
+            "सलिल",
+            "पवन",
             "समीर"
         ],
         "answer": "सलिल"
@@ -2202,9 +2202,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 2)",
         "options": [
+            "वर्णिक छंद",
             "मुक्तक छंद",
             "कोई नहीं",
-            "वर्णिक छंद",
             "मात्रिक छंद"
         ],
         "answer": "मात्रिक छंद"
@@ -2215,10 +2215,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 3)",
         "options": [
-            "4",
-            "3",
             "5",
-            "2"
+            "3",
+            "2",
+            "4"
         ],
         "answer": "3"
     },
@@ -2229,9 +2229,9 @@ export const hpJbtQuestions = [
         "question": "स्वर संधि के कितने भेद होते हैं? (Version 3)",
         "options": [
             "6",
+            "5",
             "4",
-            "3",
-            "5"
+            "3"
         ],
         "answer": "5"
     },
@@ -2241,10 +2241,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 3)",
         "options": [
-            "13",
             "12",
+            "10",
             "11",
-            "10"
+            "13"
         ],
         "answer": "11"
     },
@@ -2254,10 +2254,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 3)",
         "options": [
-            "तत्पुरुष समास",
-            "द्वंद्व समास",
+            "द्विगु समास",
             "बहुव्रीहि समास",
-            "द्विगु समास"
+            "तत्पुरुष समास",
+            "द्वंद्व समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -2267,10 +2267,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 3)",
         "options": [
-            "पुजारी",
             "आस्तिक",
+            "नास्तिक",
             "भक्त",
-            "नास्तिक"
+            "पुजारी"
         ],
         "answer": "आस्तिक"
     },
@@ -2280,10 +2280,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 3)",
         "options": [
-            "प्रारंभ में",
-            "कहीं नहीं",
             "मध्य में",
-            "अंत में"
+            "अंत में",
+            "कहीं नहीं",
+            "प्रारंभ में"
         ],
         "answer": "अंत में"
     },
@@ -2293,9 +2293,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 3)",
         "options": [
-            "अंत में",
             "प्रारंभ में",
             "अलग से",
+            "अंत में",
             "मध्य में"
         ],
         "answer": "प्रारंभ में"
@@ -2306,10 +2306,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "कवि का स्त्रीलिंग है- (Version 3)",
         "options": [
-            "कवित्री",
             "कवयित्री",
             "कवियत्री",
-            "कविनी"
+            "कविनी",
+            "कवित्री"
         ],
         "answer": "कवयित्री"
     },
@@ -2319,10 +2319,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हवा का पर्यायवाची नहीं है- (Version 3)",
         "options": [
-            "सलिल",
             "वायु",
-            "समीर",
-            "पवन"
+            "पवन",
+            "सलिल",
+            "समीर"
         ],
         "answer": "सलिल"
     },
@@ -2358,8 +2358,8 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "स्वर संधि के कितने भेद होते हैं? (Version 4)",
         "options": [
-            "3",
             "4",
+            "3",
             "5",
             "6"
         ],
@@ -2371,10 +2371,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 4)",
         "options": [
+            "10",
             "11",
             "12",
-            "13",
-            "10"
+            "13"
         ],
         "answer": "11"
     },
@@ -2384,10 +2384,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 4)",
         "options": [
-            "द्वंद्व समास",
-            "बहुव्रीहि समास",
+            "द्विगु समास",
             "तत्पुरुष समास",
-            "द्विगु समास"
+            "द्वंद्व समास",
+            "बहुव्रीहि समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -2397,10 +2397,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 4)",
         "options": [
-            "आस्तिक",
             "भक्त",
-            "नास्तिक",
-            "पुजारी"
+            "आस्तिक",
+            "पुजारी",
+            "नास्तिक"
         ],
         "answer": "आस्तिक"
     },
@@ -2411,9 +2411,9 @@ export const hpJbtQuestions = [
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 4)",
         "options": [
             "प्रारंभ में",
-            "मध्य में",
+            "कहीं नहीं",
             "अंत में",
-            "कहीं नहीं"
+            "मध्य में"
         ],
         "answer": "अंत में"
     },
@@ -2425,8 +2425,8 @@ export const hpJbtQuestions = [
         "options": [
             "प्रारंभ में",
             "अंत में",
-            "मध्य में",
-            "अलग से"
+            "अलग से",
+            "मध्य में"
         ],
         "answer": "प्रारंभ में"
     },
@@ -2436,10 +2436,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "कवि का स्त्रीलिंग है- (Version 4)",
         "options": [
-            "कवित्री",
-            "कवयित्री",
             "कवियत्री",
-            "कविनी"
+            "कविनी",
+            "कवयित्री",
+            "कवित्री"
         ],
         "answer": "कवयित्री"
     },
@@ -2450,9 +2450,9 @@ export const hpJbtQuestions = [
         "question": "हवा का पर्यायवाची नहीं है- (Version 4)",
         "options": [
             "सलिल",
+            "समीर",
             "पवन",
-            "वायु",
-            "समीर"
+            "वायु"
         ],
         "answer": "सलिल"
     },
@@ -2477,8 +2477,8 @@ export const hpJbtQuestions = [
         "options": [
             "2",
             "3",
-            "5",
-            "4"
+            "4",
+            "5"
         ],
         "answer": "3"
     },
@@ -2490,8 +2490,8 @@ export const hpJbtQuestions = [
         "options": [
             "4",
             "3",
-            "5",
-            "6"
+            "6",
+            "5"
         ],
         "answer": "5"
     },
@@ -2501,10 +2501,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 5)",
         "options": [
-            "13",
+            "10",
             "11",
             "12",
-            "10"
+            "13"
         ],
         "answer": "11"
     },
@@ -2514,10 +2514,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 5)",
         "options": [
+            "तत्पुरुष समास",
             "द्विगु समास",
-            "बहुव्रीहि समास",
             "द्वंद्व समास",
-            "तत्पुरुष समास"
+            "बहुव्रीहि समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -2527,10 +2527,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 5)",
         "options": [
-            "नास्तिक",
-            "आस्तिक",
             "भक्त",
-            "पुजारी"
+            "आस्तिक",
+            "पुजारी",
+            "नास्तिक"
         ],
         "answer": "आस्तिक"
     },
@@ -2540,10 +2540,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 5)",
         "options": [
-            "अंत में",
-            "मध्य में",
             "प्रारंभ में",
-            "कहीं नहीं"
+            "मध्य में",
+            "कहीं नहीं",
+            "अंत में"
         ],
         "answer": "अंत में"
     },
@@ -2566,10 +2566,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "कवि का स्त्रीलिंग है- (Version 5)",
         "options": [
-            "कवयित्री",
-            "कविनी",
             "कवित्री",
-            "कवियत्री"
+            "कवयित्री",
+            "कवियत्री",
+            "कविनी"
         ],
         "answer": "कवयित्री"
     },
@@ -2579,10 +2579,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हवा का पर्यायवाची नहीं है- (Version 5)",
         "options": [
-            "वायु",
-            "पवन",
             "समीर",
-            "सलिल"
+            "पवन",
+            "सलिल",
+            "वायु"
         ],
         "answer": "सलिल"
     },
@@ -2592,10 +2592,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 5)",
         "options": [
-            "मुक्तक छंद",
-            "वर्णिक छंद",
             "कोई नहीं",
-            "मात्रिक छंद"
+            "मात्रिक छंद",
+            "मुक्तक छंद",
+            "वर्णिक छंद"
         ],
         "answer": "मात्रिक छंद"
     },
@@ -2605,10 +2605,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 6)",
         "options": [
+            "2",
             "3",
-            "5",
             "4",
-            "2"
+            "5"
         ],
         "answer": "3"
     },
@@ -2618,10 +2618,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "स्वर संधि के कितने भेद होते हैं? (Version 6)",
         "options": [
-            "3",
-            "6",
             "4",
-            "5"
+            "5",
+            "6",
+            "3"
         ],
         "answer": "5"
     },
@@ -2631,10 +2631,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 6)",
         "options": [
+            "10",
             "11",
             "12",
-            "13",
-            "10"
+            "13"
         ],
         "answer": "11"
     },
@@ -2657,8 +2657,8 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 6)",
         "options": [
-            "भक्त",
             "पुजारी",
+            "भक्त",
             "नास्तिक",
             "आस्तिक"
         ],
@@ -2670,10 +2670,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 6)",
         "options": [
-            "प्रारंभ में",
-            "मध्य में",
+            "कहीं नहीं",
             "अंत में",
-            "कहीं नहीं"
+            "मध्य में",
+            "प्रारंभ में"
         ],
         "answer": "अंत में"
     },
@@ -2684,9 +2684,9 @@ export const hpJbtQuestions = [
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 6)",
         "options": [
             "मध्य में",
-            "अलग से",
+            "प्रारंभ में",
             "अंत में",
-            "प्रारंभ में"
+            "अलग से"
         ],
         "answer": "प्रारंभ में"
     },
@@ -2696,8 +2696,8 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "कवि का स्त्रीलिंग है- (Version 6)",
         "options": [
-            "कवयित्री",
             "कवियत्री",
+            "कवयित्री",
             "कवित्री",
             "कविनी"
         ],
@@ -2710,8 +2710,8 @@ export const hpJbtQuestions = [
         "question": "हवा का पर्यायवाची नहीं है- (Version 6)",
         "options": [
             "सलिल",
-            "पवन",
             "वायु",
+            "पवन",
             "समीर"
         ],
         "answer": "सलिल"
@@ -2723,8 +2723,8 @@ export const hpJbtQuestions = [
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 6)",
         "options": [
             "वर्णिक छंद",
-            "मात्रिक छंद",
             "मुक्तक छंद",
+            "मात्रिक छंद",
             "कोई नहीं"
         ],
         "answer": "मात्रिक छंद"
@@ -2735,10 +2735,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 7)",
         "options": [
-            "5",
-            "4",
+            "2",
             "3",
-            "2"
+            "4",
+            "5"
         ],
         "answer": "3"
     },
@@ -2761,10 +2761,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 7)",
         "options": [
-            "11",
-            "10",
+            "13",
             "12",
-            "13"
+            "11",
+            "10"
         ],
         "answer": "11"
     },
@@ -2774,10 +2774,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 7)",
         "options": [
+            "बहुव्रीहि समास",
             "तत्पुरुष समास",
-            "द्वंद्व समास",
             "द्विगु समास",
-            "बहुव्रीहि समास"
+            "द्वंद्व समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -2787,10 +2787,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 7)",
         "options": [
+            "नास्तिक",
             "पुजारी",
-            "भक्त",
             "आस्तिक",
-            "नास्तिक"
+            "भक्त"
         ],
         "answer": "आस्तिक"
     },
@@ -2800,10 +2800,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 7)",
         "options": [
-            "प्रारंभ में",
-            "मध्य में",
+            "अंत में",
             "कहीं नहीं",
-            "अंत में"
+            "मध्य में",
+            "प्रारंभ में"
         ],
         "answer": "अंत में"
     },
@@ -2813,10 +2813,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 7)",
         "options": [
-            "अलग से",
-            "मध्य में",
             "अंत में",
-            "प्रारंभ में"
+            "प्रारंभ में",
+            "अलग से",
+            "मध्य में"
         ],
         "answer": "प्रारंभ में"
     },
@@ -2827,9 +2827,9 @@ export const hpJbtQuestions = [
         "question": "कवि का स्त्रीलिंग है- (Version 7)",
         "options": [
             "कवित्री",
+            "कवयित्री",
             "कवियत्री",
-            "कविनी",
-            "कवयित्री"
+            "कविनी"
         ],
         "answer": "कवयित्री"
     },
@@ -2840,9 +2840,9 @@ export const hpJbtQuestions = [
         "question": "हवा का पर्यायवाची नहीं है- (Version 7)",
         "options": [
             "सलिल",
-            "समीर",
+            "वायु",
             "पवन",
-            "वायु"
+            "समीर"
         ],
         "answer": "सलिल"
     },
@@ -2854,8 +2854,8 @@ export const hpJbtQuestions = [
         "options": [
             "कोई नहीं",
             "वर्णिक छंद",
-            "मात्रिक छंद",
-            "मुक्तक छंद"
+            "मुक्तक छंद",
+            "मात्रिक छंद"
         ],
         "answer": "मात्रिक छंद"
     },
@@ -2865,10 +2865,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 8)",
         "options": [
-            "4",
+            "2",
             "5",
             "3",
-            "2"
+            "4"
         ],
         "answer": "3"
     },
@@ -2878,10 +2878,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "स्वर संधि के कितने भेद होते हैं? (Version 8)",
         "options": [
-            "5",
-            "4",
             "3",
-            "6"
+            "6",
+            "4",
+            "5"
         ],
         "answer": "5"
     },
@@ -2891,10 +2891,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 8)",
         "options": [
-            "10",
+            "12",
             "11",
-            "13",
-            "12"
+            "10",
+            "13"
         ],
         "answer": "11"
     },
@@ -2904,8 +2904,8 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 8)",
         "options": [
-            "द्विगु समास",
             "तत्पुरुष समास",
+            "द्विगु समास",
             "बहुव्रीहि समास",
             "द्वंद्व समास"
         ],
@@ -2917,10 +2917,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 8)",
         "options": [
-            "आस्तिक",
             "नास्तिक",
-            "पुजारी",
-            "भक्त"
+            "आस्तिक",
+            "भक्त",
+            "पुजारी"
         ],
         "answer": "आस्तिक"
     },
@@ -2932,8 +2932,8 @@ export const hpJbtQuestions = [
         "options": [
             "प्रारंभ में",
             "कहीं नहीं",
-            "अंत में",
-            "मध्य में"
+            "मध्य में",
+            "अंत में"
         ],
         "answer": "अंत में"
     },
@@ -2943,8 +2943,8 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 8)",
         "options": [
-            "अलग से",
             "मध्य में",
+            "अलग से",
             "अंत में",
             "प्रारंभ में"
         ],
@@ -2956,10 +2956,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "कवि का स्त्रीलिंग है- (Version 8)",
         "options": [
-            "कविनी",
-            "कवियत्री",
+            "कवित्री",
             "कवयित्री",
-            "कवित्री"
+            "कवियत्री",
+            "कविनी"
         ],
         "answer": "कवयित्री"
     },
@@ -2969,10 +2969,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हवा का पर्यायवाची नहीं है- (Version 8)",
         "options": [
-            "वायु",
-            "पवन",
             "समीर",
-            "सलिल"
+            "सलिल",
+            "पवन",
+            "वायु"
         ],
         "answer": "सलिल"
     },
@@ -2982,9 +2982,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 8)",
         "options": [
+            "कोई नहीं",
             "वर्णिक छंद",
             "मात्रिक छंद",
-            "कोई नहीं",
             "मुक्तक छंद"
         ],
         "answer": "मात्रिक छंद"
@@ -2995,10 +2995,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 9)",
         "options": [
-            "2",
-            "3",
+            "5",
             "4",
-            "5"
+            "3",
+            "2"
         ],
         "answer": "3"
     },
@@ -3008,10 +3008,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "स्वर संधि के कितने भेद होते हैं? (Version 9)",
         "options": [
-            "6",
+            "3",
             "5",
-            "4",
-            "3"
+            "6",
+            "4"
         ],
         "answer": "5"
     },
@@ -3021,10 +3021,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 9)",
         "options": [
-            "11",
-            "10",
             "12",
-            "13"
+            "13",
+            "11",
+            "10"
         ],
         "answer": "11"
     },
@@ -3034,10 +3034,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 9)",
         "options": [
-            "द्वंद्व समास",
-            "बहुव्रीहि समास",
             "द्विगु समास",
-            "तत्पुरुष समास"
+            "द्वंद्व समास",
+            "तत्पुरुष समास",
+            "बहुव्रीहि समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -3047,10 +3047,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 9)",
         "options": [
-            "नास्तिक",
+            "भक्त",
             "पुजारी",
-            "आस्तिक",
-            "भक्त"
+            "नास्तिक",
+            "आस्तिक"
         ],
         "answer": "आस्तिक"
     },
@@ -3060,9 +3060,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 9)",
         "options": [
-            "कहीं नहीं",
             "अंत में",
             "मध्य में",
+            "कहीं नहीं",
             "प्रारंभ में"
         ],
         "answer": "अंत में"
@@ -3073,10 +3073,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 9)",
         "options": [
+            "प्रारंभ में",
             "अलग से",
             "अंत में",
-            "मध्य में",
-            "प्रारंभ में"
+            "मध्य में"
         ],
         "answer": "प्रारंभ में"
     },
@@ -3087,9 +3087,9 @@ export const hpJbtQuestions = [
         "question": "कवि का स्त्रीलिंग है- (Version 9)",
         "options": [
             "कवियत्री",
-            "कविनी",
             "कवयित्री",
-            "कवित्री"
+            "कवित्री",
+            "कविनी"
         ],
         "answer": "कवयित्री"
     },
@@ -3099,9 +3099,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हवा का पर्यायवाची नहीं है- (Version 9)",
         "options": [
+            "पवन",
             "सलिल",
             "वायु",
-            "पवन",
             "समीर"
         ],
         "answer": "सलिल"
@@ -3112,10 +3112,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 9)",
         "options": [
-            "मात्रिक छंद",
+            "मुक्तक छंद",
             "वर्णिक छंद",
-            "कोई नहीं",
-            "मुक्तक छंद"
+            "मात्रिक छंद",
+            "कोई नहीं"
         ],
         "answer": "मात्रिक छंद"
     },
@@ -3125,10 +3125,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 10)",
         "options": [
-            "5",
-            "4",
             "2",
-            "3"
+            "5",
+            "3",
+            "4"
         ],
         "answer": "3"
     },
@@ -3152,8 +3152,8 @@ export const hpJbtQuestions = [
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 10)",
         "options": [
             "10",
-            "11",
             "12",
+            "11",
             "13"
         ],
         "answer": "11"
@@ -3164,9 +3164,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 10)",
         "options": [
-            "द्वंद्व समास",
-            "द्विगु समास",
             "तत्पुरुष समास",
+            "द्विगु समास",
+            "द्वंद्व समास",
             "बहुव्रीहि समास"
         ],
         "answer": "द्वंद्व समास"
@@ -3177,10 +3177,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 10)",
         "options": [
-            "भक्त",
-            "पुजारी",
             "नास्तिक",
-            "आस्तिक"
+            "आस्तिक",
+            "भक्त",
+            "पुजारी"
         ],
         "answer": "आस्तिक"
     },
@@ -3190,10 +3190,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 10)",
         "options": [
-            "कहीं नहीं",
-            "अंत में",
+            "प्रारंभ में",
             "मध्य में",
-            "प्रारंभ में"
+            "अंत में",
+            "कहीं नहीं"
         ],
         "answer": "अंत में"
     },
@@ -3203,10 +3203,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 10)",
         "options": [
-            "प्रारंभ में",
+            "मध्य में",
             "अंत में",
-            "अलग से",
-            "मध्य में"
+            "प्रारंभ में",
+            "अलग से"
         ],
         "answer": "प्रारंभ में"
     },
@@ -3216,10 +3216,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "कवि का स्त्रीलिंग है- (Version 10)",
         "options": [
-            "कविनी",
-            "कवियत्री",
             "कवित्री",
-            "कवयित्री"
+            "कवयित्री",
+            "कवियत्री",
+            "कविनी"
         ],
         "answer": "कवयित्री"
     },
@@ -3230,8 +3230,8 @@ export const hpJbtQuestions = [
         "question": "हवा का पर्यायवाची नहीं है- (Version 10)",
         "options": [
             "पवन",
-            "वायु",
             "समीर",
+            "वायु",
             "सलिल"
         ],
         "answer": "सलिल"
@@ -3242,10 +3242,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 10)",
         "options": [
-            "मात्रिक छंद",
             "कोई नहीं",
+            "मुक्तक छंद",
             "वर्णिक छंद",
-            "मुक्तक छंद"
+            "मात्रिक छंद"
         ],
         "answer": "मात्रिक छंद"
     },
@@ -3255,10 +3255,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 11)",
         "options": [
+            "5",
             "2",
             "3",
-            "4",
-            "5"
+            "4"
         ],
         "answer": "3"
     },
@@ -3281,9 +3281,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 11)",
         "options": [
-            "13",
             "12",
             "11",
+            "13",
             "10"
         ],
         "answer": "11"
@@ -3294,10 +3294,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 11)",
         "options": [
-            "द्वंद्व समास",
             "तत्पुरुष समास",
             "द्विगु समास",
-            "बहुव्रीहि समास"
+            "बहुव्रीहि समास",
+            "द्वंद्व समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -3308,9 +3308,9 @@ export const hpJbtQuestions = [
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 11)",
         "options": [
             "नास्तिक",
-            "पुजारी",
             "आस्तिक",
-            "भक्त"
+            "भक्त",
+            "पुजारी"
         ],
         "answer": "आस्तिक"
     },
@@ -3321,9 +3321,9 @@ export const hpJbtQuestions = [
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 11)",
         "options": [
             "कहीं नहीं",
-            "प्रारंभ में",
+            "अंत में",
             "मध्य में",
-            "अंत में"
+            "प्रारंभ में"
         ],
         "answer": "अंत में"
     },
@@ -3334,9 +3334,9 @@ export const hpJbtQuestions = [
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 11)",
         "options": [
             "मध्य में",
-            "अलग से",
             "अंत में",
-            "प्रारंभ में"
+            "प्रारंभ में",
+            "अलग से"
         ],
         "answer": "प्रारंभ में"
     },
@@ -3347,8 +3347,8 @@ export const hpJbtQuestions = [
         "question": "कवि का स्त्रीलिंग है- (Version 11)",
         "options": [
             "कवियत्री",
-            "कवित्री",
             "कविनी",
+            "कवित्री",
             "कवयित्री"
         ],
         "answer": "कवयित्री"
@@ -3360,9 +3360,9 @@ export const hpJbtQuestions = [
         "question": "हवा का पर्यायवाची नहीं है- (Version 11)",
         "options": [
             "सलिल",
-            "समीर",
+            "वायु",
             "पवन",
-            "वायु"
+            "समीर"
         ],
         "answer": "सलिल"
     },
@@ -3372,10 +3372,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 11)",
         "options": [
-            "वर्णिक छंद",
             "कोई नहीं",
             "मात्रिक छंद",
-            "मुक्तक छंद"
+            "मुक्तक छंद",
+            "वर्णिक छंद"
         ],
         "answer": "मात्रिक छंद"
     },
@@ -3385,10 +3385,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 12)",
         "options": [
-            "5",
-            "3",
             "2",
-            "4"
+            "3",
+            "4",
+            "5"
         ],
         "answer": "3"
     },
@@ -3398,10 +3398,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "स्वर संधि के कितने भेद होते हैं? (Version 12)",
         "options": [
+            "3",
             "6",
             "5",
-            "4",
-            "3"
+            "4"
         ],
         "answer": "5"
     },
@@ -3411,10 +3411,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 12)",
         "options": [
-            "11",
-            "10",
             "13",
-            "12"
+            "12",
+            "11",
+            "10"
         ],
         "answer": "11"
     },
@@ -3424,10 +3424,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 12)",
         "options": [
-            "द्विगु समास",
             "तत्पुरुष समास",
             "बहुव्रीहि समास",
-            "द्वंद्व समास"
+            "द्वंद्व समास",
+            "द्विगु समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -3437,10 +3437,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 12)",
         "options": [
-            "भक्त",
+            "आस्तिक",
             "पुजारी",
             "नास्तिक",
-            "आस्तिक"
+            "भक्त"
         ],
         "answer": "आस्तिक"
     },
@@ -3450,10 +3450,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 12)",
         "options": [
-            "प्रारंभ में",
-            "मध्य में",
+            "कहीं नहीं",
             "अंत में",
-            "कहीं नहीं"
+            "मध्य में",
+            "प्रारंभ में"
         ],
         "answer": "अंत में"
     },
@@ -3463,10 +3463,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 12)",
         "options": [
-            "मध्य में",
             "अंत में",
+            "प्रारंभ में",
             "अलग से",
-            "प्रारंभ में"
+            "मध्य में"
         ],
         "answer": "प्रारंभ में"
     },
@@ -3476,10 +3476,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "कवि का स्त्रीलिंग है- (Version 12)",
         "options": [
-            "कवियत्री",
             "कवयित्री",
-            "कवित्री",
-            "कविनी"
+            "कवियत्री",
+            "कविनी",
+            "कवित्री"
         ],
         "answer": "कवयित्री"
     },
@@ -3489,10 +3489,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हवा का पर्यायवाची नहीं है- (Version 12)",
         "options": [
-            "वायु",
-            "सलिल",
+            "समीर",
             "पवन",
-            "समीर"
+            "सलिल",
+            "वायु"
         ],
         "answer": "सलिल"
     },
@@ -3502,9 +3502,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 12)",
         "options": [
-            "कोई नहीं",
             "मात्रिक छंद",
             "मुक्तक छंद",
+            "कोई नहीं",
             "वर्णिक छंद"
         ],
         "answer": "मात्रिक छंद"
@@ -3515,10 +3515,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 13)",
         "options": [
-            "5",
-            "4",
+            "3",
             "2",
-            "3"
+            "4",
+            "5"
         ],
         "answer": "3"
     },
@@ -3529,9 +3529,9 @@ export const hpJbtQuestions = [
         "question": "स्वर संधि के कितने भेद होते हैं? (Version 13)",
         "options": [
             "3",
+            "4",
             "5",
-            "6",
-            "4"
+            "6"
         ],
         "answer": "5"
     },
@@ -3542,9 +3542,9 @@ export const hpJbtQuestions = [
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 13)",
         "options": [
             "10",
+            "11",
             "13",
-            "12",
-            "11"
+            "12"
         ],
         "answer": "11"
     },
@@ -3556,8 +3556,8 @@ export const hpJbtQuestions = [
         "options": [
             "द्विगु समास",
             "तत्पुरुष समास",
-            "बहुव्रीहि समास",
-            "द्वंद्व समास"
+            "द्वंद्व समास",
+            "बहुव्रीहि समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -3569,8 +3569,8 @@ export const hpJbtQuestions = [
         "options": [
             "नास्तिक",
             "आस्तिक",
-            "पुजारी",
-            "भक्त"
+            "भक्त",
+            "पुजारी"
         ],
         "answer": "आस्तिक"
     },
@@ -3580,9 +3580,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 13)",
         "options": [
-            "मध्य में",
-            "प्रारंभ में",
             "कहीं नहीं",
+            "प्रारंभ में",
+            "मध्य में",
             "अंत में"
         ],
         "answer": "अंत में"
@@ -3593,9 +3593,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 13)",
         "options": [
-            "प्रारंभ में",
             "अलग से",
             "अंत में",
+            "प्रारंभ में",
             "मध्य में"
         ],
         "answer": "प्रारंभ में"
@@ -3620,9 +3620,9 @@ export const hpJbtQuestions = [
         "question": "हवा का पर्यायवाची नहीं है- (Version 13)",
         "options": [
             "वायु",
-            "सलिल",
             "पवन",
-            "समीर"
+            "समीर",
+            "सलिल"
         ],
         "answer": "सलिल"
     },
@@ -3632,10 +3632,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 13)",
         "options": [
-            "वर्णिक छंद",
             "मात्रिक छंद",
-            "कोई नहीं",
-            "मुक्तक छंद"
+            "मुक्तक छंद",
+            "वर्णिक छंद",
+            "कोई नहीं"
         ],
         "answer": "मात्रिक छंद"
     },
@@ -3645,10 +3645,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 14)",
         "options": [
-            "4",
-            "5",
             "3",
-            "2"
+            "5",
+            "2",
+            "4"
         ],
         "answer": "3"
     },
@@ -3671,10 +3671,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 14)",
         "options": [
-            "10",
-            "11",
+            "13",
             "12",
-            "13"
+            "11",
+            "10"
         ],
         "answer": "11"
     },
@@ -3684,10 +3684,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जिस समास में दोनों पद प्रधान होते हैं, वह कौन सा समास कहलाता है? (Version 14)",
         "options": [
-            "द्विगु समास",
             "द्वंद्व समास",
+            "बहुव्रीहि समास",
             "तत्पुरुष समास",
-            "बहुव्रीहि समास"
+            "द्विगु समास"
         ],
         "answer": "द्वंद्व समास"
     },
@@ -3697,9 +3697,9 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "जो ईश्वर में विश्वास रखता हो: (Version 14)",
         "options": [
-            "नास्तिक",
             "भक्त",
             "पुजारी",
+            "नास्तिक",
             "आस्तिक"
         ],
         "answer": "आस्तिक"
@@ -3725,8 +3725,8 @@ export const hpJbtQuestions = [
         "options": [
             "प्रारंभ में",
             "अलग से",
-            "मध्य में",
-            "अंत में"
+            "अंत में",
+            "मध्य में"
         ],
         "answer": "प्रारंभ में"
     },
@@ -3737,9 +3737,9 @@ export const hpJbtQuestions = [
         "question": "कवि का स्त्रीलिंग है- (Version 14)",
         "options": [
             "कवित्री",
-            "कविनी",
             "कवयित्री",
-            "कवियत्री"
+            "कवियत्री",
+            "कविनी"
         ],
         "answer": "कवयित्री"
     },
@@ -3749,10 +3749,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हवा का पर्यायवाची नहीं है- (Version 14)",
         "options": [
-            "समीर",
             "वायु",
-            "सलिल",
-            "पवन"
+            "पवन",
+            "समीर",
+            "सलिल"
         ],
         "answer": "सलिल"
     },
@@ -3775,10 +3775,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं? (Version 15)",
         "options": [
-            "2",
-            "5",
+            "4",
             "3",
-            "4"
+            "2",
+            "5"
         ],
         "answer": "3"
     },
@@ -3789,9 +3789,9 @@ export const hpJbtQuestions = [
         "question": "स्वर संधि के कितने भेद होते हैं? (Version 15)",
         "options": [
             "3",
+            "4",
             "6",
-            "5",
-            "4"
+            "5"
         ],
         "answer": "5"
     },
@@ -3801,10 +3801,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हिंदी वर्णमाला में कितने स्वर होते हैं? (Version 15)",
         "options": [
+            "13",
             "12",
             "11",
-            "10",
-            "13"
+            "10"
         ],
         "answer": "11"
     },
@@ -3829,8 +3829,8 @@ export const hpJbtQuestions = [
         "options": [
             "आस्तिक",
             "नास्तिक",
-            "पुजारी",
-            "भक्त"
+            "भक्त",
+            "पुजारी"
         ],
         "answer": "आस्तिक"
     },
@@ -3840,10 +3840,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "प्रत्यय शब्द के कहाँ जुड़ते हैं? (Version 15)",
         "options": [
-            "कहीं नहीं",
+            "अंत में",
             "मध्य में",
             "प्रारंभ में",
-            "अंत में"
+            "कहीं नहीं"
         ],
         "answer": "अंत में"
     },
@@ -3853,10 +3853,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "उपसर्ग शब्द के कहाँ जुड़ते हैं? (Version 15)",
         "options": [
-            "अलग से",
             "प्रारंभ में",
-            "मध्य में",
-            "अंत में"
+            "अंत में",
+            "अलग से",
+            "मध्य में"
         ],
         "answer": "प्रारंभ में"
     },
@@ -3866,10 +3866,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "कवि का स्त्रीलिंग है- (Version 15)",
         "options": [
-            "कवयित्री",
             "कवित्री",
-            "कविनी",
-            "कवियत्री"
+            "कवयित्री",
+            "कवियत्री",
+            "कविनी"
         ],
         "answer": "कवयित्री"
     },
@@ -3879,10 +3879,10 @@ export const hpJbtQuestions = [
         "topic": "Grammar",
         "question": "हवा का पर्यायवाची नहीं है- (Version 15)",
         "options": [
-            "सलिल",
-            "समीर",
+            "वायु",
             "पवन",
-            "वायु"
+            "समीर",
+            "सलिल"
         ],
         "answer": "सलिल"
     },
@@ -3893,9 +3893,9 @@ export const hpJbtQuestions = [
         "question": "दोहा और चौपाई कैसे छंद हैं? (Version 15)",
         "options": [
             "कोई नहीं",
-            "मात्रिक छंद",
+            "वर्णिक छंद",
             "मुक्तक छंद",
-            "वर्णिक छंद"
+            "मात्रिक छंद"
         ],
         "answer": "मात्रिक छंद"
     },
@@ -3905,10 +3905,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
+            "have",
             "is",
-            "are",
             "has",
-            "have"
+            "are"
         ],
         "answer": "is"
     },
@@ -3919,9 +3919,9 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'beautiful'?",
         "options": [
             "ugly",
-            "good",
+            "fast",
             "bad",
-            "fast"
+            "good"
         ],
         "answer": "ugly"
     },
@@ -3931,9 +3931,9 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
+            "have",
             "are",
             "has",
-            "have",
             "is"
         ],
         "answer": "are"
@@ -3945,8 +3945,8 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'quick'?",
         "options": [
             "bad",
-            "good",
             "fast",
+            "good",
             "slow"
         ],
         "answer": "slow"
@@ -3971,8 +3971,8 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'lazy'?",
         "options": [
             "bad",
-            "good",
             "fast",
+            "good",
             "active"
         ],
         "answer": "active"
@@ -3996,10 +3996,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'smart'?",
         "options": [
-            "bad",
             "good",
+            "stupid",
             "fast",
-            "stupid"
+            "bad"
         ],
         "answer": "stupid"
     },
@@ -4009,10 +4009,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
-            "am",
-            "have",
             "has",
-            "is"
+            "is",
+            "have",
+            "am"
         ],
         "answer": "am"
     },
@@ -4022,10 +4022,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'tall'?",
         "options": [
-            "good",
-            "short",
+            "fast",
             "bad",
-            "fast"
+            "good",
+            "short"
         ],
         "answer": "short"
     },
@@ -4035,10 +4035,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "is",
             "have",
+            "has",
             "are",
-            "has"
+            "is"
         ],
         "answer": "is"
     },
@@ -4063,8 +4063,8 @@ export const hpJbtQuestions = [
         "options": [
             "is",
             "has",
-            "have",
-            "are"
+            "are",
+            "have"
         ],
         "answer": "is"
     },
@@ -4074,10 +4074,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'generous'?",
         "options": [
-            "stingy",
-            "good",
             "fast",
-            "bad"
+            "bad",
+            "stingy",
+            "good"
         ],
         "answer": "stingy"
     },
@@ -4087,10 +4087,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
-            "is",
             "are",
-            "has",
-            "have"
+            "is",
+            "have",
+            "has"
         ],
         "answer": "are"
     },
@@ -4113,10 +4113,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "has",
-            "are",
             "have",
-            "is"
+            "is",
+            "are",
+            "has"
         ],
         "answer": "is"
     },
@@ -4126,10 +4126,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'beautiful'?",
         "options": [
-            "ugly",
             "good",
-            "bad",
-            "fast"
+            "ugly",
+            "fast",
+            "bad"
         ],
         "answer": "ugly"
     },
@@ -4141,8 +4141,8 @@ export const hpJbtQuestions = [
         "options": [
             "has",
             "is",
-            "are",
-            "have"
+            "have",
+            "are"
         ],
         "answer": "are"
     },
@@ -4152,10 +4152,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'quick'?",
         "options": [
-            "slow",
+            "fast",
             "good",
-            "bad",
-            "fast"
+            "slow",
+            "bad"
         ],
         "answer": "slow"
     },
@@ -4165,9 +4165,9 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
-            "has",
-            "have",
             "is",
+            "have",
+            "has",
             "am"
         ],
         "answer": "am"
@@ -4178,10 +4178,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'lazy'?",
         "options": [
-            "active",
+            "fast",
             "good",
             "bad",
-            "fast"
+            "active"
         ],
         "answer": "active"
     },
@@ -4191,10 +4191,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "is",
+            "have",
             "are",
-            "has",
-            "have"
+            "is",
+            "has"
         ],
         "answer": "is"
     },
@@ -4204,10 +4204,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'smart'?",
         "options": [
-            "good",
+            "fast",
             "stupid",
             "bad",
-            "fast"
+            "good"
         ],
         "answer": "stupid"
     },
@@ -4217,10 +4217,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
-            "has",
+            "is",
             "have",
             "are",
-            "is"
+            "has"
         ],
         "answer": "is"
     },
@@ -4230,10 +4230,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'tall'?",
         "options": [
-            "fast",
             "short",
-            "bad",
-            "good"
+            "fast",
+            "good",
+            "bad"
         ],
         "answer": "short"
     },
@@ -4243,10 +4243,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
-            "are",
             "have",
-            "is",
-            "has"
+            "are",
+            "has",
+            "is"
         ],
         "answer": "are"
     },
@@ -4256,10 +4256,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'ancient'?",
         "options": [
-            "modern",
             "good",
-            "bad",
-            "fast"
+            "modern",
+            "fast",
+            "bad"
         ],
         "answer": "modern"
     },
@@ -4269,8 +4269,8 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "have",
             "has",
+            "have",
             "are",
             "is"
         ],
@@ -4282,10 +4282,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'generous'?",
         "options": [
-            "fast",
-            "good",
+            "bad",
             "stingy",
-            "bad"
+            "fast",
+            "good"
         ],
         "answer": "stingy"
     },
@@ -4295,8 +4295,8 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
-            "have",
             "has",
+            "have",
             "are",
             "is"
         ],
@@ -4308,10 +4308,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'arrogant'?",
         "options": [
-            "fast",
-            "humble",
             "good",
-            "bad"
+            "bad",
+            "fast",
+            "humble"
         ],
         "answer": "humble"
     },
@@ -4322,9 +4322,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
             "have",
-            "has",
+            "am",
             "is",
-            "am"
+            "has"
         ],
         "answer": "am"
     },
@@ -4334,10 +4334,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'beautiful'?",
         "options": [
-            "ugly",
             "fast",
-            "good",
-            "bad"
+            "ugly",
+            "bad",
+            "good"
         ],
         "answer": "ugly"
     },
@@ -4347,8 +4347,8 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "are",
             "is",
+            "are",
             "has",
             "have"
         ],
@@ -4360,9 +4360,9 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'quick'?",
         "options": [
-            "bad",
             "slow",
             "good",
+            "bad",
             "fast"
         ],
         "answer": "slow"
@@ -4373,10 +4373,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
-            "have",
             "are",
-            "is",
-            "has"
+            "have",
+            "has",
+            "is"
         ],
         "answer": "is"
     },
@@ -4386,10 +4386,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'lazy'?",
         "options": [
-            "active",
             "good",
-            "bad",
-            "fast"
+            "active",
+            "fast",
+            "bad"
         ],
         "answer": "active"
     },
@@ -4414,8 +4414,8 @@ export const hpJbtQuestions = [
         "options": [
             "bad",
             "good",
-            "stupid",
-            "fast"
+            "fast",
+            "stupid"
         ],
         "answer": "stupid"
     },
@@ -4425,9 +4425,9 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "are",
             "is",
             "have",
+            "are",
             "has"
         ],
         "answer": "is"
@@ -4438,10 +4438,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'tall'?",
         "options": [
-            "good",
-            "bad",
             "fast",
-            "short"
+            "bad",
+            "short",
+            "good"
         ],
         "answer": "short"
     },
@@ -4451,10 +4451,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
-            "are",
-            "have",
+            "has",
             "is",
-            "has"
+            "have",
+            "are"
         ],
         "answer": "are"
     },
@@ -4464,10 +4464,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'ancient'?",
         "options": [
-            "modern",
-            "good",
             "fast",
-            "bad"
+            "modern",
+            "bad",
+            "good"
         ],
         "answer": "modern"
     },
@@ -4477,10 +4477,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
-            "is",
             "have",
-            "am",
-            "has"
+            "has",
+            "is",
+            "am"
         ],
         "answer": "am"
     },
@@ -4490,10 +4490,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'generous'?",
         "options": [
+            "fast",
             "stingy",
             "good",
-            "bad",
-            "fast"
+            "bad"
         ],
         "answer": "stingy"
     },
@@ -4503,10 +4503,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "are",
-            "have",
+            "has",
             "is",
-            "has"
+            "have",
+            "are"
         ],
         "answer": "is"
     },
@@ -4516,10 +4516,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'arrogant'?",
         "options": [
-            "fast",
             "humble",
-            "bad",
-            "good"
+            "good",
+            "fast",
+            "bad"
         ],
         "answer": "humble"
     },
@@ -4530,9 +4530,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
             "is",
-            "have",
             "are",
-            "has"
+            "has",
+            "have"
         ],
         "answer": "is"
     },
@@ -4542,10 +4542,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'beautiful'?",
         "options": [
-            "fast",
-            "bad",
             "ugly",
-            "good"
+            "good",
+            "fast",
+            "bad"
         ],
         "answer": "ugly"
     },
@@ -4556,8 +4556,8 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
             "has",
-            "is",
             "have",
+            "is",
             "are"
         ],
         "answer": "are"
@@ -4568,10 +4568,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'quick'?",
         "options": [
-            "slow",
-            "fast",
+            "bad",
             "good",
-            "bad"
+            "slow",
+            "fast"
         ],
         "answer": "slow"
     },
@@ -4583,8 +4583,8 @@ export const hpJbtQuestions = [
         "options": [
             "have",
             "is",
-            "are",
-            "has"
+            "has",
+            "are"
         ],
         "answer": "is"
     },
@@ -4594,10 +4594,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'lazy'?",
         "options": [
-            "good",
+            "active",
             "fast",
             "bad",
-            "active"
+            "good"
         ],
         "answer": "active"
     },
@@ -4607,10 +4607,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
-            "have",
-            "has",
             "is",
-            "are"
+            "have",
+            "are",
+            "has"
         ],
         "answer": "are"
     },
@@ -4633,9 +4633,9 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
+            "is",
             "have",
             "has",
-            "is",
             "am"
         ],
         "answer": "am"
@@ -4646,10 +4646,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'tall'?",
         "options": [
-            "good",
+            "bad",
             "fast",
             "short",
-            "bad"
+            "good"
         ],
         "answer": "short"
     },
@@ -4659,10 +4659,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "is",
+            "has",
             "are",
-            "have",
-            "has"
+            "is",
+            "have"
         ],
         "answer": "is"
     },
@@ -4672,10 +4672,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'ancient'?",
         "options": [
-            "fast",
-            "bad",
             "good",
-            "modern"
+            "modern",
+            "fast",
+            "bad"
         ],
         "answer": "modern"
     },
@@ -4686,9 +4686,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
             "have",
+            "has",
             "is",
-            "are",
-            "has"
+            "are"
         ],
         "answer": "is"
     },
@@ -4699,8 +4699,8 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'generous'?",
         "options": [
             "stingy",
-            "bad",
             "good",
+            "bad",
             "fast"
         ],
         "answer": "stingy"
@@ -4711,10 +4711,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
-            "are",
             "have",
-            "has",
-            "is"
+            "is",
+            "are",
+            "has"
         ],
         "answer": "are"
     },
@@ -4726,8 +4726,8 @@ export const hpJbtQuestions = [
         "options": [
             "bad",
             "good",
-            "humble",
-            "fast"
+            "fast",
+            "humble"
         ],
         "answer": "humble"
     },
@@ -4738,9 +4738,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
             "have",
+            "is",
             "has",
-            "are",
-            "is"
+            "are"
         ],
         "answer": "is"
     },
@@ -4750,10 +4750,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'beautiful'?",
         "options": [
-            "good",
+            "fast",
             "ugly",
             "bad",
-            "fast"
+            "good"
         ],
         "answer": "ugly"
     },
@@ -4776,9 +4776,9 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'quick'?",
         "options": [
-            "slow",
             "good",
             "fast",
+            "slow",
             "bad"
         ],
         "answer": "slow"
@@ -4789,10 +4789,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
-            "have",
             "am",
             "is",
-            "has"
+            "has",
+            "have"
         ],
         "answer": "am"
     },
@@ -4803,9 +4803,9 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'lazy'?",
         "options": [
             "bad",
+            "good",
             "fast",
-            "active",
-            "good"
+            "active"
         ],
         "answer": "active"
     },
@@ -4815,10 +4815,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "is",
-            "are",
+            "have",
             "has",
-            "have"
+            "are",
+            "is"
         ],
         "answer": "is"
     },
@@ -4829,9 +4829,9 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'smart'?",
         "options": [
             "fast",
-            "bad",
+            "stupid",
             "good",
-            "stupid"
+            "bad"
         ],
         "answer": "stupid"
     },
@@ -4841,10 +4841,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
-            "has",
+            "have",
             "are",
             "is",
-            "have"
+            "has"
         ],
         "answer": "is"
     },
@@ -4856,8 +4856,8 @@ export const hpJbtQuestions = [
         "options": [
             "short",
             "good",
-            "bad",
-            "fast"
+            "fast",
+            "bad"
         ],
         "answer": "short"
     },
@@ -4867,10 +4867,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
-            "are",
-            "has",
             "have",
-            "is"
+            "is",
+            "are",
+            "has"
         ],
         "answer": "are"
     },
@@ -4880,10 +4880,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'ancient'?",
         "options": [
-            "fast",
             "bad",
             "good",
-            "modern"
+            "modern",
+            "fast"
         ],
         "answer": "modern"
     },
@@ -4893,10 +4893,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "has",
             "have",
             "is",
-            "are"
+            "are",
+            "has"
         ],
         "answer": "is"
     },
@@ -4919,10 +4919,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
-            "have",
             "has",
             "is",
-            "are"
+            "are",
+            "have"
         ],
         "answer": "are"
     },
@@ -4932,10 +4932,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'arrogant'?",
         "options": [
-            "bad",
-            "good",
             "humble",
-            "fast"
+            "good",
+            "fast",
+            "bad"
         ],
         "answer": "humble"
     },
@@ -4945,10 +4945,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
-            "have",
             "is",
             "am",
-            "has"
+            "has",
+            "have"
         ],
         "answer": "am"
     },
@@ -4959,9 +4959,9 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'beautiful'?",
         "options": [
             "ugly",
-            "bad",
             "good",
-            "fast"
+            "fast",
+            "bad"
         ],
         "answer": "ugly"
     },
@@ -4972,9 +4972,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
             "have",
-            "has",
+            "are",
             "is",
-            "are"
+            "has"
         ],
         "answer": "is"
     },
@@ -4984,10 +4984,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'quick'?",
         "options": [
-            "fast",
-            "bad",
+            "slow",
             "good",
-            "slow"
+            "bad",
+            "fast"
         ],
         "answer": "slow"
     },
@@ -4997,10 +4997,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
+            "is",
             "has",
-            "have",
             "are",
-            "is"
+            "have"
         ],
         "answer": "is"
     },
@@ -5010,10 +5010,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'lazy'?",
         "options": [
-            "fast",
-            "good",
             "active",
-            "bad"
+            "good",
+            "bad",
+            "fast"
         ],
         "answer": "active"
     },
@@ -5023,10 +5023,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
-            "have",
-            "has",
             "is",
-            "are"
+            "has",
+            "are",
+            "have"
         ],
         "answer": "are"
     },
@@ -5036,10 +5036,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'smart'?",
         "options": [
-            "fast",
-            "good",
+            "bad",
             "stupid",
-            "bad"
+            "good",
+            "fast"
         ],
         "answer": "stupid"
     },
@@ -5051,8 +5051,8 @@ export const hpJbtQuestions = [
         "options": [
             "is",
             "are",
-            "have",
-            "has"
+            "has",
+            "have"
         ],
         "answer": "is"
     },
@@ -5063,9 +5063,9 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'tall'?",
         "options": [
             "bad",
-            "short",
+            "fast",
             "good",
-            "fast"
+            "short"
         ],
         "answer": "short"
     },
@@ -5076,9 +5076,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
             "are",
-            "has",
+            "have",
             "is",
-            "have"
+            "has"
         ],
         "answer": "are"
     },
@@ -5089,9 +5089,9 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'ancient'?",
         "options": [
             "fast",
+            "modern",
             "bad",
-            "good",
-            "modern"
+            "good"
         ],
         "answer": "modern"
     },
@@ -5101,9 +5101,9 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
-            "am",
-            "have",
             "is",
+            "have",
+            "am",
             "has"
         ],
         "answer": "am"
@@ -5114,10 +5114,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'generous'?",
         "options": [
+            "fast",
             "bad",
             "good",
-            "stingy",
-            "fast"
+            "stingy"
         ],
         "answer": "stingy"
     },
@@ -5127,10 +5127,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "is",
             "are",
-            "have",
-            "has"
+            "is",
+            "has",
+            "have"
         ],
         "answer": "is"
     },
@@ -5140,10 +5140,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'arrogant'?",
         "options": [
-            "good",
-            "fast",
             "humble",
-            "bad"
+            "good",
+            "bad",
+            "fast"
         ],
         "answer": "humble"
     },
@@ -5153,10 +5153,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
+            "has",
             "is",
             "are",
-            "have",
-            "has"
+            "have"
         ],
         "answer": "is"
     },
@@ -5166,10 +5166,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'beautiful'?",
         "options": [
-            "ugly",
-            "good",
+            "fast",
             "bad",
-            "fast"
+            "good",
+            "ugly"
         ],
         "answer": "ugly"
     },
@@ -5192,10 +5192,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'quick'?",
         "options": [
-            "slow",
+            "fast",
             "bad",
             "good",
-            "fast"
+            "slow"
         ],
         "answer": "slow"
     },
@@ -5206,9 +5206,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
             "has",
-            "have",
+            "are",
             "is",
-            "are"
+            "have"
         ],
         "answer": "is"
     },
@@ -5220,8 +5220,8 @@ export const hpJbtQuestions = [
         "options": [
             "fast",
             "bad",
-            "good",
-            "active"
+            "active",
+            "good"
         ],
         "answer": "active"
     },
@@ -5231,10 +5231,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
-            "has",
             "have",
-            "are",
-            "is"
+            "has",
+            "is",
+            "are"
         ],
         "answer": "are"
     },
@@ -5244,10 +5244,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'smart'?",
         "options": [
-            "bad",
+            "stupid",
             "good",
             "fast",
-            "stupid"
+            "bad"
         ],
         "answer": "stupid"
     },
@@ -5257,10 +5257,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
-            "am",
-            "is",
+            "has",
             "have",
-            "has"
+            "is",
+            "am"
         ],
         "answer": "am"
     },
@@ -5270,9 +5270,9 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'tall'?",
         "options": [
+            "bad",
             "short",
             "good",
-            "bad",
             "fast"
         ],
         "answer": "short"
@@ -5284,9 +5284,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
             "have",
+            "is",
             "has",
-            "are",
-            "is"
+            "are"
         ],
         "answer": "is"
     },
@@ -5296,10 +5296,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'ancient'?",
         "options": [
-            "bad",
-            "good",
             "fast",
-            "modern"
+            "good",
+            "modern",
+            "bad"
         ],
         "answer": "modern"
     },
@@ -5309,10 +5309,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
-            "has",
-            "are",
             "have",
-            "is"
+            "is",
+            "are",
+            "has"
         ],
         "answer": "is"
     },
@@ -5324,8 +5324,8 @@ export const hpJbtQuestions = [
         "options": [
             "stingy",
             "good",
-            "fast",
-            "bad"
+            "bad",
+            "fast"
         ],
         "answer": "stingy"
     },
@@ -5336,9 +5336,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
             "have",
-            "is",
             "has",
-            "are"
+            "are",
+            "is"
         ],
         "answer": "are"
     },
@@ -5348,10 +5348,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'arrogant'?",
         "options": [
-            "fast",
             "humble",
             "good",
-            "bad"
+            "bad",
+            "fast"
         ],
         "answer": "humble"
     },
@@ -5361,10 +5361,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "are",
-            "has",
             "is",
-            "have"
+            "have",
+            "are",
+            "has"
         ],
         "answer": "is"
     },
@@ -5374,10 +5374,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'beautiful'?",
         "options": [
-            "good",
             "ugly",
-            "bad",
-            "fast"
+            "fast",
+            "good",
+            "bad"
         ],
         "answer": "ugly"
     },
@@ -5387,8 +5387,8 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
-            "have",
             "has",
+            "have",
             "is",
             "are"
         ],
@@ -5402,8 +5402,8 @@ export const hpJbtQuestions = [
         "options": [
             "bad",
             "fast",
-            "slow",
-            "good"
+            "good",
+            "slow"
         ],
         "answer": "slow"
     },
@@ -5426,10 +5426,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'lazy'?",
         "options": [
-            "fast",
+            "active",
             "bad",
             "good",
-            "active"
+            "fast"
         ],
         "answer": "active"
     },
@@ -5439,10 +5439,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "is",
             "are",
-            "has",
-            "have"
+            "is",
+            "have",
+            "has"
         ],
         "answer": "is"
     },
@@ -5452,10 +5452,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'smart'?",
         "options": [
-            "fast",
-            "good",
             "stupid",
-            "bad"
+            "good",
+            "bad",
+            "fast"
         ],
         "answer": "stupid"
     },
@@ -5465,9 +5465,9 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
+            "are",
             "have",
             "has",
-            "are",
             "is"
         ],
         "answer": "is"
@@ -5478,10 +5478,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'tall'?",
         "options": [
-            "bad",
             "short",
+            "good",
             "fast",
-            "good"
+            "bad"
         ],
         "answer": "short"
     },
@@ -5491,8 +5491,8 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
-            "have",
             "are",
+            "have",
             "has",
             "is"
         ],
@@ -5504,9 +5504,9 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'ancient'?",
         "options": [
+            "fast",
             "bad",
             "good",
-            "fast",
             "modern"
         ],
         "answer": "modern"
@@ -5517,10 +5517,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "are",
-            "has",
             "is",
-            "have"
+            "are",
+            "have",
+            "has"
         ],
         "answer": "is"
     },
@@ -5531,9 +5531,9 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'generous'?",
         "options": [
             "fast",
+            "stingy",
             "bad",
-            "good",
-            "stingy"
+            "good"
         ],
         "answer": "stingy"
     },
@@ -5543,10 +5543,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
-            "has",
+            "are",
             "is",
-            "have",
-            "are"
+            "has",
+            "have"
         ],
         "answer": "are"
     },
@@ -5556,10 +5556,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'arrogant'?",
         "options": [
-            "humble",
-            "good",
+            "bad",
             "fast",
-            "bad"
+            "good",
+            "humble"
         ],
         "answer": "humble"
     },
@@ -5569,9 +5569,9 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
-            "have",
-            "is",
             "am",
+            "is",
+            "have",
             "has"
         ],
         "answer": "am"
@@ -5595,10 +5595,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "is",
+            "has",
             "are",
-            "have",
-            "has"
+            "is",
+            "have"
         ],
         "answer": "is"
     },
@@ -5608,10 +5608,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'quick'?",
         "options": [
-            "fast",
-            "bad",
             "good",
-            "slow"
+            "fast",
+            "slow",
+            "bad"
         ],
         "answer": "slow"
     },
@@ -5622,9 +5622,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
             "have",
-            "is",
+            "has",
             "are",
-            "has"
+            "is"
         ],
         "answer": "is"
     },
@@ -5634,10 +5634,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'lazy'?",
         "options": [
-            "fast",
-            "good",
+            "bad",
             "active",
-            "bad"
+            "fast",
+            "good"
         ],
         "answer": "active"
     },
@@ -5647,8 +5647,8 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
-            "are",
             "is",
+            "are",
             "has",
             "have"
         ],
@@ -5673,10 +5673,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "have",
             "is",
-            "has",
-            "are"
+            "have",
+            "are",
+            "has"
         ],
         "answer": "is"
     },
@@ -5686,10 +5686,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'tall'?",
         "options": [
-            "short",
-            "good",
             "bad",
-            "fast"
+            "fast",
+            "short",
+            "good"
         ],
         "answer": "short"
     },
@@ -5699,10 +5699,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
-            "have",
             "are",
+            "is",
             "has",
-            "is"
+            "have"
         ],
         "answer": "are"
     },
@@ -5712,10 +5712,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'ancient'?",
         "options": [
-            "fast",
             "good",
+            "modern",
             "bad",
-            "modern"
+            "fast"
         ],
         "answer": "modern"
     },
@@ -5726,9 +5726,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
             "have",
-            "has",
             "is",
-            "am"
+            "am",
+            "has"
         ],
         "answer": "am"
     },
@@ -5751,10 +5751,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "is",
             "are",
-            "has",
-            "have"
+            "is",
+            "have",
+            "has"
         ],
         "answer": "is"
     },
@@ -5764,10 +5764,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'arrogant'?",
         "options": [
-            "bad",
-            "humble",
+            "good",
             "fast",
-            "good"
+            "humble",
+            "bad"
         ],
         "answer": "humble"
     },
@@ -5777,10 +5777,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
+            "has",
             "is",
             "have",
-            "are",
-            "has"
+            "are"
         ],
         "answer": "is"
     },
@@ -5790,10 +5790,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'beautiful'?",
         "options": [
-            "bad",
-            "good",
             "ugly",
-            "fast"
+            "good",
+            "fast",
+            "bad"
         ],
         "answer": "ugly"
     },
@@ -5803,10 +5803,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
+            "are",
             "has",
-            "is",
             "have",
-            "are"
+            "is"
         ],
         "answer": "are"
     },
@@ -5817,9 +5817,9 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'quick'?",
         "options": [
             "slow",
-            "good",
+            "fast",
             "bad",
-            "fast"
+            "good"
         ],
         "answer": "slow"
     },
@@ -5829,10 +5829,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
+            "is",
             "have",
-            "has",
             "are",
-            "is"
+            "has"
         ],
         "answer": "is"
     },
@@ -5842,10 +5842,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'lazy'?",
         "options": [
+            "active",
             "bad",
-            "fast",
             "good",
-            "active"
+            "fast"
         ],
         "answer": "active"
     },
@@ -5856,9 +5856,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
             "have",
+            "are",
             "has",
-            "is",
-            "are"
+            "is"
         ],
         "answer": "are"
     },
@@ -5868,10 +5868,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'smart'?",
         "options": [
+            "fast",
             "bad",
             "good",
-            "stupid",
-            "fast"
+            "stupid"
         ],
         "answer": "stupid"
     },
@@ -5894,10 +5894,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'tall'?",
         "options": [
-            "fast",
-            "good",
             "short",
-            "bad"
+            "bad",
+            "good",
+            "fast"
         ],
         "answer": "short"
     },
@@ -5908,9 +5908,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
             "have",
-            "is",
+            "has",
             "are",
-            "has"
+            "is"
         ],
         "answer": "is"
     },
@@ -5933,10 +5933,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
-            "have",
-            "has",
             "is",
-            "are"
+            "are",
+            "has",
+            "have"
         ],
         "answer": "is"
     },
@@ -5959,10 +5959,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
-            "has",
-            "have",
             "are",
-            "is"
+            "is",
+            "has",
+            "have"
         ],
         "answer": "are"
     },
@@ -5972,10 +5972,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'arrogant'?",
         "options": [
-            "good",
+            "fast",
             "humble",
-            "bad",
-            "fast"
+            "good",
+            "bad"
         ],
         "answer": "humble"
     },
@@ -5985,10 +5985,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "are",
-            "has",
             "is",
-            "have"
+            "have",
+            "are",
+            "has"
         ],
         "answer": "is"
     },
@@ -5998,10 +5998,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'beautiful'?",
         "options": [
-            "bad",
+            "ugly",
             "good",
-            "fast",
-            "ugly"
+            "bad",
+            "fast"
         ],
         "answer": "ugly"
     },
@@ -6013,8 +6013,8 @@ export const hpJbtQuestions = [
         "options": [
             "has",
             "is",
-            "have",
-            "are"
+            "are",
+            "have"
         ],
         "answer": "are"
     },
@@ -6024,10 +6024,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'quick'?",
         "options": [
-            "slow",
             "good",
-            "bad",
-            "fast"
+            "slow",
+            "fast",
+            "bad"
         ],
         "answer": "slow"
     },
@@ -6038,9 +6038,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
             "am",
-            "is",
+            "has",
             "have",
-            "has"
+            "is"
         ],
         "answer": "am"
     },
@@ -6050,10 +6050,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'lazy'?",
         "options": [
-            "fast",
-            "good",
             "active",
-            "bad"
+            "good",
+            "bad",
+            "fast"
         ],
         "answer": "active"
     },
@@ -6076,10 +6076,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'smart'?",
         "options": [
+            "stupid",
             "fast",
-            "bad",
             "good",
-            "stupid"
+            "bad"
         ],
         "answer": "stupid"
     },
@@ -6089,10 +6089,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
-            "is",
-            "are",
             "has",
-            "have"
+            "are",
+            "have",
+            "is"
         ],
         "answer": "is"
     },
@@ -6102,10 +6102,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'tall'?",
         "options": [
-            "fast",
-            "bad",
             "good",
-            "short"
+            "short",
+            "fast",
+            "bad"
         ],
         "answer": "short"
     },
@@ -6129,9 +6129,9 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'ancient'?",
         "options": [
             "modern",
-            "bad",
+            "fast",
             "good",
-            "fast"
+            "bad"
         ],
         "answer": "modern"
     },
@@ -6141,10 +6141,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "is",
             "have",
+            "has",
             "are",
-            "has"
+            "is"
         ],
         "answer": "is"
     },
@@ -6156,8 +6156,8 @@ export const hpJbtQuestions = [
         "options": [
             "stingy",
             "good",
-            "fast",
-            "bad"
+            "bad",
+            "fast"
         ],
         "answer": "stingy"
     },
@@ -6167,10 +6167,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
-            "are",
             "have",
             "has",
-            "is"
+            "is",
+            "are"
         ],
         "answer": "are"
     },
@@ -6193,10 +6193,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
-            "has",
-            "have",
             "is",
-            "am"
+            "am",
+            "have",
+            "has"
         ],
         "answer": "am"
     },
@@ -6206,10 +6206,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'beautiful'?",
         "options": [
-            "fast",
             "bad",
-            "ugly",
-            "good"
+            "good",
+            "fast",
+            "ugly"
         ],
         "answer": "ugly"
     },
@@ -6220,9 +6220,9 @@ export const hpJbtQuestions = [
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
             "have",
-            "has",
+            "is",
             "are",
-            "is"
+            "has"
         ],
         "answer": "is"
     },
@@ -6232,9 +6232,9 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'quick'?",
         "options": [
-            "slow",
-            "good",
             "bad",
+            "good",
+            "slow",
             "fast"
         ],
         "answer": "slow"
@@ -6245,10 +6245,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: He ___ going to the market.",
         "options": [
-            "have",
-            "has",
+            "is",
             "are",
-            "is"
+            "has",
+            "have"
         ],
         "answer": "is"
     },
@@ -6258,10 +6258,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'lazy'?",
         "options": [
+            "good",
             "active",
-            "bad",
             "fast",
-            "good"
+            "bad"
         ],
         "answer": "active"
     },
@@ -6271,10 +6271,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
-            "have",
             "has",
             "is",
-            "are"
+            "are",
+            "have"
         ],
         "answer": "are"
     },
@@ -6284,10 +6284,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'smart'?",
         "options": [
-            "fast",
-            "bad",
+            "stupid",
             "good",
-            "stupid"
+            "fast",
+            "bad"
         ],
         "answer": "stupid"
     },
@@ -6297,10 +6297,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "have",
-            "is",
             "are",
-            "has"
+            "is",
+            "has",
+            "have"
         ],
         "answer": "is"
     },
@@ -6310,10 +6310,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'tall'?",
         "options": [
-            "bad",
+            "short",
             "fast",
             "good",
-            "short"
+            "bad"
         ],
         "answer": "short"
     },
@@ -6336,10 +6336,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'ancient'?",
         "options": [
-            "bad",
             "fast",
             "good",
-            "modern"
+            "modern",
+            "bad"
         ],
         "answer": "modern"
     },
@@ -6349,10 +6349,10 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: I ___ going to the market.",
         "options": [
-            "is",
-            "am",
+            "has",
             "have",
-            "has"
+            "am",
+            "is"
         ],
         "answer": "am"
     },
@@ -6363,8 +6363,8 @@ export const hpJbtQuestions = [
         "question": "What is the antonym of 'generous'?",
         "options": [
             "stingy",
-            "good",
             "fast",
+            "good",
             "bad"
         ],
         "answer": "stingy"
@@ -6375,8 +6375,8 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: It ___ going to the market.",
         "options": [
-            "is",
             "has",
+            "is",
             "have",
             "are"
         ],
@@ -6388,9 +6388,9 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'arrogant'?",
         "options": [
+            "good",
             "fast",
             "humble",
-            "good",
             "bad"
         ],
         "answer": "humble"
@@ -6414,10 +6414,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'beautiful'?",
         "options": [
-            "ugly",
+            "fast",
             "good",
             "bad",
-            "fast"
+            "ugly"
         ],
         "answer": "ugly"
     },
@@ -6427,9 +6427,9 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: They ___ going to the market.",
         "options": [
-            "has",
-            "is",
             "are",
+            "is",
+            "has",
             "have"
         ],
         "answer": "are"
@@ -6453,8 +6453,8 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: She ___ going to the market.",
         "options": [
-            "has",
             "have",
+            "has",
             "are",
             "is"
         ],
@@ -6468,8 +6468,8 @@ export const hpJbtQuestions = [
         "options": [
             "active",
             "good",
-            "fast",
-            "bad"
+            "bad",
+            "fast"
         ],
         "answer": "active"
     },
@@ -6479,9 +6479,9 @@ export const hpJbtQuestions = [
         "topic": "Syntax",
         "question": "Choose the correct verb: We ___ going to the market.",
         "options": [
+            "have",
             "has",
             "is",
-            "have",
             "are"
         ],
         "answer": "are"
@@ -6492,10 +6492,10 @@ export const hpJbtQuestions = [
         "topic": "Vocabulary",
         "question": "What is the antonym of 'smart'?",
         "options": [
-            "stupid",
-            "good",
             "bad",
-            "fast"
+            "fast",
+            "good",
+            "stupid"
         ],
         "answer": "stupid"
     },
@@ -6505,10 +6505,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 1]",
         "options": [
-            "B.F. Skinner",
             "Carl Jung",
-            "Jean Piaget",
-            "Sigmund Freud"
+            "Sigmund Freud",
+            "B.F. Skinner",
+            "Jean Piaget"
         ],
         "answer": "Sigmund Freud"
     },
@@ -6518,9 +6518,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 1]",
         "options": [
-            "Ivan Pavlov",
             "Lev Vygotsky",
             "Jean Piaget",
+            "Ivan Pavlov",
             "Erik Erikson"
         ],
         "answer": "Jean Piaget"
@@ -6531,9 +6531,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "ZPD stands for: [Set 1]",
         "options": [
-            "Zone of Proximal Development",
             "Zone of Primary Development",
             "Zone of Psychological Development",
+            "Zone of Proximal Development",
             "Zone of Physical Development"
         ],
         "answer": "Zone of Proximal Development"
@@ -6546,8 +6546,8 @@ export const hpJbtQuestions = [
         "options": [
             "B.F. Skinner",
             "Pavlov",
-            "Thorndike",
-            "Bandura"
+            "Bandura",
+            "Thorndike"
         ],
         "answer": "B.F. Skinner"
     },
@@ -6557,9 +6557,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 1]",
         "options": [
+            "Separate schools for boys and girls",
             "Special schools for gifted",
             "Education for all in general classrooms",
-            "Separate schools for boys and girls",
             "Education for disabled only"
         ],
         "answer": "Education for all in general classrooms"
@@ -6570,10 +6570,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 1]",
         "options": [
-            "March 2009",
             "Jan 2010",
-            "April 2010",
-            "April 2009"
+            "April 2009",
+            "March 2009",
+            "April 2010"
         ],
         "answer": "April 2010"
     },
@@ -6596,10 +6596,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 1]",
         "options": [
-            "Discussion Method",
-            "Lecture Method",
+            "Heuristic Method",
             "Project Method",
-            "Heuristic Method"
+            "Lecture Method",
+            "Discussion Method"
         ],
         "answer": "Lecture Method"
     },
@@ -6609,10 +6609,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 1]",
         "options": [
-            "NPE 1968",
             "NPE 1992",
             "NPE 1986",
-            "RTE 2009"
+            "RTE 2009",
+            "NPE 1968"
         ],
         "answer": "NPE 1986"
     },
@@ -6622,9 +6622,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 1]",
         "options": [
-            "NEP 2020",
-            "NCF 2005",
             "RTE 2009",
+            "NCF 2005",
+            "NEP 2020",
             "NCTE Guidelines"
         ],
         "answer": "NEP 2020"
@@ -6635,10 +6635,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 2]",
         "options": [
-            "B.F. Skinner",
             "Carl Jung",
+            "Sigmund Freud",
             "Jean Piaget",
-            "Sigmund Freud"
+            "B.F. Skinner"
         ],
         "answer": "Sigmund Freud"
     },
@@ -6648,10 +6648,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 2]",
         "options": [
-            "Lev Vygotsky",
-            "Jean Piaget",
             "Erik Erikson",
-            "Ivan Pavlov"
+            "Ivan Pavlov",
+            "Lev Vygotsky",
+            "Jean Piaget"
         ],
         "answer": "Jean Piaget"
     },
@@ -6662,9 +6662,9 @@ export const hpJbtQuestions = [
         "question": "ZPD stands for: [Set 2]",
         "options": [
             "Zone of Primary Development",
-            "Zone of Psychological Development",
             "Zone of Proximal Development",
-            "Zone of Physical Development"
+            "Zone of Physical Development",
+            "Zone of Psychological Development"
         ],
         "answer": "Zone of Proximal Development"
     },
@@ -6674,10 +6674,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 2]",
         "options": [
-            "Bandura",
-            "Thorndike",
+            "B.F. Skinner",
             "Pavlov",
-            "B.F. Skinner"
+            "Thorndike",
+            "Bandura"
         ],
         "answer": "B.F. Skinner"
     },
@@ -6687,10 +6687,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 2]",
         "options": [
-            "Education for disabled only",
-            "Education for all in general classrooms",
+            "Separate schools for boys and girls",
             "Special schools for gifted",
-            "Separate schools for boys and girls"
+            "Education for all in general classrooms",
+            "Education for disabled only"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -6700,9 +6700,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 2]",
         "options": [
-            "April 2009",
-            "April 2010",
             "March 2009",
+            "April 2010",
+            "April 2009",
             "Jan 2010"
         ],
         "answer": "April 2010"
@@ -6713,10 +6713,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Dyslexia is associated with: [Set 2]",
         "options": [
-            "Reading disorder",
+            "Writing disorder",
             "Math disorder",
             "Speech disorder",
-            "Writing disorder"
+            "Reading disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -6726,10 +6726,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 2]",
         "options": [
-            "Lecture Method",
-            "Discussion Method",
             "Project Method",
-            "Heuristic Method"
+            "Lecture Method",
+            "Heuristic Method",
+            "Discussion Method"
         ],
         "answer": "Lecture Method"
     },
@@ -6739,10 +6739,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 2]",
         "options": [
-            "RTE 2009",
-            "NPE 1968",
+            "NPE 1992",
             "NPE 1986",
-            "NPE 1992"
+            "RTE 2009",
+            "NPE 1968"
         ],
         "answer": "NPE 1986"
     },
@@ -6753,9 +6753,9 @@ export const hpJbtQuestions = [
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 2]",
         "options": [
             "NCTE Guidelines",
-            "NEP 2020",
             "NCF 2005",
-            "RTE 2009"
+            "RTE 2009",
+            "NEP 2020"
         ],
         "answer": "NEP 2020"
     },
@@ -6765,9 +6765,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 3]",
         "options": [
+            "B.F. Skinner",
             "Jean Piaget",
             "Sigmund Freud",
-            "B.F. Skinner",
             "Carl Jung"
         ],
         "answer": "Sigmund Freud"
@@ -6791,10 +6791,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "ZPD stands for: [Set 3]",
         "options": [
-            "Zone of Primary Development",
             "Zone of Proximal Development",
-            "Zone of Physical Development",
-            "Zone of Psychological Development"
+            "Zone of Psychological Development",
+            "Zone of Primary Development",
+            "Zone of Physical Development"
         ],
         "answer": "Zone of Proximal Development"
     },
@@ -6804,10 +6804,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 3]",
         "options": [
-            "B.F. Skinner",
-            "Pavlov",
+            "Bandura",
             "Thorndike",
-            "Bandura"
+            "Pavlov",
+            "B.F. Skinner"
         ],
         "answer": "B.F. Skinner"
     },
@@ -6817,10 +6817,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 3]",
         "options": [
-            "Separate schools for boys and girls",
             "Special schools for gifted",
             "Education for all in general classrooms",
-            "Education for disabled only"
+            "Education for disabled only",
+            "Separate schools for boys and girls"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -6830,10 +6830,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 3]",
         "options": [
-            "March 2009",
-            "Jan 2010",
             "April 2010",
-            "April 2009"
+            "March 2009",
+            "April 2009",
+            "Jan 2010"
         ],
         "answer": "April 2010"
     },
@@ -6844,9 +6844,9 @@ export const hpJbtQuestions = [
         "question": "Dyslexia is associated with: [Set 3]",
         "options": [
             "Writing disorder",
-            "Math disorder",
             "Reading disorder",
-            "Speech disorder"
+            "Speech disorder",
+            "Math disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -6856,9 +6856,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 3]",
         "options": [
-            "Discussion Method",
             "Project Method",
             "Lecture Method",
+            "Discussion Method",
             "Heuristic Method"
         ],
         "answer": "Lecture Method"
@@ -6869,10 +6869,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 3]",
         "options": [
-            "NPE 1968",
-            "NPE 1986",
+            "RTE 2009",
             "NPE 1992",
-            "RTE 2009"
+            "NPE 1968",
+            "NPE 1986"
         ],
         "answer": "NPE 1986"
     },
@@ -6882,10 +6882,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 3]",
         "options": [
-            "RTE 2009",
             "NCF 2005",
             "NEP 2020",
-            "NCTE Guidelines"
+            "NCTE Guidelines",
+            "RTE 2009"
         ],
         "answer": "NEP 2020"
     },
@@ -6908,9 +6908,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 4]",
         "options": [
-            "Lev Vygotsky",
             "Jean Piaget",
             "Erik Erikson",
+            "Lev Vygotsky",
             "Ivan Pavlov"
         ],
         "answer": "Jean Piaget"
@@ -6921,10 +6921,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "ZPD stands for: [Set 4]",
         "options": [
-            "Zone of Primary Development",
-            "Zone of Proximal Development",
+            "Zone of Psychological Development",
             "Zone of Physical Development",
-            "Zone of Psychological Development"
+            "Zone of Proximal Development",
+            "Zone of Primary Development"
         ],
         "answer": "Zone of Proximal Development"
     },
@@ -6934,10 +6934,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 4]",
         "options": [
-            "Bandura",
-            "Thorndike",
             "Pavlov",
-            "B.F. Skinner"
+            "B.F. Skinner",
+            "Thorndike",
+            "Bandura"
         ],
         "answer": "B.F. Skinner"
     },
@@ -6948,9 +6948,9 @@ export const hpJbtQuestions = [
         "question": "Inclusive education implies: [Set 4]",
         "options": [
             "Education for all in general classrooms",
-            "Education for disabled only",
             "Separate schools for boys and girls",
-            "Special schools for gifted"
+            "Special schools for gifted",
+            "Education for disabled only"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -6961,9 +6961,9 @@ export const hpJbtQuestions = [
         "question": "RTE Act was implemented in India from: [Set 4]",
         "options": [
             "March 2009",
-            "April 2009",
+            "Jan 2010",
             "April 2010",
-            "Jan 2010"
+            "April 2009"
         ],
         "answer": "April 2010"
     },
@@ -6974,9 +6974,9 @@ export const hpJbtQuestions = [
         "question": "Dyslexia is associated with: [Set 4]",
         "options": [
             "Reading disorder",
+            "Writing disorder",
             "Math disorder",
-            "Speech disorder",
-            "Writing disorder"
+            "Speech disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -6986,10 +6986,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 4]",
         "options": [
-            "Discussion Method",
             "Heuristic Method",
             "Lecture Method",
-            "Project Method"
+            "Project Method",
+            "Discussion Method"
         ],
         "answer": "Lecture Method"
     },
@@ -6999,10 +6999,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 4]",
         "options": [
-            "NPE 1986",
-            "NPE 1968",
             "RTE 2009",
-            "NPE 1992"
+            "NPE 1992",
+            "NPE 1986",
+            "NPE 1968"
         ],
         "answer": "NPE 1986"
     },
@@ -7012,10 +7012,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 4]",
         "options": [
-            "NCTE Guidelines",
             "NEP 2020",
+            "RTE 2009",
             "NCF 2005",
-            "RTE 2009"
+            "NCTE Guidelines"
         ],
         "answer": "NEP 2020"
     },
@@ -7025,10 +7025,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 5]",
         "options": [
-            "B.F. Skinner",
-            "Jean Piaget",
             "Sigmund Freud",
-            "Carl Jung"
+            "Carl Jung",
+            "B.F. Skinner",
+            "Jean Piaget"
         ],
         "answer": "Sigmund Freud"
     },
@@ -7038,10 +7038,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 5]",
         "options": [
-            "Ivan Pavlov",
             "Erik Erikson",
-            "Jean Piaget",
-            "Lev Vygotsky"
+            "Ivan Pavlov",
+            "Lev Vygotsky",
+            "Jean Piaget"
         ],
         "answer": "Jean Piaget"
     },
@@ -7052,8 +7052,8 @@ export const hpJbtQuestions = [
         "question": "ZPD stands for: [Set 5]",
         "options": [
             "Zone of Psychological Development",
-            "Zone of Proximal Development",
             "Zone of Physical Development",
+            "Zone of Proximal Development",
             "Zone of Primary Development"
         ],
         "answer": "Zone of Proximal Development"
@@ -7064,10 +7064,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 5]",
         "options": [
+            "B.F. Skinner",
             "Bandura",
-            "Thorndike",
             "Pavlov",
-            "B.F. Skinner"
+            "Thorndike"
         ],
         "answer": "B.F. Skinner"
     },
@@ -7077,9 +7077,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 5]",
         "options": [
-            "Education for disabled only",
-            "Education for all in general classrooms",
             "Special schools for gifted",
+            "Education for all in general classrooms",
+            "Education for disabled only",
             "Separate schools for boys and girls"
         ],
         "answer": "Education for all in general classrooms"
@@ -7105,8 +7105,8 @@ export const hpJbtQuestions = [
         "options": [
             "Reading disorder",
             "Math disorder",
-            "Writing disorder",
-            "Speech disorder"
+            "Speech disorder",
+            "Writing disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -7116,10 +7116,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 5]",
         "options": [
-            "Lecture Method",
-            "Project Method",
             "Heuristic Method",
-            "Discussion Method"
+            "Lecture Method",
+            "Discussion Method",
+            "Project Method"
         ],
         "answer": "Lecture Method"
     },
@@ -7143,9 +7143,9 @@ export const hpJbtQuestions = [
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 5]",
         "options": [
             "NCTE Guidelines",
-            "NEP 2020",
+            "RTE 2009",
             "NCF 2005",
-            "RTE 2009"
+            "NEP 2020"
         ],
         "answer": "NEP 2020"
     },
@@ -7156,9 +7156,9 @@ export const hpJbtQuestions = [
         "question": "Who is the founder of Psychoanalysis? [Set 6]",
         "options": [
             "Carl Jung",
-            "Jean Piaget",
             "Sigmund Freud",
-            "B.F. Skinner"
+            "B.F. Skinner",
+            "Jean Piaget"
         ],
         "answer": "Sigmund Freud"
     },
@@ -7168,10 +7168,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 6]",
         "options": [
+            "Erik Erikson",
             "Jean Piaget",
-            "Ivan Pavlov",
             "Lev Vygotsky",
-            "Erik Erikson"
+            "Ivan Pavlov"
         ],
         "answer": "Jean Piaget"
     },
@@ -7182,9 +7182,9 @@ export const hpJbtQuestions = [
         "question": "ZPD stands for: [Set 6]",
         "options": [
             "Zone of Primary Development",
+            "Zone of Physical Development",
             "Zone of Proximal Development",
-            "Zone of Psychological Development",
-            "Zone of Physical Development"
+            "Zone of Psychological Development"
         ],
         "answer": "Zone of Proximal Development"
     },
@@ -7194,10 +7194,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 6]",
         "options": [
+            "Bandura",
             "B.F. Skinner",
-            "Pavlov",
             "Thorndike",
-            "Bandura"
+            "Pavlov"
         ],
         "answer": "B.F. Skinner"
     },
@@ -7207,10 +7207,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 6]",
         "options": [
-            "Separate schools for boys and girls",
-            "Special schools for gifted",
             "Education for all in general classrooms",
-            "Education for disabled only"
+            "Education for disabled only",
+            "Separate schools for boys and girls",
+            "Special schools for gifted"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -7220,10 +7220,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 6]",
         "options": [
-            "April 2009",
-            "April 2010",
             "Jan 2010",
-            "March 2009"
+            "March 2009",
+            "April 2010",
+            "April 2009"
         ],
         "answer": "April 2010"
     },
@@ -7233,10 +7233,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Dyslexia is associated with: [Set 6]",
         "options": [
-            "Speech disorder",
             "Writing disorder",
             "Math disorder",
-            "Reading disorder"
+            "Reading disorder",
+            "Speech disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -7246,10 +7246,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 6]",
         "options": [
-            "Project Method",
-            "Heuristic Method",
             "Lecture Method",
-            "Discussion Method"
+            "Discussion Method",
+            "Heuristic Method",
+            "Project Method"
         ],
         "answer": "Lecture Method"
     },
@@ -7259,10 +7259,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 6]",
         "options": [
-            "NPE 1968",
             "NPE 1986",
-            "NPE 1992",
-            "RTE 2009"
+            "NPE 1968",
+            "RTE 2009",
+            "NPE 1992"
         ],
         "answer": "NPE 1986"
     },
@@ -7272,10 +7272,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 6]",
         "options": [
-            "RTE 2009",
+            "NEP 2020",
             "NCF 2005",
             "NCTE Guidelines",
-            "NEP 2020"
+            "RTE 2009"
         ],
         "answer": "NEP 2020"
     },
@@ -7285,10 +7285,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 7]",
         "options": [
-            "Jean Piaget",
             "Carl Jung",
             "Sigmund Freud",
-            "B.F. Skinner"
+            "B.F. Skinner",
+            "Jean Piaget"
         ],
         "answer": "Sigmund Freud"
     },
@@ -7298,9 +7298,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 7]",
         "options": [
-            "Jean Piaget",
             "Ivan Pavlov",
             "Lev Vygotsky",
+            "Jean Piaget",
             "Erik Erikson"
         ],
         "answer": "Jean Piaget"
@@ -7311,10 +7311,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "ZPD stands for: [Set 7]",
         "options": [
-            "Zone of Physical Development",
             "Zone of Proximal Development",
             "Zone of Primary Development",
-            "Zone of Psychological Development"
+            "Zone of Psychological Development",
+            "Zone of Physical Development"
         ],
         "answer": "Zone of Proximal Development"
     },
@@ -7324,10 +7324,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 7]",
         "options": [
-            "B.F. Skinner",
+            "Bandura",
             "Thorndike",
-            "Pavlov",
-            "Bandura"
+            "B.F. Skinner",
+            "Pavlov"
         ],
         "answer": "B.F. Skinner"
     },
@@ -7339,8 +7339,8 @@ export const hpJbtQuestions = [
         "options": [
             "Education for all in general classrooms",
             "Separate schools for boys and girls",
-            "Education for disabled only",
-            "Special schools for gifted"
+            "Special schools for gifted",
+            "Education for disabled only"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -7350,10 +7350,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 7]",
         "options": [
-            "April 2009",
-            "April 2010",
+            "March 2009",
             "Jan 2010",
-            "March 2009"
+            "April 2010",
+            "April 2009"
         ],
         "answer": "April 2010"
     },
@@ -7363,10 +7363,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Dyslexia is associated with: [Set 7]",
         "options": [
-            "Writing disorder",
+            "Reading disorder",
             "Math disorder",
             "Speech disorder",
-            "Reading disorder"
+            "Writing disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -7376,9 +7376,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 7]",
         "options": [
-            "Project Method",
             "Lecture Method",
             "Discussion Method",
+            "Project Method",
             "Heuristic Method"
         ],
         "answer": "Lecture Method"
@@ -7391,8 +7391,8 @@ export const hpJbtQuestions = [
         "options": [
             "NPE 1968",
             "NPE 1986",
-            "RTE 2009",
-            "NPE 1992"
+            "NPE 1992",
+            "RTE 2009"
         ],
         "answer": "NPE 1986"
     },
@@ -7416,9 +7416,9 @@ export const hpJbtQuestions = [
         "question": "Who is the founder of Psychoanalysis? [Set 8]",
         "options": [
             "Jean Piaget",
-            "Carl Jung",
+            "B.F. Skinner",
             "Sigmund Freud",
-            "B.F. Skinner"
+            "Carl Jung"
         ],
         "answer": "Sigmund Freud"
     },
@@ -7428,10 +7428,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 8]",
         "options": [
-            "Lev Vygotsky",
             "Ivan Pavlov",
+            "Erik Erikson",
             "Jean Piaget",
-            "Erik Erikson"
+            "Lev Vygotsky"
         ],
         "answer": "Jean Piaget"
     },
@@ -7441,10 +7441,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "ZPD stands for: [Set 8]",
         "options": [
-            "Zone of Proximal Development",
-            "Zone of Primary Development",
             "Zone of Physical Development",
-            "Zone of Psychological Development"
+            "Zone of Psychological Development",
+            "Zone of Proximal Development",
+            "Zone of Primary Development"
         ],
         "answer": "Zone of Proximal Development"
     },
@@ -7454,10 +7454,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 8]",
         "options": [
-            "Bandura",
+            "Thorndike",
             "Pavlov",
             "B.F. Skinner",
-            "Thorndike"
+            "Bandura"
         ],
         "answer": "B.F. Skinner"
     },
@@ -7467,10 +7467,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 8]",
         "options": [
-            "Separate schools for boys and girls",
-            "Special schools for gifted",
             "Education for all in general classrooms",
-            "Education for disabled only"
+            "Separate schools for boys and girls",
+            "Education for disabled only",
+            "Special schools for gifted"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -7480,10 +7480,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 8]",
         "options": [
-            "Jan 2010",
-            "April 2009",
             "April 2010",
-            "March 2009"
+            "March 2009",
+            "Jan 2010",
+            "April 2009"
         ],
         "answer": "April 2010"
     },
@@ -7495,8 +7495,8 @@ export const hpJbtQuestions = [
         "options": [
             "Writing disorder",
             "Math disorder",
-            "Speech disorder",
-            "Reading disorder"
+            "Reading disorder",
+            "Speech disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -7506,8 +7506,8 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 8]",
         "options": [
-            "Heuristic Method",
             "Discussion Method",
+            "Heuristic Method",
             "Lecture Method",
             "Project Method"
         ],
@@ -7519,10 +7519,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 8]",
         "options": [
+            "NPE 1992",
             "RTE 2009",
-            "NPE 1968",
             "NPE 1986",
-            "NPE 1992"
+            "NPE 1968"
         ],
         "answer": "NPE 1986"
     },
@@ -7532,10 +7532,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 8]",
         "options": [
-            "NEP 2020",
-            "NCTE Guidelines",
             "NCF 2005",
-            "RTE 2009"
+            "RTE 2009",
+            "NEP 2020",
+            "NCTE Guidelines"
         ],
         "answer": "NEP 2020"
     },
@@ -7571,10 +7571,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "ZPD stands for: [Set 9]",
         "options": [
-            "Zone of Primary Development",
-            "Zone of Proximal Development",
+            "Zone of Psychological Development",
             "Zone of Physical Development",
-            "Zone of Psychological Development"
+            "Zone of Proximal Development",
+            "Zone of Primary Development"
         ],
         "answer": "Zone of Proximal Development"
     },
@@ -7597,10 +7597,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 9]",
         "options": [
-            "Special schools for gifted",
-            "Separate schools for boys and girls",
+            "Education for disabled only",
             "Education for all in general classrooms",
-            "Education for disabled only"
+            "Separate schools for boys and girls",
+            "Special schools for gifted"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -7610,10 +7610,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 9]",
         "options": [
-            "March 2009",
-            "April 2010",
             "April 2009",
-            "Jan 2010"
+            "April 2010",
+            "Jan 2010",
+            "March 2009"
         ],
         "answer": "April 2010"
     },
@@ -7623,10 +7623,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Dyslexia is associated with: [Set 9]",
         "options": [
-            "Speech disorder",
-            "Writing disorder",
             "Math disorder",
-            "Reading disorder"
+            "Speech disorder",
+            "Reading disorder",
+            "Writing disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -7638,8 +7638,8 @@ export const hpJbtQuestions = [
         "options": [
             "Lecture Method",
             "Discussion Method",
-            "Project Method",
-            "Heuristic Method"
+            "Heuristic Method",
+            "Project Method"
         ],
         "answer": "Lecture Method"
     },
@@ -7649,10 +7649,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 9]",
         "options": [
-            "NPE 1968",
             "RTE 2009",
+            "NPE 1992",
             "NPE 1986",
-            "NPE 1992"
+            "NPE 1968"
         ],
         "answer": "NPE 1986"
     },
@@ -7662,10 +7662,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 9]",
         "options": [
-            "RTE 2009",
             "NCF 2005",
             "NCTE Guidelines",
-            "NEP 2020"
+            "NEP 2020",
+            "RTE 2009"
         ],
         "answer": "NEP 2020"
     },
@@ -7675,10 +7675,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 10]",
         "options": [
-            "Sigmund Freud",
-            "Jean Piaget",
             "B.F. Skinner",
-            "Carl Jung"
+            "Sigmund Freud",
+            "Carl Jung",
+            "Jean Piaget"
         ],
         "answer": "Sigmund Freud"
     },
@@ -7688,10 +7688,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 10]",
         "options": [
-            "Lev Vygotsky",
             "Jean Piaget",
-            "Erik Erikson",
-            "Ivan Pavlov"
+            "Lev Vygotsky",
+            "Ivan Pavlov",
+            "Erik Erikson"
         ],
         "answer": "Jean Piaget"
     },
@@ -7701,10 +7701,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "ZPD stands for: [Set 10]",
         "options": [
-            "Zone of Proximal Development",
-            "Zone of Primary Development",
             "Zone of Psychological Development",
-            "Zone of Physical Development"
+            "Zone of Physical Development",
+            "Zone of Primary Development",
+            "Zone of Proximal Development"
         ],
         "answer": "Zone of Proximal Development"
     },
@@ -7714,10 +7714,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 10]",
         "options": [
-            "B.F. Skinner",
             "Pavlov",
+            "Bandura",
             "Thorndike",
-            "Bandura"
+            "B.F. Skinner"
         ],
         "answer": "B.F. Skinner"
     },
@@ -7727,10 +7727,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 10]",
         "options": [
-            "Special schools for gifted",
-            "Separate schools for boys and girls",
             "Education for all in general classrooms",
-            "Education for disabled only"
+            "Separate schools for boys and girls",
+            "Education for disabled only",
+            "Special schools for gifted"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -7740,10 +7740,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 10]",
         "options": [
-            "March 2009",
-            "Jan 2010",
             "April 2010",
-            "April 2009"
+            "April 2009",
+            "Jan 2010",
+            "March 2009"
         ],
         "answer": "April 2010"
     },
@@ -7753,9 +7753,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Dyslexia is associated with: [Set 10]",
         "options": [
+            "Writing disorder",
             "Math disorder",
             "Reading disorder",
-            "Writing disorder",
             "Speech disorder"
         ],
         "answer": "Reading disorder"
@@ -7766,8 +7766,8 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 10]",
         "options": [
-            "Heuristic Method",
             "Discussion Method",
+            "Heuristic Method",
             "Project Method",
             "Lecture Method"
         ],
@@ -7779,10 +7779,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 10]",
         "options": [
-            "NPE 1986",
-            "RTE 2009",
             "NPE 1968",
-            "NPE 1992"
+            "NPE 1986",
+            "NPE 1992",
+            "RTE 2009"
         ],
         "answer": "NPE 1986"
     },
@@ -7792,9 +7792,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 10]",
         "options": [
+            "NCF 2005",
             "NCTE Guidelines",
             "NEP 2020",
-            "NCF 2005",
             "RTE 2009"
         ],
         "answer": "NEP 2020"
@@ -7805,10 +7805,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 11]",
         "options": [
+            "Carl Jung",
             "B.F. Skinner",
-            "Jean Piaget",
             "Sigmund Freud",
-            "Carl Jung"
+            "Jean Piaget"
         ],
         "answer": "Sigmund Freud"
     },
@@ -7818,10 +7818,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 11]",
         "options": [
-            "Jean Piaget",
-            "Ivan Pavlov",
             "Lev Vygotsky",
-            "Erik Erikson"
+            "Jean Piaget",
+            "Erik Erikson",
+            "Ivan Pavlov"
         ],
         "answer": "Jean Piaget"
     },
@@ -7833,8 +7833,8 @@ export const hpJbtQuestions = [
         "options": [
             "Zone of Primary Development",
             "Zone of Proximal Development",
-            "Zone of Psychological Development",
-            "Zone of Physical Development"
+            "Zone of Physical Development",
+            "Zone of Psychological Development"
         ],
         "answer": "Zone of Proximal Development"
     },
@@ -7844,10 +7844,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 11]",
         "options": [
-            "B.F. Skinner",
             "Bandura",
+            "Thorndike",
             "Pavlov",
-            "Thorndike"
+            "B.F. Skinner"
         ],
         "answer": "B.F. Skinner"
     },
@@ -7857,10 +7857,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 11]",
         "options": [
-            "Separate schools for boys and girls",
-            "Education for all in general classrooms",
             "Education for disabled only",
-            "Special schools for gifted"
+            "Separate schools for boys and girls",
+            "Special schools for gifted",
+            "Education for all in general classrooms"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -7871,9 +7871,9 @@ export const hpJbtQuestions = [
         "question": "RTE Act was implemented in India from: [Set 11]",
         "options": [
             "March 2009",
-            "April 2009",
+            "Jan 2010",
             "April 2010",
-            "Jan 2010"
+            "April 2009"
         ],
         "answer": "April 2010"
     },
@@ -7884,9 +7884,9 @@ export const hpJbtQuestions = [
         "question": "Dyslexia is associated with: [Set 11]",
         "options": [
             "Math disorder",
+            "Speech disorder",
             "Writing disorder",
-            "Reading disorder",
-            "Speech disorder"
+            "Reading disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -7896,10 +7896,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 11]",
         "options": [
-            "Discussion Method",
             "Lecture Method",
-            "Project Method",
-            "Heuristic Method"
+            "Discussion Method",
+            "Heuristic Method",
+            "Project Method"
         ],
         "answer": "Lecture Method"
     },
@@ -7910,9 +7910,9 @@ export const hpJbtQuestions = [
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 11]",
         "options": [
             "NPE 1992",
+            "NPE 1968",
             "RTE 2009",
-            "NPE 1986",
-            "NPE 1968"
+            "NPE 1986"
         ],
         "answer": "NPE 1986"
     },
@@ -7923,9 +7923,9 @@ export const hpJbtQuestions = [
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 11]",
         "options": [
             "NCTE Guidelines",
-            "NEP 2020",
+            "RTE 2009",
             "NCF 2005",
-            "RTE 2009"
+            "NEP 2020"
         ],
         "answer": "NEP 2020"
     },
@@ -7935,9 +7935,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 12]",
         "options": [
-            "Jean Piaget",
             "B.F. Skinner",
             "Sigmund Freud",
+            "Jean Piaget",
             "Carl Jung"
         ],
         "answer": "Sigmund Freud"
@@ -7948,10 +7948,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 12]",
         "options": [
-            "Ivan Pavlov",
-            "Erik Erikson",
+            "Lev Vygotsky",
             "Jean Piaget",
-            "Lev Vygotsky"
+            "Erik Erikson",
+            "Ivan Pavlov"
         ],
         "answer": "Jean Piaget"
     },
@@ -7974,10 +7974,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 12]",
         "options": [
-            "Thorndike",
-            "B.F. Skinner",
             "Bandura",
-            "Pavlov"
+            "Thorndike",
+            "Pavlov",
+            "B.F. Skinner"
         ],
         "answer": "B.F. Skinner"
     },
@@ -7987,10 +7987,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 12]",
         "options": [
-            "Education for all in general classrooms",
             "Separate schools for boys and girls",
-            "Education for disabled only",
-            "Special schools for gifted"
+            "Special schools for gifted",
+            "Education for all in general classrooms",
+            "Education for disabled only"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -8000,9 +8000,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 12]",
         "options": [
-            "April 2009",
             "Jan 2010",
             "April 2010",
+            "April 2009",
             "March 2009"
         ],
         "answer": "April 2010"
@@ -8013,9 +8013,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Dyslexia is associated with: [Set 12]",
         "options": [
+            "Speech disorder",
             "Writing disorder",
             "Math disorder",
-            "Speech disorder",
             "Reading disorder"
         ],
         "answer": "Reading disorder"
@@ -8026,10 +8026,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 12]",
         "options": [
+            "Lecture Method",
             "Discussion Method",
             "Heuristic Method",
-            "Project Method",
-            "Lecture Method"
+            "Project Method"
         ],
         "answer": "Lecture Method"
     },
@@ -8040,8 +8040,8 @@ export const hpJbtQuestions = [
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 12]",
         "options": [
             "NPE 1968",
-            "NPE 1986",
             "NPE 1992",
+            "NPE 1986",
             "RTE 2009"
         ],
         "answer": "NPE 1986"
@@ -8053,9 +8053,9 @@ export const hpJbtQuestions = [
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 12]",
         "options": [
             "NCTE Guidelines",
-            "RTE 2009",
+            "NEP 2020",
             "NCF 2005",
-            "NEP 2020"
+            "RTE 2009"
         ],
         "answer": "NEP 2020"
     },
@@ -8065,10 +8065,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 13]",
         "options": [
-            "Carl Jung",
+            "B.F. Skinner",
             "Sigmund Freud",
-            "Jean Piaget",
-            "B.F. Skinner"
+            "Carl Jung",
+            "Jean Piaget"
         ],
         "answer": "Sigmund Freud"
     },
@@ -8078,10 +8078,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 13]",
         "options": [
-            "Ivan Pavlov",
             "Erik Erikson",
-            "Lev Vygotsky",
-            "Jean Piaget"
+            "Ivan Pavlov",
+            "Jean Piaget",
+            "Lev Vygotsky"
         ],
         "answer": "Jean Piaget"
     },
@@ -8105,8 +8105,8 @@ export const hpJbtQuestions = [
         "question": "Operant conditioning was proposed by: [Set 13]",
         "options": [
             "B.F. Skinner",
-            "Pavlov",
             "Bandura",
+            "Pavlov",
             "Thorndike"
         ],
         "answer": "B.F. Skinner"
@@ -8130,10 +8130,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 13]",
         "options": [
-            "Jan 2010",
+            "April 2009",
             "April 2010",
-            "March 2009",
-            "April 2009"
+            "Jan 2010",
+            "March 2009"
         ],
         "answer": "April 2010"
     },
@@ -8143,10 +8143,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Dyslexia is associated with: [Set 13]",
         "options": [
-            "Math disorder",
-            "Writing disorder",
+            "Speech disorder",
             "Reading disorder",
-            "Speech disorder"
+            "Math disorder",
+            "Writing disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -8156,10 +8156,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Which of these is a teacher-centered method? [Set 13]",
         "options": [
-            "Lecture Method",
-            "Heuristic Method",
             "Project Method",
-            "Discussion Method"
+            "Discussion Method",
+            "Lecture Method",
+            "Heuristic Method"
         ],
         "answer": "Lecture Method"
     },
@@ -8195,10 +8195,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 14]",
         "options": [
+            "Carl Jung",
             "Jean Piaget",
-            "B.F. Skinner",
             "Sigmund Freud",
-            "Carl Jung"
+            "B.F. Skinner"
         ],
         "answer": "Sigmund Freud"
     },
@@ -8208,10 +8208,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Cognitive Development Theory is associated with: [Set 14]",
         "options": [
+            "Erik Erikson",
             "Jean Piaget",
-            "Ivan Pavlov",
             "Lev Vygotsky",
-            "Erik Erikson"
+            "Ivan Pavlov"
         ],
         "answer": "Jean Piaget"
     },
@@ -8221,10 +8221,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "ZPD stands for: [Set 14]",
         "options": [
-            "Zone of Primary Development",
-            "Zone of Proximal Development",
+            "Zone of Psychological Development",
             "Zone of Physical Development",
-            "Zone of Psychological Development"
+            "Zone of Proximal Development",
+            "Zone of Primary Development"
         ],
         "answer": "Zone of Proximal Development"
     },
@@ -8234,10 +8234,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 14]",
         "options": [
-            "Bandura",
-            "Thorndike",
+            "B.F. Skinner",
             "Pavlov",
-            "B.F. Skinner"
+            "Thorndike",
+            "Bandura"
         ],
         "answer": "B.F. Skinner"
     },
@@ -8247,10 +8247,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 14]",
         "options": [
+            "Separate schools for boys and girls",
             "Special schools for gifted",
-            "Education for disabled only",
             "Education for all in general classrooms",
-            "Separate schools for boys and girls"
+            "Education for disabled only"
         ],
         "answer": "Education for all in general classrooms"
     },
@@ -8260,10 +8260,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "RTE Act was implemented in India from: [Set 14]",
         "options": [
-            "April 2009",
-            "Jan 2010",
             "April 2010",
-            "March 2009"
+            "Jan 2010",
+            "March 2009",
+            "April 2009"
         ],
         "answer": "April 2010"
     },
@@ -8273,9 +8273,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Dyslexia is associated with: [Set 14]",
         "options": [
-            "Writing disorder",
-            "Math disorder",
             "Reading disorder",
+            "Math disorder",
+            "Writing disorder",
             "Speech disorder"
         ],
         "answer": "Reading disorder"
@@ -8312,8 +8312,8 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 14]",
         "options": [
-            "RTE 2009",
             "NCF 2005",
+            "RTE 2009",
             "NEP 2020",
             "NCTE Guidelines"
         ],
@@ -8325,10 +8325,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Who is the founder of Psychoanalysis? [Set 15]",
         "options": [
+            "Carl Jung",
             "Jean Piaget",
-            "B.F. Skinner",
             "Sigmund Freud",
-            "Carl Jung"
+            "B.F. Skinner"
         ],
         "answer": "Sigmund Freud"
     },
@@ -8340,8 +8340,8 @@ export const hpJbtQuestions = [
         "options": [
             "Jean Piaget",
             "Lev Vygotsky",
-            "Ivan Pavlov",
-            "Erik Erikson"
+            "Erik Erikson",
+            "Ivan Pavlov"
         ],
         "answer": "Jean Piaget"
     },
@@ -8364,10 +8364,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Operant conditioning was proposed by: [Set 15]",
         "options": [
-            "B.F. Skinner",
             "Pavlov",
-            "Thorndike",
-            "Bandura"
+            "B.F. Skinner",
+            "Bandura",
+            "Thorndike"
         ],
         "answer": "B.F. Skinner"
     },
@@ -8377,9 +8377,9 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "Inclusive education implies: [Set 15]",
         "options": [
-            "Separate schools for boys and girls",
             "Education for disabled only",
             "Education for all in general classrooms",
+            "Separate schools for boys and girls",
             "Special schools for gifted"
         ],
         "answer": "Education for all in general classrooms"
@@ -8391,9 +8391,9 @@ export const hpJbtQuestions = [
         "question": "RTE Act was implemented in India from: [Set 15]",
         "options": [
             "March 2009",
-            "Jan 2010",
+            "April 2009",
             "April 2010",
-            "April 2009"
+            "Jan 2010"
         ],
         "answer": "April 2010"
     },
@@ -8405,8 +8405,8 @@ export const hpJbtQuestions = [
         "options": [
             "Reading disorder",
             "Math disorder",
-            "Speech disorder",
-            "Writing disorder"
+            "Writing disorder",
+            "Speech disorder"
         ],
         "answer": "Reading disorder"
     },
@@ -8429,10 +8429,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "National Education Policy (NEP) 2020 replaces which policy? [Set 15]",
         "options": [
-            "RTE 2009",
             "NPE 1992",
-            "NPE 1986",
-            "NPE 1968"
+            "RTE 2009",
+            "NPE 1968",
+            "NPE 1986"
         ],
         "answer": "NPE 1986"
     },
@@ -8442,10 +8442,10 @@ export const hpJbtQuestions = [
         "topic": "Pedagogy",
         "question": "The 5+3+3+4 structure of education is introduced by: [Set 15]",
         "options": [
+            "NCTE Guidelines",
             "NCF 2005",
             "RTE 2009",
-            "NEP 2020",
-            "NCTE Guidelines"
+            "NEP 2020"
         ],
         "answer": "NEP 2020"
     },
@@ -8455,10 +8455,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 1)",
         "options": [
+            "Carbon Dioxide",
             "Oxygen",
             "Nitrogen",
-            "Hydrogen",
-            "Carbon Dioxide"
+            "Hydrogen"
         ],
         "answer": "Nitrogen"
     },
@@ -8468,10 +8468,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 1)",
         "options": [
-            "Beriberi",
-            "Scurvy",
             "Night Blindness",
-            "Rickets"
+            "Rickets",
+            "Scurvy",
+            "Beriberi"
         ],
         "answer": "Scurvy"
     },
@@ -8481,10 +8481,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 1)",
         "options": [
-            "Newton",
             "Watt",
-            "Pascal",
-            "Joule"
+            "Joule",
+            "Newton",
+            "Pascal"
         ],
         "answer": "Newton"
     },
@@ -8494,10 +8494,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which planet is known as the Red Planet? (Set 1)",
         "options": [
-            "Saturn",
-            "Jupiter",
             "Venus",
-            "Mars"
+            "Mars",
+            "Jupiter",
+            "Saturn"
         ],
         "answer": "Mars"
     },
@@ -8507,9 +8507,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 1)",
         "options": [
+            "Stem",
             "Flowers",
             "Leaves",
-            "Stem",
             "Roots"
         ],
         "answer": "Leaves"
@@ -8520,10 +8520,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 1)",
         "options": [
-            "Mitochondria",
             "Golgi body",
-            "Nucleus",
-            "Ribosome"
+            "Mitochondria",
+            "Ribosome",
+            "Nucleus"
         ],
         "answer": "Mitochondria"
     },
@@ -8533,10 +8533,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Sound cannot travel through: (Set 1)",
         "options": [
-            "Steel",
-            "Water",
             "Vacuum",
-            "Air"
+            "Air",
+            "Steel",
+            "Water"
         ],
         "answer": "Vacuum"
     },
@@ -8546,10 +8546,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which is the largest organ in the human body? (Set 1)",
         "options": [
+            "Liver",
             "Brain",
             "Heart",
-            "Skin",
-            "Liver"
+            "Skin"
         ],
         "answer": "Skin"
     },
@@ -8559,8 +8559,8 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 1)",
         "options": [
-            "0",
             "150",
+            "0",
             "50",
             "100"
         ],
@@ -8572,10 +8572,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 1)",
         "options": [
-            "Solar Energy",
             "Water",
-            "Coal",
-            "Wind"
+            "Wind",
+            "Solar Energy",
+            "Coal"
         ],
         "answer": "Coal"
     },
@@ -8598,10 +8598,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 2)",
         "options": [
-            "Scurvy",
-            "Beriberi",
+            "Night Blindness",
             "Rickets",
-            "Night Blindness"
+            "Scurvy",
+            "Beriberi"
         ],
         "answer": "Scurvy"
     },
@@ -8611,10 +8611,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 2)",
         "options": [
-            "Newton",
-            "Watt",
             "Joule",
-            "Pascal"
+            "Pascal",
+            "Newton",
+            "Watt"
         ],
         "answer": "Newton"
     },
@@ -8624,10 +8624,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which planet is known as the Red Planet? (Set 2)",
         "options": [
-            "Venus",
-            "Jupiter",
+            "Mars",
             "Saturn",
-            "Mars"
+            "Jupiter",
+            "Venus"
         ],
         "answer": "Mars"
     },
@@ -8637,9 +8637,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 2)",
         "options": [
-            "Roots",
-            "Stem",
             "Flowers",
+            "Stem",
+            "Roots",
             "Leaves"
         ],
         "answer": "Leaves"
@@ -8665,8 +8665,8 @@ export const hpJbtQuestions = [
         "options": [
             "Steel",
             "Water",
-            "Vacuum",
-            "Air"
+            "Air",
+            "Vacuum"
         ],
         "answer": "Vacuum"
     },
@@ -8676,9 +8676,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which is the largest organ in the human body? (Set 2)",
         "options": [
-            "Brain",
             "Liver",
             "Heart",
+            "Brain",
             "Skin"
         ],
         "answer": "Skin"
@@ -8689,10 +8689,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 2)",
         "options": [
-            "150",
-            "100",
+            "50",
             "0",
-            "50"
+            "150",
+            "100"
         ],
         "answer": "100"
     },
@@ -8703,9 +8703,9 @@ export const hpJbtQuestions = [
         "question": "Which of the following is a non-renewable resource? (Set 2)",
         "options": [
             "Coal",
-            "Solar Energy",
+            "Water",
             "Wind",
-            "Water"
+            "Solar Energy"
         ],
         "answer": "Coal"
     },
@@ -8715,10 +8715,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 3)",
         "options": [
-            "Carbon Dioxide",
-            "Nitrogen",
             "Hydrogen",
-            "Oxygen"
+            "Nitrogen",
+            "Oxygen",
+            "Carbon Dioxide"
         ],
         "answer": "Nitrogen"
     },
@@ -8729,8 +8729,8 @@ export const hpJbtQuestions = [
         "question": "Deficiency of Vitamin C causes: (Set 3)",
         "options": [
             "Night Blindness",
-            "Rickets",
             "Beriberi",
+            "Rickets",
             "Scurvy"
         ],
         "answer": "Scurvy"
@@ -8741,10 +8741,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 3)",
         "options": [
+            "Watt",
             "Joule",
             "Pascal",
-            "Newton",
-            "Watt"
+            "Newton"
         ],
         "answer": "Newton"
     },
@@ -8755,9 +8755,9 @@ export const hpJbtQuestions = [
         "question": "Which planet is known as the Red Planet? (Set 3)",
         "options": [
             "Mars",
-            "Saturn",
             "Jupiter",
-            "Venus"
+            "Venus",
+            "Saturn"
         ],
         "answer": "Mars"
     },
@@ -8767,10 +8767,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 3)",
         "options": [
-            "Flowers",
             "Roots",
             "Stem",
-            "Leaves"
+            "Leaves",
+            "Flowers"
         ],
         "answer": "Leaves"
     },
@@ -8780,9 +8780,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 3)",
         "options": [
-            "Mitochondria",
-            "Ribosome",
             "Nucleus",
+            "Ribosome",
+            "Mitochondria",
             "Golgi body"
         ],
         "answer": "Mitochondria"
@@ -8794,9 +8794,9 @@ export const hpJbtQuestions = [
         "question": "Sound cannot travel through: (Set 3)",
         "options": [
             "Water",
-            "Vacuum",
             "Steel",
-            "Air"
+            "Air",
+            "Vacuum"
         ],
         "answer": "Vacuum"
     },
@@ -8806,10 +8806,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which is the largest organ in the human body? (Set 3)",
         "options": [
-            "Liver",
-            "Heart",
+            "Skin",
             "Brain",
-            "Skin"
+            "Heart",
+            "Liver"
         ],
         "answer": "Skin"
     },
@@ -8819,10 +8819,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 3)",
         "options": [
+            "100",
             "0",
             "50",
-            "150",
-            "100"
+            "150"
         ],
         "answer": "100"
     },
@@ -8832,10 +8832,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 3)",
         "options": [
-            "Solar Energy",
-            "Wind",
             "Water",
-            "Coal"
+            "Wind",
+            "Coal",
+            "Solar Energy"
         ],
         "answer": "Coal"
     },
@@ -8845,10 +8845,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 4)",
         "options": [
+            "Oxygen",
             "Hydrogen",
-            "Nitrogen",
             "Carbon Dioxide",
-            "Oxygen"
+            "Nitrogen"
         ],
         "answer": "Nitrogen"
     },
@@ -8858,10 +8858,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 4)",
         "options": [
-            "Beriberi",
-            "Scurvy",
             "Night Blindness",
-            "Rickets"
+            "Beriberi",
+            "Rickets",
+            "Scurvy"
         ],
         "answer": "Scurvy"
     },
@@ -8871,10 +8871,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 4)",
         "options": [
-            "Watt",
             "Joule",
+            "Newton",
             "Pascal",
-            "Newton"
+            "Watt"
         ],
         "answer": "Newton"
     },
@@ -8884,10 +8884,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which planet is known as the Red Planet? (Set 4)",
         "options": [
-            "Jupiter",
-            "Venus",
             "Mars",
-            "Saturn"
+            "Saturn",
+            "Jupiter",
+            "Venus"
         ],
         "answer": "Mars"
     },
@@ -8897,10 +8897,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 4)",
         "options": [
-            "Flowers",
+            "Roots",
             "Leaves",
-            "Stem",
-            "Roots"
+            "Flowers",
+            "Stem"
         ],
         "answer": "Leaves"
     },
@@ -8910,10 +8910,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 4)",
         "options": [
-            "Ribosome",
             "Golgi body",
-            "Nucleus",
-            "Mitochondria"
+            "Mitochondria",
+            "Ribosome",
+            "Nucleus"
         ],
         "answer": "Mitochondria"
     },
@@ -8924,9 +8924,9 @@ export const hpJbtQuestions = [
         "question": "Sound cannot travel through: (Set 4)",
         "options": [
             "Vacuum",
-            "Air",
+            "Water",
             "Steel",
-            "Water"
+            "Air"
         ],
         "answer": "Vacuum"
     },
@@ -8949,10 +8949,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 4)",
         "options": [
+            "150",
             "50",
             "100",
-            "0",
-            "150"
+            "0"
         ],
         "answer": "100"
     },
@@ -8962,10 +8962,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 4)",
         "options": [
-            "Coal",
-            "Water",
             "Solar Energy",
-            "Wind"
+            "Wind",
+            "Water",
+            "Coal"
         ],
         "answer": "Coal"
     },
@@ -8975,10 +8975,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 5)",
         "options": [
-            "Hydrogen",
             "Carbon Dioxide",
             "Oxygen",
-            "Nitrogen"
+            "Nitrogen",
+            "Hydrogen"
         ],
         "answer": "Nitrogen"
     },
@@ -8988,10 +8988,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 5)",
         "options": [
-            "Scurvy",
             "Night Blindness",
-            "Rickets",
-            "Beriberi"
+            "Scurvy",
+            "Beriberi",
+            "Rickets"
         ],
         "answer": "Scurvy"
     },
@@ -9027,9 +9027,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 5)",
         "options": [
-            "Flowers",
             "Stem",
             "Roots",
+            "Flowers",
             "Leaves"
         ],
         "answer": "Leaves"
@@ -9040,10 +9040,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 5)",
         "options": [
-            "Mitochondria",
+            "Nucleus",
             "Ribosome",
-            "Golgi body",
-            "Nucleus"
+            "Mitochondria",
+            "Golgi body"
         ],
         "answer": "Mitochondria"
     },
@@ -9054,8 +9054,8 @@ export const hpJbtQuestions = [
         "question": "Sound cannot travel through: (Set 5)",
         "options": [
             "Steel",
-            "Water",
             "Vacuum",
+            "Water",
             "Air"
         ],
         "answer": "Vacuum"
@@ -9067,9 +9067,9 @@ export const hpJbtQuestions = [
         "question": "Which is the largest organ in the human body? (Set 5)",
         "options": [
             "Skin",
-            "Brain",
+            "Liver",
             "Heart",
-            "Liver"
+            "Brain"
         ],
         "answer": "Skin"
     },
@@ -9079,9 +9079,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 5)",
         "options": [
-            "50",
-            "100",
             "150",
+            "100",
+            "50",
             "0"
         ],
         "answer": "100"
@@ -9092,9 +9092,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 5)",
         "options": [
+            "Coal",
             "Water",
             "Wind",
-            "Coal",
             "Solar Energy"
         ],
         "answer": "Coal"
@@ -9105,8 +9105,8 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 6)",
         "options": [
-            "Oxygen",
             "Hydrogen",
+            "Oxygen",
             "Carbon Dioxide",
             "Nitrogen"
         ],
@@ -9118,10 +9118,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 6)",
         "options": [
-            "Night Blindness",
-            "Rickets",
             "Beriberi",
-            "Scurvy"
+            "Scurvy",
+            "Night Blindness",
+            "Rickets"
         ],
         "answer": "Scurvy"
     },
@@ -9131,10 +9131,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 6)",
         "options": [
-            "Joule",
             "Newton",
             "Pascal",
-            "Watt"
+            "Watt",
+            "Joule"
         ],
         "answer": "Newton"
     },
@@ -9145,9 +9145,9 @@ export const hpJbtQuestions = [
         "question": "Which planet is known as the Red Planet? (Set 6)",
         "options": [
             "Mars",
+            "Jupiter",
             "Saturn",
-            "Venus",
-            "Jupiter"
+            "Venus"
         ],
         "answer": "Mars"
     },
@@ -9157,9 +9157,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 6)",
         "options": [
-            "Leaves",
-            "Stem",
             "Roots",
+            "Stem",
+            "Leaves",
             "Flowers"
         ],
         "answer": "Leaves"
@@ -9183,8 +9183,8 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Sound cannot travel through: (Set 6)",
         "options": [
-            "Air",
             "Vacuum",
+            "Air",
             "Steel",
             "Water"
         ],
@@ -9197,9 +9197,9 @@ export const hpJbtQuestions = [
         "question": "Which is the largest organ in the human body? (Set 6)",
         "options": [
             "Heart",
+            "Brain",
             "Liver",
-            "Skin",
-            "Brain"
+            "Skin"
         ],
         "answer": "Skin"
     },
@@ -9210,8 +9210,8 @@ export const hpJbtQuestions = [
         "question": "Water boils at how many degrees Celsius? (Set 6)",
         "options": [
             "0",
-            "50",
             "150",
+            "50",
             "100"
         ],
         "answer": "100"
@@ -9223,8 +9223,8 @@ export const hpJbtQuestions = [
         "question": "Which of the following is a non-renewable resource? (Set 6)",
         "options": [
             "Water",
-            "Coal",
             "Wind",
+            "Coal",
             "Solar Energy"
         ],
         "answer": "Coal"
@@ -9235,9 +9235,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 7)",
         "options": [
-            "Nitrogen",
             "Carbon Dioxide",
             "Oxygen",
+            "Nitrogen",
             "Hydrogen"
         ],
         "answer": "Nitrogen"
@@ -9250,8 +9250,8 @@ export const hpJbtQuestions = [
         "options": [
             "Beriberi",
             "Rickets",
-            "Scurvy",
-            "Night Blindness"
+            "Night Blindness",
+            "Scurvy"
         ],
         "answer": "Scurvy"
     },
@@ -9261,10 +9261,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 7)",
         "options": [
-            "Pascal",
-            "Watt",
             "Newton",
-            "Joule"
+            "Joule",
+            "Watt",
+            "Pascal"
         ],
         "answer": "Newton"
     },
@@ -9287,10 +9287,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 7)",
         "options": [
-            "Leaves",
             "Flowers",
+            "Roots",
             "Stem",
-            "Roots"
+            "Leaves"
         ],
         "answer": "Leaves"
     },
@@ -9300,10 +9300,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 7)",
         "options": [
-            "Golgi body",
-            "Mitochondria",
             "Nucleus",
-            "Ribosome"
+            "Ribosome",
+            "Mitochondria",
+            "Golgi body"
         ],
         "answer": "Mitochondria"
     },
@@ -9313,10 +9313,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Sound cannot travel through: (Set 7)",
         "options": [
-            "Water",
-            "Steel",
             "Air",
-            "Vacuum"
+            "Steel",
+            "Vacuum",
+            "Water"
         ],
         "answer": "Vacuum"
     },
@@ -9327,9 +9327,9 @@ export const hpJbtQuestions = [
         "question": "Which is the largest organ in the human body? (Set 7)",
         "options": [
             "Liver",
-            "Skin",
             "Heart",
-            "Brain"
+            "Brain",
+            "Skin"
         ],
         "answer": "Skin"
     },
@@ -9339,10 +9339,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 7)",
         "options": [
-            "100",
             "150",
             "50",
-            "0"
+            "0",
+            "100"
         ],
         "answer": "100"
     },
@@ -9352,9 +9352,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 7)",
         "options": [
-            "Solar Energy",
-            "Wind",
             "Water",
+            "Wind",
+            "Solar Energy",
             "Coal"
         ],
         "answer": "Coal"
@@ -9378,9 +9378,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 8)",
         "options": [
-            "Rickets",
-            "Scurvy",
             "Night Blindness",
+            "Scurvy",
+            "Rickets",
             "Beriberi"
         ],
         "answer": "Scurvy"
@@ -9391,10 +9391,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 8)",
         "options": [
+            "Joule",
             "Watt",
-            "Newton",
             "Pascal",
-            "Joule"
+            "Newton"
         ],
         "answer": "Newton"
     },
@@ -9404,10 +9404,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which planet is known as the Red Planet? (Set 8)",
         "options": [
-            "Mars",
             "Venus",
             "Jupiter",
-            "Saturn"
+            "Saturn",
+            "Mars"
         ],
         "answer": "Mars"
     },
@@ -9417,10 +9417,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 8)",
         "options": [
+            "Flowers",
             "Roots",
             "Stem",
-            "Leaves",
-            "Flowers"
+            "Leaves"
         ],
         "answer": "Leaves"
     },
@@ -9430,10 +9430,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 8)",
         "options": [
+            "Nucleus",
             "Golgi body",
             "Mitochondria",
-            "Ribosome",
-            "Nucleus"
+            "Ribosome"
         ],
         "answer": "Mitochondria"
     },
@@ -9443,9 +9443,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Sound cannot travel through: (Set 8)",
         "options": [
+            "Water",
             "Vacuum",
             "Steel",
-            "Water",
             "Air"
         ],
         "answer": "Vacuum"
@@ -9456,10 +9456,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which is the largest organ in the human body? (Set 8)",
         "options": [
-            "Liver",
-            "Heart",
             "Skin",
-            "Brain"
+            "Brain",
+            "Heart",
+            "Liver"
         ],
         "answer": "Skin"
     },
@@ -9469,9 +9469,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 8)",
         "options": [
-            "100",
             "150",
             "50",
+            "100",
             "0"
         ],
         "answer": "100"
@@ -9482,10 +9482,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 8)",
         "options": [
-            "Solar Energy",
-            "Wind",
             "Coal",
-            "Water"
+            "Water",
+            "Wind",
+            "Solar Energy"
         ],
         "answer": "Coal"
     },
@@ -9495,10 +9495,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 9)",
         "options": [
-            "Oxygen",
+            "Carbon Dioxide",
             "Hydrogen",
-            "Nitrogen",
-            "Carbon Dioxide"
+            "Oxygen",
+            "Nitrogen"
         ],
         "answer": "Nitrogen"
     },
@@ -9508,10 +9508,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 9)",
         "options": [
-            "Beriberi",
             "Rickets",
+            "Night Blindness",
             "Scurvy",
-            "Night Blindness"
+            "Beriberi"
         ],
         "answer": "Scurvy"
     },
@@ -9521,10 +9521,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 9)",
         "options": [
-            "Joule",
-            "Pascal",
+            "Watt",
             "Newton",
-            "Watt"
+            "Pascal",
+            "Joule"
         ],
         "answer": "Newton"
     },
@@ -9534,10 +9534,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which planet is known as the Red Planet? (Set 9)",
         "options": [
+            "Mars",
             "Venus",
             "Jupiter",
-            "Saturn",
-            "Mars"
+            "Saturn"
         ],
         "answer": "Mars"
     },
@@ -9547,8 +9547,8 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 9)",
         "options": [
-            "Roots",
             "Stem",
+            "Roots",
             "Leaves",
             "Flowers"
         ],
@@ -9560,10 +9560,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 9)",
         "options": [
-            "Golgi body",
+            "Nucleus",
             "Ribosome",
             "Mitochondria",
-            "Nucleus"
+            "Golgi body"
         ],
         "answer": "Mitochondria"
     },
@@ -9575,8 +9575,8 @@ export const hpJbtQuestions = [
         "options": [
             "Water",
             "Steel",
-            "Air",
-            "Vacuum"
+            "Vacuum",
+            "Air"
         ],
         "answer": "Vacuum"
     },
@@ -9588,8 +9588,8 @@ export const hpJbtQuestions = [
         "options": [
             "Liver",
             "Heart",
-            "Brain",
-            "Skin"
+            "Skin",
+            "Brain"
         ],
         "answer": "Skin"
     },
@@ -9601,8 +9601,8 @@ export const hpJbtQuestions = [
         "options": [
             "0",
             "50",
-            "150",
-            "100"
+            "100",
+            "150"
         ],
         "answer": "100"
     },
@@ -9625,10 +9625,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 10)",
         "options": [
-            "Carbon Dioxide",
-            "Hydrogen",
             "Oxygen",
-            "Nitrogen"
+            "Carbon Dioxide",
+            "Nitrogen",
+            "Hydrogen"
         ],
         "answer": "Nitrogen"
     },
@@ -9638,10 +9638,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 10)",
         "options": [
-            "Night Blindness",
             "Rickets",
+            "Scurvy",
             "Beriberi",
-            "Scurvy"
+            "Night Blindness"
         ],
         "answer": "Scurvy"
     },
@@ -9652,9 +9652,9 @@ export const hpJbtQuestions = [
         "question": "What is the SI unit of Force? (Set 10)",
         "options": [
             "Joule",
+            "Watt",
             "Pascal",
-            "Newton",
-            "Watt"
+            "Newton"
         ],
         "answer": "Newton"
     },
@@ -9664,10 +9664,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which planet is known as the Red Planet? (Set 10)",
         "options": [
-            "Venus",
-            "Mars",
             "Saturn",
-            "Jupiter"
+            "Jupiter",
+            "Mars",
+            "Venus"
         ],
         "answer": "Mars"
     },
@@ -9677,9 +9677,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 10)",
         "options": [
-            "Leaves",
             "Roots",
             "Stem",
+            "Leaves",
             "Flowers"
         ],
         "answer": "Leaves"
@@ -9691,9 +9691,9 @@ export const hpJbtQuestions = [
         "question": "The powerhouse of the cell is: (Set 10)",
         "options": [
             "Mitochondria",
+            "Ribosome",
             "Nucleus",
-            "Golgi body",
-            "Ribosome"
+            "Golgi body"
         ],
         "answer": "Mitochondria"
     },
@@ -9703,10 +9703,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Sound cannot travel through: (Set 10)",
         "options": [
-            "Air",
             "Vacuum",
+            "Water",
             "Steel",
-            "Water"
+            "Air"
         ],
         "answer": "Vacuum"
     },
@@ -9716,9 +9716,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which is the largest organ in the human body? (Set 10)",
         "options": [
-            "Brain",
-            "Heart",
             "Liver",
+            "Heart",
+            "Brain",
             "Skin"
         ],
         "answer": "Skin"
@@ -9729,10 +9729,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 10)",
         "options": [
-            "0",
-            "50",
+            "150",
             "100",
-            "150"
+            "50",
+            "0"
         ],
         "answer": "100"
     },
@@ -9743,9 +9743,9 @@ export const hpJbtQuestions = [
         "question": "Which of the following is a non-renewable resource? (Set 10)",
         "options": [
             "Wind",
-            "Coal",
+            "Solar Energy",
             "Water",
-            "Solar Energy"
+            "Coal"
         ],
         "answer": "Coal"
     },
@@ -9755,10 +9755,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 11)",
         "options": [
-            "Hydrogen",
-            "Nitrogen",
             "Carbon Dioxide",
-            "Oxygen"
+            "Oxygen",
+            "Nitrogen",
+            "Hydrogen"
         ],
         "answer": "Nitrogen"
     },
@@ -9768,10 +9768,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 11)",
         "options": [
-            "Rickets",
-            "Beriberi",
             "Scurvy",
-            "Night Blindness"
+            "Night Blindness",
+            "Beriberi",
+            "Rickets"
         ],
         "answer": "Scurvy"
     },
@@ -9781,10 +9781,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 11)",
         "options": [
-            "Joule",
-            "Pascal",
+            "Watt",
             "Newton",
-            "Watt"
+            "Pascal",
+            "Joule"
         ],
         "answer": "Newton"
     },
@@ -9794,10 +9794,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which planet is known as the Red Planet? (Set 11)",
         "options": [
-            "Saturn",
-            "Jupiter",
             "Venus",
-            "Mars"
+            "Jupiter",
+            "Mars",
+            "Saturn"
         ],
         "answer": "Mars"
     },
@@ -9807,10 +9807,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 11)",
         "options": [
-            "Stem",
-            "Roots",
+            "Flowers",
             "Leaves",
-            "Flowers"
+            "Roots",
+            "Stem"
         ],
         "answer": "Leaves"
     },
@@ -9820,10 +9820,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 11)",
         "options": [
-            "Golgi body",
-            "Ribosome",
             "Nucleus",
-            "Mitochondria"
+            "Ribosome",
+            "Mitochondria",
+            "Golgi body"
         ],
         "answer": "Mitochondria"
     },
@@ -9833,10 +9833,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Sound cannot travel through: (Set 11)",
         "options": [
-            "Air",
-            "Water",
             "Steel",
-            "Vacuum"
+            "Vacuum",
+            "Water",
+            "Air"
         ],
         "answer": "Vacuum"
     },
@@ -9846,10 +9846,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which is the largest organ in the human body? (Set 11)",
         "options": [
-            "Heart",
-            "Brain",
+            "Liver",
             "Skin",
-            "Liver"
+            "Heart",
+            "Brain"
         ],
         "answer": "Skin"
     },
@@ -9859,10 +9859,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 11)",
         "options": [
-            "100",
+            "0",
             "50",
-            "150",
-            "0"
+            "100",
+            "150"
         ],
         "answer": "100"
     },
@@ -9872,8 +9872,8 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 11)",
         "options": [
-            "Coal",
             "Solar Energy",
+            "Coal",
             "Wind",
             "Water"
         ],
@@ -9885,10 +9885,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 12)",
         "options": [
-            "Oxygen",
+            "Hydrogen",
             "Carbon Dioxide",
-            "Nitrogen",
-            "Hydrogen"
+            "Oxygen",
+            "Nitrogen"
         ],
         "answer": "Nitrogen"
     },
@@ -9899,8 +9899,8 @@ export const hpJbtQuestions = [
         "question": "Deficiency of Vitamin C causes: (Set 12)",
         "options": [
             "Night Blindness",
-            "Scurvy",
             "Beriberi",
+            "Scurvy",
             "Rickets"
         ],
         "answer": "Scurvy"
@@ -9911,10 +9911,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 12)",
         "options": [
-            "Watt",
-            "Newton",
             "Pascal",
-            "Joule"
+            "Joule",
+            "Newton",
+            "Watt"
         ],
         "answer": "Newton"
     },
@@ -9925,9 +9925,9 @@ export const hpJbtQuestions = [
         "question": "Which planet is known as the Red Planet? (Set 12)",
         "options": [
             "Venus",
-            "Jupiter",
+            "Saturn",
             "Mars",
-            "Saturn"
+            "Jupiter"
         ],
         "answer": "Mars"
     },
@@ -9937,9 +9937,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 12)",
         "options": [
-            "Stem",
-            "Leaves",
             "Flowers",
+            "Leaves",
+            "Stem",
             "Roots"
         ],
         "answer": "Leaves"
@@ -9950,10 +9950,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 12)",
         "options": [
-            "Nucleus",
-            "Golgi body",
             "Ribosome",
-            "Mitochondria"
+            "Golgi body",
+            "Mitochondria",
+            "Nucleus"
         ],
         "answer": "Mitochondria"
     },
@@ -9963,10 +9963,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Sound cannot travel through: (Set 12)",
         "options": [
-            "Air",
             "Vacuum",
-            "Steel",
-            "Water"
+            "Water",
+            "Air",
+            "Steel"
         ],
         "answer": "Vacuum"
     },
@@ -9976,10 +9976,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which is the largest organ in the human body? (Set 12)",
         "options": [
+            "Skin",
             "Brain",
             "Heart",
-            "Liver",
-            "Skin"
+            "Liver"
         ],
         "answer": "Skin"
     },
@@ -9989,10 +9989,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 12)",
         "options": [
-            "0",
-            "50",
             "150",
-            "100"
+            "100",
+            "50",
+            "0"
         ],
         "answer": "100"
     },
@@ -10002,10 +10002,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 12)",
         "options": [
-            "Water",
-            "Wind",
+            "Coal",
             "Solar Energy",
-            "Coal"
+            "Wind",
+            "Water"
         ],
         "answer": "Coal"
     },
@@ -10015,9 +10015,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 13)",
         "options": [
-            "Hydrogen",
             "Nitrogen",
             "Oxygen",
+            "Hydrogen",
             "Carbon Dioxide"
         ],
         "answer": "Nitrogen"
@@ -10028,10 +10028,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 13)",
         "options": [
-            "Rickets",
-            "Beriberi",
             "Scurvy",
-            "Night Blindness"
+            "Beriberi",
+            "Night Blindness",
+            "Rickets"
         ],
         "answer": "Scurvy"
     },
@@ -10041,10 +10041,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 13)",
         "options": [
-            "Newton",
-            "Pascal",
+            "Watt",
             "Joule",
-            "Watt"
+            "Pascal",
+            "Newton"
         ],
         "answer": "Newton"
     },
@@ -10054,10 +10054,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which planet is known as the Red Planet? (Set 13)",
         "options": [
-            "Saturn",
-            "Venus",
             "Mars",
-            "Jupiter"
+            "Saturn",
+            "Jupiter",
+            "Venus"
         ],
         "answer": "Mars"
     },
@@ -10067,10 +10067,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 13)",
         "options": [
-            "Roots",
+            "Flowers",
             "Stem",
-            "Leaves",
-            "Flowers"
+            "Roots",
+            "Leaves"
         ],
         "answer": "Leaves"
     },
@@ -10081,9 +10081,9 @@ export const hpJbtQuestions = [
         "question": "The powerhouse of the cell is: (Set 13)",
         "options": [
             "Mitochondria",
-            "Nucleus",
+            "Ribosome",
             "Golgi body",
-            "Ribosome"
+            "Nucleus"
         ],
         "answer": "Mitochondria"
     },
@@ -10093,10 +10093,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Sound cannot travel through: (Set 13)",
         "options": [
-            "Water",
-            "Steel",
             "Vacuum",
-            "Air"
+            "Air",
+            "Steel",
+            "Water"
         ],
         "answer": "Vacuum"
     },
@@ -10107,8 +10107,8 @@ export const hpJbtQuestions = [
         "question": "Which is the largest organ in the human body? (Set 13)",
         "options": [
             "Brain",
-            "Heart",
             "Skin",
+            "Heart",
             "Liver"
         ],
         "answer": "Skin"
@@ -10119,10 +10119,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 13)",
         "options": [
-            "100",
+            "150",
             "50",
             "0",
-            "150"
+            "100"
         ],
         "answer": "100"
     },
@@ -10132,8 +10132,8 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 13)",
         "options": [
-            "Coal",
             "Solar Energy",
+            "Coal",
             "Wind",
             "Water"
         ],
@@ -10145,9 +10145,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 14)",
         "options": [
-            "Nitrogen",
-            "Carbon Dioxide",
             "Oxygen",
+            "Carbon Dioxide",
+            "Nitrogen",
             "Hydrogen"
         ],
         "answer": "Nitrogen"
@@ -10158,10 +10158,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 14)",
         "options": [
-            "Rickets",
+            "Scurvy",
             "Night Blindness",
             "Beriberi",
-            "Scurvy"
+            "Rickets"
         ],
         "answer": "Scurvy"
     },
@@ -10171,10 +10171,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 14)",
         "options": [
-            "Pascal",
-            "Watt",
             "Joule",
-            "Newton"
+            "Pascal",
+            "Newton",
+            "Watt"
         ],
         "answer": "Newton"
     },
@@ -10184,10 +10184,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which planet is known as the Red Planet? (Set 14)",
         "options": [
-            "Jupiter",
-            "Venus",
             "Mars",
-            "Saturn"
+            "Saturn",
+            "Jupiter",
+            "Venus"
         ],
         "answer": "Mars"
     },
@@ -10197,10 +10197,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Photosynthesis mainly occurs in which part of the plant? (Set 14)",
         "options": [
-            "Leaves",
             "Roots",
+            "Flowers",
             "Stem",
-            "Flowers"
+            "Leaves"
         ],
         "answer": "Leaves"
     },
@@ -10210,9 +10210,9 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 14)",
         "options": [
+            "Nucleus",
             "Mitochondria",
             "Ribosome",
-            "Nucleus",
             "Golgi body"
         ],
         "answer": "Mitochondria"
@@ -10249,10 +10249,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Water boils at how many degrees Celsius? (Set 14)",
         "options": [
-            "50",
-            "0",
             "150",
-            "100"
+            "100",
+            "0",
+            "50"
         ],
         "answer": "100"
     },
@@ -10262,8 +10262,8 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 14)",
         "options": [
-            "Solar Energy",
             "Coal",
+            "Solar Energy",
             "Wind",
             "Water"
         ],
@@ -10275,8 +10275,8 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which gas is most abundant in Earth's atmosphere? (Set 15)",
         "options": [
-            "Oxygen",
             "Hydrogen",
+            "Oxygen",
             "Carbon Dioxide",
             "Nitrogen"
         ],
@@ -10288,8 +10288,8 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Deficiency of Vitamin C causes: (Set 15)",
         "options": [
-            "Rickets",
             "Beriberi",
+            "Rickets",
             "Scurvy",
             "Night Blindness"
         ],
@@ -10301,10 +10301,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "What is the SI unit of Force? (Set 15)",
         "options": [
-            "Joule",
-            "Pascal",
             "Newton",
-            "Watt"
+            "Pascal",
+            "Watt",
+            "Joule"
         ],
         "answer": "Newton"
     },
@@ -10314,10 +10314,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which planet is known as the Red Planet? (Set 15)",
         "options": [
+            "Mars",
             "Jupiter",
             "Venus",
-            "Saturn",
-            "Mars"
+            "Saturn"
         ],
         "answer": "Mars"
     },
@@ -10340,10 +10340,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "The powerhouse of the cell is: (Set 15)",
         "options": [
-            "Nucleus",
+            "Mitochondria",
             "Ribosome",
             "Golgi body",
-            "Mitochondria"
+            "Nucleus"
         ],
         "answer": "Mitochondria"
     },
@@ -10353,10 +10353,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Sound cannot travel through: (Set 15)",
         "options": [
-            "Air",
-            "Vacuum",
             "Steel",
-            "Water"
+            "Vacuum",
+            "Water",
+            "Air"
         ],
         "answer": "Vacuum"
     },
@@ -10367,9 +10367,9 @@ export const hpJbtQuestions = [
         "question": "Which is the largest organ in the human body? (Set 15)",
         "options": [
             "Liver",
-            "Heart",
             "Brain",
-            "Skin"
+            "Skin",
+            "Heart"
         ],
         "answer": "Skin"
     },
@@ -10381,8 +10381,8 @@ export const hpJbtQuestions = [
         "options": [
             "0",
             "50",
-            "150",
-            "100"
+            "100",
+            "150"
         ],
         "answer": "100"
     },
@@ -10392,10 +10392,10 @@ export const hpJbtQuestions = [
         "topic": "General Science",
         "question": "Which of the following is a non-renewable resource? (Set 15)",
         "options": [
-            "Water",
             "Coal",
             "Solar Energy",
-            "Wind"
+            "Wind",
+            "Water"
         ],
         "answer": "Coal"
     },
@@ -10405,10 +10405,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 1)",
         "options": [
-            "Dharamshala",
             "Solan",
+            "Shimla",
             "Mandi",
-            "Shimla"
+            "Dharamshala"
         ],
         "answer": "Shimla"
     },
@@ -10418,8 +10418,8 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 1)",
         "options": [
-            "Kangra",
             "Shimla",
+            "Kangra",
             "Lahaul and Spiti",
             "Kinnaur"
         ],
@@ -10432,8 +10432,8 @@ export const hpJbtQuestions = [
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 1)",
         "options": [
             "Virbhadra Singh",
-            "Ram Lal",
             "Shanta Kumar",
+            "Ram Lal",
             "Dr. Y.S. Parmar"
         ],
         "answer": "Dr. Y.S. Parmar"
@@ -10459,8 +10459,8 @@ export const hpJbtQuestions = [
         "options": [
             "Lotus",
             "Pink Rhododendron",
-            "Rose",
-            "Jasmine"
+            "Jasmine",
+            "Rose"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -10484,9 +10484,9 @@ export const hpJbtQuestions = [
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 1)",
         "options": [
             "1956",
-            "1971",
+            "1948",
             "1966",
-            "1948"
+            "1971"
         ],
         "answer": "1971"
     },
@@ -10496,9 +10496,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 1)",
         "options": [
-            "Chamba",
             "Sirmaur",
             "Mandi",
+            "Chamba",
             "Kullu"
         ],
         "answer": "Chamba"
@@ -10509,10 +10509,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 1)",
         "options": [
-            "Shiv Pratap Shukla",
-            "Bandaru Dattatreya",
             "Rajendra Arlekar",
-            "Anandiben Patel"
+            "Anandiben Patel",
+            "Bandaru Dattatreya",
+            "Shiv Pratap Shukla"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -10522,10 +10522,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 1)",
         "options": [
-            "Beas",
-            "Ravi",
+            "Chenab",
             "Sutlej",
-            "Chenab"
+            "Ravi",
+            "Beas"
         ],
         "answer": "Sutlej"
     },
@@ -10548,10 +10548,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 2)",
         "options": [
-            "Lahaul and Spiti",
-            "Kinnaur",
+            "Kangra",
             "Shimla",
-            "Kangra"
+            "Lahaul and Spiti",
+            "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -10561,9 +10561,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 2)",
         "options": [
-            "Virbhadra Singh",
             "Shanta Kumar",
             "Dr. Y.S. Parmar",
+            "Virbhadra Singh",
             "Ram Lal"
         ],
         "answer": "Dr. Y.S. Parmar"
@@ -10575,9 +10575,9 @@ export const hpJbtQuestions = [
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 2)",
         "options": [
             "Kinnaur",
-            "Mandi",
             "Lahaul and Spiti",
-            "Chamba"
+            "Chamba",
+            "Mandi"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -10587,10 +10587,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 2)",
         "options": [
-            "Pink Rhododendron",
+            "Lotus",
             "Jasmine",
-            "Rose",
-            "Lotus"
+            "Pink Rhododendron",
+            "Rose"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -10602,8 +10602,8 @@ export const hpJbtQuestions = [
         "options": [
             "Beas",
             "Ravi",
-            "Chenab",
-            "Sutlej"
+            "Sutlej",
+            "Chenab"
         ],
         "answer": "Sutlej"
     },
@@ -10613,10 +10613,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 2)",
         "options": [
-            "1966",
-            "1971",
             "1956",
-            "1948"
+            "1948",
+            "1966",
+            "1971"
         ],
         "answer": "1971"
     },
@@ -10626,10 +10626,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 2)",
         "options": [
-            "Mandi",
-            "Sirmaur",
+            "Kullu",
             "Chamba",
-            "Kullu"
+            "Mandi",
+            "Sirmaur"
         ],
         "answer": "Chamba"
     },
@@ -10639,10 +10639,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 2)",
         "options": [
+            "Anandiben Patel",
             "Rajendra Arlekar",
             "Bandaru Dattatreya",
-            "Shiv Pratap Shukla",
-            "Anandiben Patel"
+            "Shiv Pratap Shukla"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -10652,10 +10652,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 2)",
         "options": [
-            "Beas",
-            "Ravi",
+            "Chenab",
             "Sutlej",
-            "Chenab"
+            "Beas",
+            "Ravi"
         ],
         "answer": "Sutlej"
     },
@@ -10665,9 +10665,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 3)",
         "options": [
-            "Solan",
             "Shimla",
             "Mandi",
+            "Solan",
             "Dharamshala"
         ],
         "answer": "Shimla"
@@ -10678,10 +10678,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 3)",
         "options": [
+            "Kinnaur",
             "Shimla",
-            "Lahaul and Spiti",
             "Kangra",
-            "Kinnaur"
+            "Lahaul and Spiti"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -10691,10 +10691,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 3)",
         "options": [
-            "Dr. Y.S. Parmar",
-            "Ram Lal",
+            "Virbhadra Singh",
             "Shanta Kumar",
-            "Virbhadra Singh"
+            "Dr. Y.S. Parmar",
+            "Ram Lal"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -10704,9 +10704,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 3)",
         "options": [
-            "Lahaul and Spiti",
-            "Chamba",
             "Mandi",
+            "Chamba",
+            "Lahaul and Spiti",
             "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
@@ -10717,10 +10717,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 3)",
         "options": [
+            "Lotus",
             "Pink Rhododendron",
             "Jasmine",
-            "Rose",
-            "Lotus"
+            "Rose"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -10732,8 +10732,8 @@ export const hpJbtQuestions = [
         "options": [
             "Beas",
             "Ravi",
-            "Sutlej",
-            "Chenab"
+            "Chenab",
+            "Sutlej"
         ],
         "answer": "Sutlej"
     },
@@ -10743,10 +10743,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 3)",
         "options": [
-            "1966",
             "1956",
             "1971",
-            "1948"
+            "1948",
+            "1966"
         ],
         "answer": "1971"
     },
@@ -10756,8 +10756,8 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 3)",
         "options": [
-            "Mandi",
             "Sirmaur",
+            "Mandi",
             "Chamba",
             "Kullu"
         ],
@@ -10769,10 +10769,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 3)",
         "options": [
-            "Rajendra Arlekar",
             "Bandaru Dattatreya",
-            "Shiv Pratap Shukla",
-            "Anandiben Patel"
+            "Rajendra Arlekar",
+            "Anandiben Patel",
+            "Shiv Pratap Shukla"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -10783,9 +10783,9 @@ export const hpJbtQuestions = [
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 3)",
         "options": [
             "Chenab",
-            "Sutlej",
+            "Beas",
             "Ravi",
-            "Beas"
+            "Sutlej"
         ],
         "answer": "Sutlej"
     },
@@ -10795,10 +10795,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 4)",
         "options": [
-            "Shimla",
             "Mandi",
+            "Dharamshala",
             "Solan",
-            "Dharamshala"
+            "Shimla"
         ],
         "answer": "Shimla"
     },
@@ -10834,10 +10834,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 4)",
         "options": [
-            "Chamba",
-            "Lahaul and Spiti",
+            "Kinnaur",
             "Mandi",
-            "Kinnaur"
+            "Lahaul and Spiti",
+            "Chamba"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -10847,10 +10847,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 4)",
         "options": [
-            "Rose",
-            "Pink Rhododendron",
             "Lotus",
-            "Jasmine"
+            "Jasmine",
+            "Pink Rhododendron",
+            "Rose"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -10860,9 +10860,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 4)",
         "options": [
+            "Chenab",
             "Sutlej",
             "Ravi",
-            "Chenab",
             "Beas"
         ],
         "answer": "Sutlej"
@@ -10873,10 +10873,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 4)",
         "options": [
-            "1956",
-            "1971",
+            "1948",
             "1966",
-            "1948"
+            "1956",
+            "1971"
         ],
         "answer": "1971"
     },
@@ -10886,9 +10886,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 4)",
         "options": [
-            "Chamba",
             "Kullu",
             "Sirmaur",
+            "Chamba",
             "Mandi"
         ],
         "answer": "Chamba"
@@ -10899,10 +10899,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 4)",
         "options": [
-            "Rajendra Arlekar",
+            "Shiv Pratap Shukla",
             "Bandaru Dattatreya",
-            "Anandiben Patel",
-            "Shiv Pratap Shukla"
+            "Rajendra Arlekar",
+            "Anandiben Patel"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -10912,10 +10912,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 4)",
         "options": [
-            "Beas",
             "Ravi",
-            "Sutlej",
-            "Chenab"
+            "Beas",
+            "Chenab",
+            "Sutlej"
         ],
         "answer": "Sutlej"
     },
@@ -10938,10 +10938,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 5)",
         "options": [
-            "Kangra",
+            "Lahaul and Spiti",
             "Shimla",
-            "Kinnaur",
-            "Lahaul and Spiti"
+            "Kangra",
+            "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -10951,10 +10951,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 5)",
         "options": [
-            "Ram Lal",
-            "Dr. Y.S. Parmar",
             "Shanta Kumar",
-            "Virbhadra Singh"
+            "Virbhadra Singh",
+            "Dr. Y.S. Parmar",
+            "Ram Lal"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -10965,9 +10965,9 @@ export const hpJbtQuestions = [
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 5)",
         "options": [
             "Chamba",
+            "Mandi",
             "Lahaul and Spiti",
-            "Kinnaur",
-            "Mandi"
+            "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -10977,10 +10977,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 5)",
         "options": [
+            "Pink Rhododendron",
             "Jasmine",
-            "Rose",
             "Lotus",
-            "Pink Rhododendron"
+            "Rose"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -10990,10 +10990,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 5)",
         "options": [
+            "Beas",
             "Chenab",
-            "Sutlej",
             "Ravi",
-            "Beas"
+            "Sutlej"
         ],
         "answer": "Sutlej"
     },
@@ -11003,10 +11003,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 5)",
         "options": [
-            "1948",
-            "1966",
             "1956",
-            "1971"
+            "1971",
+            "1966",
+            "1948"
         ],
         "answer": "1971"
     },
@@ -11017,9 +11017,9 @@ export const hpJbtQuestions = [
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 5)",
         "options": [
             "Sirmaur",
-            "Kullu",
+            "Mandi",
             "Chamba",
-            "Mandi"
+            "Kullu"
         ],
         "answer": "Chamba"
     },
@@ -11029,10 +11029,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 5)",
         "options": [
-            "Bandaru Dattatreya",
-            "Shiv Pratap Shukla",
             "Anandiben Patel",
-            "Rajendra Arlekar"
+            "Rajendra Arlekar",
+            "Bandaru Dattatreya",
+            "Shiv Pratap Shukla"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -11042,10 +11042,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 5)",
         "options": [
+            "Beas",
             "Chenab",
             "Sutlej",
-            "Ravi",
-            "Beas"
+            "Ravi"
         ],
         "answer": "Sutlej"
     },
@@ -11055,10 +11055,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 6)",
         "options": [
+            "Dharamshala",
             "Mandi",
-            "Solan",
             "Shimla",
-            "Dharamshala"
+            "Solan"
         ],
         "answer": "Shimla"
     },
@@ -11070,8 +11070,8 @@ export const hpJbtQuestions = [
         "options": [
             "Kangra",
             "Shimla",
-            "Lahaul and Spiti",
-            "Kinnaur"
+            "Kinnaur",
+            "Lahaul and Spiti"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -11081,10 +11081,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 6)",
         "options": [
+            "Virbhadra Singh",
             "Ram Lal",
-            "Dr. Y.S. Parmar",
             "Shanta Kumar",
-            "Virbhadra Singh"
+            "Dr. Y.S. Parmar"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -11094,9 +11094,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 6)",
         "options": [
-            "Lahaul and Spiti",
             "Mandi",
             "Kinnaur",
+            "Lahaul and Spiti",
             "Chamba"
         ],
         "answer": "Lahaul and Spiti"
@@ -11107,10 +11107,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 6)",
         "options": [
-            "Lotus",
-            "Pink Rhododendron",
+            "Jasmine",
             "Rose",
-            "Jasmine"
+            "Pink Rhododendron",
+            "Lotus"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -11120,10 +11120,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 6)",
         "options": [
+            "Chenab",
             "Sutlej",
             "Ravi",
-            "Beas",
-            "Chenab"
+            "Beas"
         ],
         "answer": "Sutlej"
     },
@@ -11133,10 +11133,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 6)",
         "options": [
-            "1948",
-            "1966",
             "1971",
-            "1956"
+            "1956",
+            "1948",
+            "1966"
         ],
         "answer": "1971"
     },
@@ -11147,9 +11147,9 @@ export const hpJbtQuestions = [
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 6)",
         "options": [
             "Sirmaur",
-            "Kullu",
+            "Mandi",
             "Chamba",
-            "Mandi"
+            "Kullu"
         ],
         "answer": "Chamba"
     },
@@ -11159,10 +11159,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 6)",
         "options": [
-            "Anandiben Patel",
-            "Shiv Pratap Shukla",
+            "Rajendra Arlekar",
             "Bandaru Dattatreya",
-            "Rajendra Arlekar"
+            "Shiv Pratap Shukla",
+            "Anandiben Patel"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -11172,10 +11172,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 6)",
         "options": [
-            "Sutlej",
-            "Beas",
             "Chenab",
-            "Ravi"
+            "Sutlej",
+            "Ravi",
+            "Beas"
         ],
         "answer": "Sutlej"
     },
@@ -11185,8 +11185,8 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 7)",
         "options": [
-            "Shimla",
             "Dharamshala",
+            "Shimla",
             "Mandi",
             "Solan"
         ],
@@ -11198,10 +11198,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 7)",
         "options": [
-            "Kinnaur",
-            "Lahaul and Spiti",
             "Shimla",
-            "Kangra"
+            "Kangra",
+            "Kinnaur",
+            "Lahaul and Spiti"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -11212,8 +11212,8 @@ export const hpJbtQuestions = [
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 7)",
         "options": [
             "Dr. Y.S. Parmar",
-            "Shanta Kumar",
             "Virbhadra Singh",
+            "Shanta Kumar",
             "Ram Lal"
         ],
         "answer": "Dr. Y.S. Parmar"
@@ -11224,10 +11224,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 7)",
         "options": [
-            "Kinnaur",
             "Lahaul and Spiti",
             "Chamba",
-            "Mandi"
+            "Mandi",
+            "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -11237,10 +11237,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 7)",
         "options": [
-            "Lotus",
             "Pink Rhododendron",
-            "Rose",
-            "Jasmine"
+            "Jasmine",
+            "Lotus",
+            "Rose"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -11250,10 +11250,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 7)",
         "options": [
-            "Sutlej",
-            "Chenab",
+            "Beas",
             "Ravi",
-            "Beas"
+            "Sutlej",
+            "Chenab"
         ],
         "answer": "Sutlej"
     },
@@ -11263,10 +11263,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 7)",
         "options": [
-            "1956",
-            "1971",
+            "1948",
             "1966",
-            "1948"
+            "1956",
+            "1971"
         ],
         "answer": "1971"
     },
@@ -11277,9 +11277,9 @@ export const hpJbtQuestions = [
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 7)",
         "options": [
             "Sirmaur",
-            "Mandi",
+            "Kullu",
             "Chamba",
-            "Kullu"
+            "Mandi"
         ],
         "answer": "Chamba"
     },
@@ -11289,10 +11289,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 7)",
         "options": [
-            "Rajendra Arlekar",
-            "Bandaru Dattatreya",
+            "Anandiben Patel",
             "Shiv Pratap Shukla",
-            "Anandiben Patel"
+            "Rajendra Arlekar",
+            "Bandaru Dattatreya"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -11302,9 +11302,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 7)",
         "options": [
-            "Beas",
-            "Ravi",
             "Sutlej",
+            "Ravi",
+            "Beas",
             "Chenab"
         ],
         "answer": "Sutlej"
@@ -11317,8 +11317,8 @@ export const hpJbtQuestions = [
         "options": [
             "Dharamshala",
             "Mandi",
-            "Solan",
-            "Shimla"
+            "Shimla",
+            "Solan"
         ],
         "answer": "Shimla"
     },
@@ -11328,9 +11328,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 8)",
         "options": [
-            "Kinnaur",
             "Kangra",
             "Shimla",
+            "Kinnaur",
             "Lahaul and Spiti"
         ],
         "answer": "Lahaul and Spiti"
@@ -11341,10 +11341,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 8)",
         "options": [
-            "Virbhadra Singh",
-            "Shanta Kumar",
+            "Dr. Y.S. Parmar",
             "Ram Lal",
-            "Dr. Y.S. Parmar"
+            "Shanta Kumar",
+            "Virbhadra Singh"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -11354,10 +11354,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 8)",
         "options": [
-            "Lahaul and Spiti",
+            "Mandi",
             "Chamba",
-            "Kinnaur",
-            "Mandi"
+            "Lahaul and Spiti",
+            "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -11367,9 +11367,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 8)",
         "options": [
-            "Lotus",
             "Pink Rhododendron",
             "Rose",
+            "Lotus",
             "Jasmine"
         ],
         "answer": "Pink Rhododendron"
@@ -11394,9 +11394,9 @@ export const hpJbtQuestions = [
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 8)",
         "options": [
             "1948",
-            "1966",
+            "1956",
             "1971",
-            "1956"
+            "1966"
         ],
         "answer": "1971"
     },
@@ -11406,10 +11406,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 8)",
         "options": [
-            "Mandi",
+            "Kullu",
             "Chamba",
             "Sirmaur",
-            "Kullu"
+            "Mandi"
         ],
         "answer": "Chamba"
     },
@@ -11420,8 +11420,8 @@ export const hpJbtQuestions = [
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 8)",
         "options": [
             "Rajendra Arlekar",
-            "Shiv Pratap Shukla",
             "Bandaru Dattatreya",
+            "Shiv Pratap Shukla",
             "Anandiben Patel"
         ],
         "answer": "Shiv Pratap Shukla"
@@ -11432,10 +11432,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 8)",
         "options": [
+            "Sutlej",
             "Chenab",
-            "Beas",
             "Ravi",
-            "Sutlej"
+            "Beas"
         ],
         "answer": "Sutlej"
     },
@@ -11446,9 +11446,9 @@ export const hpJbtQuestions = [
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 9)",
         "options": [
             "Dharamshala",
+            "Solan",
             "Mandi",
-            "Shimla",
-            "Solan"
+            "Shimla"
         ],
         "answer": "Shimla"
     },
@@ -11458,10 +11458,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 9)",
         "options": [
-            "Kangra",
             "Kinnaur",
-            "Shimla",
-            "Lahaul and Spiti"
+            "Lahaul and Spiti",
+            "Kangra",
+            "Shimla"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -11472,8 +11472,8 @@ export const hpJbtQuestions = [
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 9)",
         "options": [
             "Virbhadra Singh",
-            "Dr. Y.S. Parmar",
             "Shanta Kumar",
+            "Dr. Y.S. Parmar",
             "Ram Lal"
         ],
         "answer": "Dr. Y.S. Parmar"
@@ -11484,10 +11484,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 9)",
         "options": [
+            "Kinnaur",
             "Mandi",
             "Chamba",
-            "Lahaul and Spiti",
-            "Kinnaur"
+            "Lahaul and Spiti"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -11497,10 +11497,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 9)",
         "options": [
-            "Lotus",
+            "Rose",
             "Jasmine",
             "Pink Rhododendron",
-            "Rose"
+            "Lotus"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -11536,8 +11536,8 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 9)",
         "options": [
-            "Mandi",
             "Kullu",
+            "Mandi",
             "Sirmaur",
             "Chamba"
         ],
@@ -11549,10 +11549,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 9)",
         "options": [
-            "Shiv Pratap Shukla",
             "Bandaru Dattatreya",
             "Anandiben Patel",
-            "Rajendra Arlekar"
+            "Rajendra Arlekar",
+            "Shiv Pratap Shukla"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -11562,10 +11562,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 9)",
         "options": [
-            "Chenab",
-            "Sutlej",
+            "Beas",
             "Ravi",
-            "Beas"
+            "Sutlej",
+            "Chenab"
         ],
         "answer": "Sutlej"
     },
@@ -11575,10 +11575,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 10)",
         "options": [
-            "Solan",
-            "Shimla",
             "Mandi",
-            "Dharamshala"
+            "Shimla",
+            "Dharamshala",
+            "Solan"
         ],
         "answer": "Shimla"
     },
@@ -11588,9 +11588,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 10)",
         "options": [
-            "Kangra",
-            "Kinnaur",
             "Lahaul and Spiti",
+            "Kinnaur",
+            "Kangra",
             "Shimla"
         ],
         "answer": "Lahaul and Spiti"
@@ -11602,9 +11602,9 @@ export const hpJbtQuestions = [
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 10)",
         "options": [
             "Virbhadra Singh",
+            "Shanta Kumar",
             "Dr. Y.S. Parmar",
-            "Ram Lal",
-            "Shanta Kumar"
+            "Ram Lal"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -11614,9 +11614,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 10)",
         "options": [
-            "Mandi",
             "Kinnaur",
             "Lahaul and Spiti",
+            "Mandi",
             "Chamba"
         ],
         "answer": "Lahaul and Spiti"
@@ -11627,10 +11627,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 10)",
         "options": [
-            "Rose",
+            "Jasmine",
             "Lotus",
             "Pink Rhododendron",
-            "Jasmine"
+            "Rose"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -11640,10 +11640,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 10)",
         "options": [
-            "Beas",
-            "Ravi",
             "Chenab",
-            "Sutlej"
+            "Ravi",
+            "Sutlej",
+            "Beas"
         ],
         "answer": "Sutlej"
     },
@@ -11653,10 +11653,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 10)",
         "options": [
-            "1966",
             "1956",
+            "1948",
             "1971",
-            "1948"
+            "1966"
         ],
         "answer": "1971"
     },
@@ -11666,10 +11666,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 10)",
         "options": [
-            "Mandi",
-            "Chamba",
+            "Sirmaur",
             "Kullu",
-            "Sirmaur"
+            "Chamba",
+            "Mandi"
         ],
         "answer": "Chamba"
     },
@@ -11679,9 +11679,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 10)",
         "options": [
-            "Bandaru Dattatreya",
-            "Anandiben Patel",
             "Rajendra Arlekar",
+            "Anandiben Patel",
+            "Bandaru Dattatreya",
             "Shiv Pratap Shukla"
         ],
         "answer": "Shiv Pratap Shukla"
@@ -11694,8 +11694,8 @@ export const hpJbtQuestions = [
         "options": [
             "Sutlej",
             "Chenab",
-            "Ravi",
-            "Beas"
+            "Beas",
+            "Ravi"
         ],
         "answer": "Sutlej"
     },
@@ -11705,10 +11705,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 11)",
         "options": [
-            "Dharamshala",
-            "Mandi",
             "Solan",
-            "Shimla"
+            "Shimla",
+            "Mandi",
+            "Dharamshala"
         ],
         "answer": "Shimla"
     },
@@ -11718,9 +11718,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 11)",
         "options": [
+            "Kangra",
             "Shimla",
             "Lahaul and Spiti",
-            "Kangra",
             "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
@@ -11745,9 +11745,9 @@ export const hpJbtQuestions = [
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 11)",
         "options": [
             "Mandi",
-            "Chamba",
             "Lahaul and Spiti",
-            "Kinnaur"
+            "Kinnaur",
+            "Chamba"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -11757,10 +11757,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 11)",
         "options": [
-            "Jasmine",
-            "Pink Rhododendron",
             "Lotus",
-            "Rose"
+            "Pink Rhododendron",
+            "Rose",
+            "Jasmine"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -11770,10 +11770,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 11)",
         "options": [
-            "Chenab",
+            "Sutlej",
             "Ravi",
-            "Beas",
-            "Sutlej"
+            "Chenab",
+            "Beas"
         ],
         "answer": "Sutlej"
     },
@@ -11783,10 +11783,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 11)",
         "options": [
+            "1956",
             "1948",
             "1966",
-            "1971",
-            "1956"
+            "1971"
         ],
         "answer": "1971"
     },
@@ -11796,10 +11796,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 11)",
         "options": [
-            "Chamba",
-            "Kullu",
             "Sirmaur",
-            "Mandi"
+            "Mandi",
+            "Chamba",
+            "Kullu"
         ],
         "answer": "Chamba"
     },
@@ -11810,8 +11810,8 @@ export const hpJbtQuestions = [
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 11)",
         "options": [
             "Anandiben Patel",
-            "Bandaru Dattatreya",
             "Shiv Pratap Shukla",
+            "Bandaru Dattatreya",
             "Rajendra Arlekar"
         ],
         "answer": "Shiv Pratap Shukla"
@@ -11822,10 +11822,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 11)",
         "options": [
-            "Chenab",
             "Beas",
-            "Sutlej",
-            "Ravi"
+            "Ravi",
+            "Chenab",
+            "Sutlej"
         ],
         "answer": "Sutlej"
     },
@@ -11835,9 +11835,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 12)",
         "options": [
-            "Dharamshala",
-            "Mandi",
             "Shimla",
+            "Mandi",
+            "Dharamshala",
             "Solan"
         ],
         "answer": "Shimla"
@@ -11862,9 +11862,9 @@ export const hpJbtQuestions = [
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 12)",
         "options": [
             "Virbhadra Singh",
-            "Ram Lal",
             "Shanta Kumar",
-            "Dr. Y.S. Parmar"
+            "Dr. Y.S. Parmar",
+            "Ram Lal"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -11874,10 +11874,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 12)",
         "options": [
-            "Mandi",
-            "Lahaul and Spiti",
             "Kinnaur",
-            "Chamba"
+            "Lahaul and Spiti",
+            "Chamba",
+            "Mandi"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -11887,10 +11887,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 12)",
         "options": [
-            "Jasmine",
             "Lotus",
             "Pink Rhododendron",
-            "Rose"
+            "Rose",
+            "Jasmine"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -11900,10 +11900,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 12)",
         "options": [
-            "Chenab",
-            "Sutlej",
+            "Beas",
             "Ravi",
-            "Beas"
+            "Sutlej",
+            "Chenab"
         ],
         "answer": "Sutlej"
     },
@@ -11913,10 +11913,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 12)",
         "options": [
-            "1948",
             "1956",
+            "1971",
             "1966",
-            "1971"
+            "1948"
         ],
         "answer": "1971"
     },
@@ -11939,9 +11939,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 12)",
         "options": [
-            "Rajendra Arlekar",
             "Anandiben Patel",
             "Shiv Pratap Shukla",
+            "Rajendra Arlekar",
             "Bandaru Dattatreya"
         ],
         "answer": "Shiv Pratap Shukla"
@@ -11952,10 +11952,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 12)",
         "options": [
-            "Chenab",
-            "Sutlej",
+            "Beas",
             "Ravi",
-            "Beas"
+            "Sutlej",
+            "Chenab"
         ],
         "answer": "Sutlej"
     },
@@ -11965,10 +11965,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 13)",
         "options": [
-            "Shimla",
-            "Solan",
+            "Dharamshala",
             "Mandi",
-            "Dharamshala"
+            "Shimla",
+            "Solan"
         ],
         "answer": "Shimla"
     },
@@ -11979,9 +11979,9 @@ export const hpJbtQuestions = [
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 13)",
         "options": [
             "Lahaul and Spiti",
-            "Kinnaur",
+            "Shimla",
             "Kangra",
-            "Shimla"
+            "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -11991,9 +11991,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 13)",
         "options": [
+            "Shanta Kumar",
             "Ram Lal",
             "Virbhadra Singh",
-            "Shanta Kumar",
             "Dr. Y.S. Parmar"
         ],
         "answer": "Dr. Y.S. Parmar"
@@ -12017,10 +12017,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 13)",
         "options": [
-            "Rose",
-            "Pink Rhododendron",
+            "Lotus",
             "Jasmine",
-            "Lotus"
+            "Pink Rhododendron",
+            "Rose"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -12044,9 +12044,9 @@ export const hpJbtQuestions = [
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 13)",
         "options": [
             "1956",
-            "1971",
+            "1948",
             "1966",
-            "1948"
+            "1971"
         ],
         "answer": "1971"
     },
@@ -12069,10 +12069,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 13)",
         "options": [
+            "Rajendra Arlekar",
             "Anandiben Patel",
-            "Shiv Pratap Shukla",
             "Bandaru Dattatreya",
-            "Rajendra Arlekar"
+            "Shiv Pratap Shukla"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -12082,10 +12082,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 13)",
         "options": [
-            "Beas",
-            "Chenab",
+            "Sutlej",
             "Ravi",
-            "Sutlej"
+            "Beas",
+            "Chenab"
         ],
         "answer": "Sutlej"
     },
@@ -12095,10 +12095,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 14)",
         "options": [
-            "Dharamshala",
-            "Mandi",
+            "Solan",
             "Shimla",
-            "Solan"
+            "Dharamshala",
+            "Mandi"
         ],
         "answer": "Shimla"
     },
@@ -12109,9 +12109,9 @@ export const hpJbtQuestions = [
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 14)",
         "options": [
             "Kangra",
-            "Shimla",
             "Kinnaur",
-            "Lahaul and Spiti"
+            "Lahaul and Spiti",
+            "Shimla"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -12121,10 +12121,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 14)",
         "options": [
+            "Virbhadra Singh",
             "Ram Lal",
             "Shanta Kumar",
-            "Dr. Y.S. Parmar",
-            "Virbhadra Singh"
+            "Dr. Y.S. Parmar"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -12134,10 +12134,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 14)",
         "options": [
-            "Kinnaur",
             "Chamba",
             "Mandi",
-            "Lahaul and Spiti"
+            "Lahaul and Spiti",
+            "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -12148,9 +12148,9 @@ export const hpJbtQuestions = [
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 14)",
         "options": [
             "Lotus",
+            "Jasmine",
             "Pink Rhododendron",
-            "Rose",
-            "Jasmine"
+            "Rose"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -12160,10 +12160,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 14)",
         "options": [
-            "Sutlej",
-            "Beas",
             "Ravi",
-            "Chenab"
+            "Chenab",
+            "Beas",
+            "Sutlej"
         ],
         "answer": "Sutlej"
     },
@@ -12173,10 +12173,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 14)",
         "options": [
-            "1956",
+            "1971",
             "1948",
             "1966",
-            "1971"
+            "1956"
         ],
         "answer": "1971"
     },
@@ -12186,9 +12186,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 14)",
         "options": [
+            "Kullu",
             "Mandi",
             "Chamba",
-            "Kullu",
             "Sirmaur"
         ],
         "answer": "Chamba"
@@ -12199,10 +12199,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 14)",
         "options": [
-            "Anandiben Patel",
+            "Rajendra Arlekar",
             "Shiv Pratap Shukla",
-            "Bandaru Dattatreya",
-            "Rajendra Arlekar"
+            "Anandiben Patel",
+            "Bandaru Dattatreya"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -12212,9 +12212,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 14)",
         "options": [
-            "Chenab",
             "Sutlej",
             "Ravi",
+            "Chenab",
             "Beas"
         ],
         "answer": "Sutlej"
@@ -12226,9 +12226,9 @@ export const hpJbtQuestions = [
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 15)",
         "options": [
             "Solan",
-            "Dharamshala",
+            "Shimla",
             "Mandi",
-            "Shimla"
+            "Dharamshala"
         ],
         "answer": "Shimla"
     },
@@ -12251,10 +12251,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 15)",
         "options": [
-            "Shanta Kumar",
             "Virbhadra Singh",
-            "Dr. Y.S. Parmar",
-            "Ram Lal"
+            "Shanta Kumar",
+            "Ram Lal",
+            "Dr. Y.S. Parmar"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -12265,9 +12265,9 @@ export const hpJbtQuestions = [
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 15)",
         "options": [
             "Kinnaur",
-            "Lahaul and Spiti",
+            "Mandi",
             "Chamba",
-            "Mandi"
+            "Lahaul and Spiti"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -12277,10 +12277,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 15)",
         "options": [
-            "Jasmine",
-            "Rose",
+            "Lotus",
             "Pink Rhododendron",
-            "Lotus"
+            "Rose",
+            "Jasmine"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -12290,10 +12290,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 15)",
         "options": [
-            "Chenab",
-            "Sutlej",
             "Beas",
-            "Ravi"
+            "Chenab",
+            "Ravi",
+            "Sutlej"
         ],
         "answer": "Sutlej"
     },
@@ -12330,9 +12330,9 @@ export const hpJbtQuestions = [
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 15)",
         "options": [
             "Anandiben Patel",
+            "Bandaru Dattatreya",
             "Shiv Pratap Shukla",
-            "Rajendra Arlekar",
-            "Bandaru Dattatreya"
+            "Rajendra Arlekar"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -12342,10 +12342,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 15)",
         "options": [
-            "Chenab",
             "Sutlej",
             "Ravi",
-            "Beas"
+            "Beas",
+            "Chenab"
         ],
         "answer": "Sutlej"
     },
@@ -12355,10 +12355,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 16)",
         "options": [
-            "Shimla",
-            "Solan",
             "Mandi",
-            "Dharamshala"
+            "Dharamshala",
+            "Solan",
+            "Shimla"
         ],
         "answer": "Shimla"
     },
@@ -12368,9 +12368,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 16)",
         "options": [
+            "Lahaul and Spiti",
             "Kangra",
             "Shimla",
-            "Lahaul and Spiti",
             "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
@@ -12381,10 +12381,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 16)",
         "options": [
-            "Shanta Kumar",
-            "Virbhadra Singh",
             "Ram Lal",
-            "Dr. Y.S. Parmar"
+            "Virbhadra Singh",
+            "Dr. Y.S. Parmar",
+            "Shanta Kumar"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -12395,9 +12395,9 @@ export const hpJbtQuestions = [
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 16)",
         "options": [
             "Mandi",
-            "Kinnaur",
+            "Chamba",
             "Lahaul and Spiti",
-            "Chamba"
+            "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -12421,9 +12421,9 @@ export const hpJbtQuestions = [
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 16)",
         "options": [
             "Ravi",
-            "Sutlej",
             "Chenab",
-            "Beas"
+            "Beas",
+            "Sutlej"
         ],
         "answer": "Sutlej"
     },
@@ -12434,8 +12434,8 @@ export const hpJbtQuestions = [
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 16)",
         "options": [
             "1948",
-            "1956",
             "1966",
+            "1956",
             "1971"
         ],
         "answer": "1971"
@@ -12446,10 +12446,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 16)",
         "options": [
-            "Sirmaur",
-            "Kullu",
+            "Mandi",
             "Chamba",
-            "Mandi"
+            "Sirmaur",
+            "Kullu"
         ],
         "answer": "Chamba"
     },
@@ -12459,10 +12459,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 16)",
         "options": [
-            "Shiv Pratap Shukla",
             "Bandaru Dattatreya",
+            "Rajendra Arlekar",
             "Anandiben Patel",
-            "Rajendra Arlekar"
+            "Shiv Pratap Shukla"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -12472,10 +12472,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 16)",
         "options": [
-            "Sutlej",
             "Ravi",
             "Beas",
-            "Chenab"
+            "Chenab",
+            "Sutlej"
         ],
         "answer": "Sutlej"
     },
@@ -12485,10 +12485,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 17)",
         "options": [
-            "Dharamshala",
+            "Shimla",
             "Mandi",
-            "Solan",
-            "Shimla"
+            "Dharamshala",
+            "Solan"
         ],
         "answer": "Shimla"
     },
@@ -12511,10 +12511,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 17)",
         "options": [
-            "Ram Lal",
-            "Dr. Y.S. Parmar",
+            "Virbhadra Singh",
             "Shanta Kumar",
-            "Virbhadra Singh"
+            "Dr. Y.S. Parmar",
+            "Ram Lal"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -12525,8 +12525,8 @@ export const hpJbtQuestions = [
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 17)",
         "options": [
             "Kinnaur",
-            "Chamba",
             "Lahaul and Spiti",
+            "Chamba",
             "Mandi"
         ],
         "answer": "Lahaul and Spiti"
@@ -12537,10 +12537,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 17)",
         "options": [
-            "Lotus",
             "Pink Rhododendron",
             "Jasmine",
-            "Rose"
+            "Rose",
+            "Lotus"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -12550,10 +12550,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 17)",
         "options": [
-            "Chenab",
-            "Ravi",
             "Beas",
-            "Sutlej"
+            "Ravi",
+            "Sutlej",
+            "Chenab"
         ],
         "answer": "Sutlej"
     },
@@ -12563,10 +12563,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 17)",
         "options": [
-            "1948",
             "1966",
-            "1956",
-            "1971"
+            "1948",
+            "1971",
+            "1956"
         ],
         "answer": "1971"
     },
@@ -12591,8 +12591,8 @@ export const hpJbtQuestions = [
         "options": [
             "Rajendra Arlekar",
             "Bandaru Dattatreya",
-            "Anandiben Patel",
-            "Shiv Pratap Shukla"
+            "Shiv Pratap Shukla",
+            "Anandiben Patel"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -12602,10 +12602,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 17)",
         "options": [
-            "Beas",
             "Chenab",
+            "Sutlej",
             "Ravi",
-            "Sutlej"
+            "Beas"
         ],
         "answer": "Sutlej"
     },
@@ -12615,10 +12615,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 18)",
         "options": [
-            "Shimla",
             "Solan",
             "Mandi",
-            "Dharamshala"
+            "Dharamshala",
+            "Shimla"
         ],
         "answer": "Shimla"
     },
@@ -12628,8 +12628,8 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 18)",
         "options": [
-            "Lahaul and Spiti",
             "Kinnaur",
+            "Lahaul and Spiti",
             "Shimla",
             "Kangra"
         ],
@@ -12641,10 +12641,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 18)",
         "options": [
-            "Ram Lal",
             "Dr. Y.S. Parmar",
-            "Shanta Kumar",
-            "Virbhadra Singh"
+            "Virbhadra Singh",
+            "Ram Lal",
+            "Shanta Kumar"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -12654,8 +12654,8 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 18)",
         "options": [
-            "Mandi",
             "Kinnaur",
+            "Mandi",
             "Lahaul and Spiti",
             "Chamba"
         ],
@@ -12680,8 +12680,8 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 18)",
         "options": [
-            "Chenab",
             "Sutlej",
+            "Chenab",
             "Ravi",
             "Beas"
         ],
@@ -12693,8 +12693,8 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 18)",
         "options": [
-            "1966",
             "1971",
+            "1966",
             "1948",
             "1956"
         ],
@@ -12706,10 +12706,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 18)",
         "options": [
-            "Kullu",
-            "Mandi",
             "Chamba",
-            "Sirmaur"
+            "Sirmaur",
+            "Mandi",
+            "Kullu"
         ],
         "answer": "Chamba"
     },
@@ -12721,8 +12721,8 @@ export const hpJbtQuestions = [
         "options": [
             "Anandiben Patel",
             "Shiv Pratap Shukla",
-            "Rajendra Arlekar",
-            "Bandaru Dattatreya"
+            "Bandaru Dattatreya",
+            "Rajendra Arlekar"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -12732,10 +12732,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 18)",
         "options": [
-            "Ravi",
-            "Beas",
             "Sutlej",
-            "Chenab"
+            "Chenab",
+            "Ravi",
+            "Beas"
         ],
         "answer": "Sutlej"
     },
@@ -12746,9 +12746,9 @@ export const hpJbtQuestions = [
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 19)",
         "options": [
             "Dharamshala",
-            "Solan",
             "Mandi",
-            "Shimla"
+            "Shimla",
+            "Solan"
         ],
         "answer": "Shimla"
     },
@@ -12758,10 +12758,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the largest district of HP by area? (Expected 2026 Set - 19)",
         "options": [
-            "Kangra",
-            "Kinnaur",
             "Shimla",
-            "Lahaul and Spiti"
+            "Kangra",
+            "Lahaul and Spiti",
+            "Kinnaur"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -12771,9 +12771,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 19)",
         "options": [
-            "Virbhadra Singh",
-            "Shanta Kumar",
             "Dr. Y.S. Parmar",
+            "Shanta Kumar",
+            "Virbhadra Singh",
             "Ram Lal"
         ],
         "answer": "Dr. Y.S. Parmar"
@@ -12784,10 +12784,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Rohtang Pass connects Kullu valley with: (Expected 2026 Set - 19)",
         "options": [
+            "Mandi",
             "Kinnaur",
             "Lahaul and Spiti",
-            "Chamba",
-            "Mandi"
+            "Chamba"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -12797,9 +12797,9 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 19)",
         "options": [
+            "Pink Rhododendron",
             "Jasmine",
             "Lotus",
-            "Pink Rhododendron",
             "Rose"
         ],
         "answer": "Pink Rhododendron"
@@ -12810,10 +12810,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 19)",
         "options": [
-            "Beas",
+            "Sutlej",
             "Ravi",
             "Chenab",
-            "Sutlej"
+            "Beas"
         ],
         "answer": "Sutlej"
     },
@@ -12823,10 +12823,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 19)",
         "options": [
-            "1966",
-            "1956",
             "1948",
-            "1971"
+            "1966",
+            "1971",
+            "1956"
         ],
         "answer": "1971"
     },
@@ -12836,10 +12836,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 19)",
         "options": [
-            "Kullu",
             "Sirmaur",
-            "Mandi",
-            "Chamba"
+            "Chamba",
+            "Kullu",
+            "Mandi"
         ],
         "answer": "Chamba"
     },
@@ -12849,10 +12849,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 19)",
         "options": [
-            "Rajendra Arlekar",
-            "Bandaru Dattatreya",
             "Anandiben Patel",
-            "Shiv Pratap Shukla"
+            "Shiv Pratap Shukla",
+            "Bandaru Dattatreya",
+            "Rajendra Arlekar"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -12862,10 +12862,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 19)",
         "options": [
-            "Beas",
             "Chenab",
+            "Sutlej",
             "Ravi",
-            "Sutlej"
+            "Beas"
         ],
         "answer": "Sutlej"
     },
@@ -12875,10 +12875,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the capital of Himachal Pradesh? (Expected 2026 Set - 20)",
         "options": [
-            "Shimla",
             "Mandi",
             "Solan",
-            "Dharamshala"
+            "Dharamshala",
+            "Shimla"
         ],
         "answer": "Shimla"
     },
@@ -12902,9 +12902,9 @@ export const hpJbtQuestions = [
         "question": "Who was the first Chief Minister of HP? (Expected 2026 Set - 20)",
         "options": [
             "Virbhadra Singh",
-            "Shanta Kumar",
+            "Ram Lal",
             "Dr. Y.S. Parmar",
-            "Ram Lal"
+            "Shanta Kumar"
         ],
         "answer": "Dr. Y.S. Parmar"
     },
@@ -12916,8 +12916,8 @@ export const hpJbtQuestions = [
         "options": [
             "Mandi",
             "Chamba",
-            "Lahaul and Spiti",
-            "Kinnaur"
+            "Kinnaur",
+            "Lahaul and Spiti"
         ],
         "answer": "Lahaul and Spiti"
     },
@@ -12927,10 +12927,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "What is the state flower of Himachal Pradesh? (Expected 2026 Set - 20)",
         "options": [
-            "Jasmine",
-            "Rose",
+            "Lotus",
             "Pink Rhododendron",
-            "Lotus"
+            "Rose",
+            "Jasmine"
         ],
         "answer": "Pink Rhododendron"
     },
@@ -12941,8 +12941,8 @@ export const hpJbtQuestions = [
         "question": "Which river is associated with the Bhakra Dam? (Expected 2026 Set - 20)",
         "options": [
             "Chenab",
-            "Ravi",
             "Beas",
+            "Ravi",
             "Sutlej"
         ],
         "answer": "Sutlej"
@@ -12953,10 +12953,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "In which year did Himachal Pradesh achieve full statehood? (Expected 2026 Set - 20)",
         "options": [
+            "1956",
             "1948",
             "1966",
-            "1971",
-            "1956"
+            "1971"
         ],
         "answer": "1971"
     },
@@ -12966,10 +12966,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "The famous Minjar Fair is held in which district? (Expected 2026 Set - 20)",
         "options": [
-            "Sirmaur",
-            "Mandi",
+            "Kullu",
             "Chamba",
-            "Kullu"
+            "Mandi",
+            "Sirmaur"
         ],
         "answer": "Chamba"
     },
@@ -12980,9 +12980,9 @@ export const hpJbtQuestions = [
         "question": "Who is the current Governor of Himachal Pradesh (as of 2024)? (Expected 2026 Set - 20)",
         "options": [
             "Anandiben Patel",
-            "Rajendra Arlekar",
             "Shiv Pratap Shukla",
-            "Bandaru Dattatreya"
+            "Bandaru Dattatreya",
+            "Rajendra Arlekar"
         ],
         "answer": "Shiv Pratap Shukla"
     },
@@ -12992,10 +12992,10 @@ export const hpJbtQuestions = [
         "topic": "HP Geography & History",
         "question": "Which is the longest river in Himachal Pradesh? (Expected 2026 Set - 20)",
         "options": [
-            "Ravi",
             "Chenab",
-            "Beas",
-            "Sutlej"
+            "Sutlej",
+            "Ravi",
+            "Beas"
         ],
         "answer": "Sutlej"
     }
